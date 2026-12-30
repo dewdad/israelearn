@@ -1,0 +1,460 @@
+[
+  {
+    "id": "christ",
+    "cultureOrRegime": "Christian Europe",
+    "era": "Late antiquity to 1215",
+    "mechanism": "religious_text",
+    "coreTrope": "Collective guilt",
+    "historicalOrigin": "Some Christian writers treated the Church as superseding Israel and assigned collective blame for the death of Jesus.",
+    "documentedEvidence": "Medieval blood libels falsely accused Jews of ritual murder. Lateran IV legislated distinctions in dress. These separate practices reinforced exclusion.",
+    "modernEcho": "Attributing an individual act to all Jews repeats the logic of collective guilt. Christian teaching has changed substantially across denominations.",
+    "citations": [
+      {
+        "id": "canon",
+        "title": "Fourth Lateran Council · Canon 68",
+        "publisher": "Fordham University",
+        "sourceTier": 1,
+        "url": "https://sourcebooks.fordham.edu/source/lat4-c68.asp",
+        "status": "verified"
+      },
+      {
+        "id": "church",
+        "title": "From the early Church to 1400",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-from-the-early-church-to-1400?series=30",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20260406043322/https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-from-the-early-church-to-1400?series=30"
+      },
+      {
+        "id": "blood",
+        "title": "Blood libel · history and impact",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/blood-libel",
+        "status": "verified"
+      },
+      {
+        "id": "nir",
+        "title": "Anti-Judaism · The Western Tradition",
+        "publisher": "David Nirenberg",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "law",
+    "cultureOrRegime": "Iberian kingdoms",
+    "era": "1391–1492",
+    "mechanism": "legal_edict",
+    "coreTrope": "Suspicion of converts",
+    "historicalOrigin": "Violence and coerced conversions left many families exposed to accusations of secret religious practice.",
+    "documentedEvidence": "The Alhambra Decree blamed Jewish contact for converts’ religious conduct. Practicing Jews faced departure or baptism. Later European ghettos imposed another kind of separation.",
+    "modernEcho": "Claims that minority loyalties are inherently suspect can turn everyday community ties into presumed evidence.",
+    "citations": [
+      {
+        "id": "exp",
+        "title": "Alhambra Decree · Law Library commentary",
+        "publisher": "Library of Congress",
+        "sourceTier": 2,
+        "url": "https://blogs.loc.gov/law/2013/03/alhambra-decree-521-years-later",
+        "status": "verified"
+      },
+      {
+        "id": "exp2",
+        "title": "Timeline · 1492–1695",
+        "publisher": "Library of Congress",
+        "sourceTier": 2,
+        "url": "https://www.loc.gov/exhibits/haventohome/timeline/haven-timeline_0.html",
+        "status": "verified"
+      },
+      {
+        "id": "church",
+        "title": "From the early Church to 1400",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-from-the-early-church-to-1400?series=30",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20260406043322/https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-from-the-early-church-to-1400?series=30"
+      },
+      {
+        "id": "nir",
+        "title": "Anti-Judaism · The Western Tradition",
+        "publisher": "David Nirenberg",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "iraqcase",
+    "cultureOrRegime": "Islamic societies and Iraq",
+    "era": "Medieval period to 1941",
+    "mechanism": "state_media",
+    "coreTrope": "Protection and vulnerability",
+    "historicalOrigin": "Dhimmi status paired protection with legal inequalities under many Muslim rulers. Conditions varied considerably. Granada in 1066 and Fez in 1465 saw outbreaks of violence.",
+    "documentedEvidence": "For Baghdad in 1941, compare the Iraqi political crisis with broadcasts from Nazi Germany. USHMM and Yad Vashem describe the Farhud in this specific setting.",
+    "modernEcho": "Imported conspiracy stories could merge with local polemic. Medieval legal status alone cannot explain modern violence.",
+    "citations": [
+      {
+        "id": "umartext",
+        "title": "Pact of Umar · later textual tradition",
+        "publisher": "Fordham University",
+        "sourceTier": 1,
+        "url": "https://sourcebooks.fordham.edu/source/pact-umar.asp",
+        "status": "verified"
+      },
+      {
+        "id": "far",
+        "title": "The Farhud",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/narrative/10636/en",
+        "status": "verified"
+      },
+      {
+        "id": "iraq",
+        "title": "Iraq · community history",
+        "publisher": "Yad Vashem",
+        "sourceTier": 2,
+        "url": "https://wwv.yadvashem.org/odot_pdf/microsoft%20word%20-%20323.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "lewis",
+        "title": "The Jews of Islam",
+        "publisher": "Bernard Lewis",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "nazi",
+    "cultureOrRegime": "Nazi Germany",
+    "era": "1933–1945",
+    "mechanism": "legal_edict",
+    "coreTrope": "Race as destiny",
+    "historicalOrigin": "Racial theorists recast religious difference as inherited danger.",
+    "documentedEvidence": "The Nuremberg system used grandparents’ identities in ancestry tests. Newspapers recorded how the laws were announced in 1935.",
+    "modernEcho": "A family tree became an instrument for assigning rights. Modern racial myths retain that assumption of immutable character.",
+    "citations": [
+      {
+        "id": "laws",
+        "title": "Nuremberg laws in contemporary newspapers",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 1,
+        "url": "https://newspapers.ushmm.org/events/hitler-announces-nuremberg-race-laws",
+        "status": "verified",
+        "excerpt": "History Unfolded · September 1935, announcement of the Reich Citizenship Law and Blood Protection Law."
+      },
+      {
+        "id": "race",
+        "title": "Anti-Jewish legislation before the war",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/anti-jewish-legislation-in-prewar-germany",
+        "status": "verified"
+      },
+      {
+        "id": "hol",
+        "title": "Introduction to the Holocaust",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20260407050701/https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "protocols",
+    "cultureOrRegime": "Russia and Egyptian television",
+    "era": "1903–2002",
+    "mechanism": "conspiracy_propaganda",
+    "coreTrope": "A hidden world government",
+    "historicalOrigin": "The Protocols presented invented meetings as a documentary record of Jewish power.",
+    "documentedEvidence": "Philip Graves documented plagiarism in 1921. Decades later the Egyptian television serial Horseman Without a Horse used the forgery as a plot device.",
+    "modernEcho": "Dramatization can make a discredited claim feel familiar. Check who produced the work and whether the script signals fabrication.",
+    "citations": [
+      {
+        "id": "proto",
+        "title": "Protocols of the Elders of Zion · key dates",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion-key-dates",
+        "status": "verified",
+        "excerpt": "1921 · The Times prints Philip Graves’s evidence of plagiarism."
+      },
+      {
+        "id": "prop",
+        "title": "500 years of antisemitic propaganda",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://www.ushmm.org/pl/collections/the-museums-collections/collections-highlights/500-years-of-antisemitic-propaganda",
+        "status": "verified"
+      },
+      {
+        "id": "memri",
+        "title": "Egyptian television · Horseman Without a Horse",
+        "publisher": "MEMRI",
+        "sourceTier": 2,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "sovcase",
+    "cultureOrRegime": "Soviet anti-Zionism",
+    "era": "1967–1991",
+    "mechanism": "state_media",
+    "coreTrope": "Zionism as a global conspiracy",
+    "historicalOrigin": "Soviet writers building a field called Zionology recast older conspiracy imagery in the language of imperialism.",
+    "documentedEvidence": "Compare the determination in UN resolution 3379 with its 1991 repeal. Tabarovsky traces Soviet arguments through political publishing and networks of intellectual exchange.",
+    "modernEcho": "Some academic and activist rhetoric repeats these analogies. A resemblance alone cannot prove transmission or establish prejudice in criticism of Israeli policy.",
+    "citations": [
+      {
+        "id": "zion",
+        "title": "Resolution 3379 (XXX)",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/189598",
+        "status": "verified",
+        "excerpt": "A/RES/3379 (XXX) · 10 November 1975, determination on Zionism."
+      },
+      {
+        "id": "revoke",
+        "title": "Resolution 46/86",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/135193?ln=en",
+        "status": "verified",
+        "excerpt": "A/RES/46/86 · 16 December 1991, revocation of the determination contained in resolution 3379."
+      },
+      {
+        "id": "tab",
+        "title": "Soviet Anti-Zionism and Contemporary Left Antisemitism",
+        "publisher": "Izabella Tabarovsky",
+        "sourceTier": 3,
+        "url": "https://fathomjournal.org/soviet-anti-zionism-and-contemporary-left-antisemitism",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "cultureOrRegime": "Palestinian school materials",
+    "era": "2021–2026",
+    "mechanism": "school_curriculum",
+    "coreTrope": "Generalizing from a conflict",
+    "historicalOrigin": "Exercises can move from a specific historical conflict to a claim about Jews across time.",
+    "documentedEvidence": "IMPACT-se flags associations with greed and control of finance. The Georg Eckert study of earlier editions discusses both human rights education and antisemitic motifs.",
+    "modernEcho": "Compare the original exercise, translation, grade and edition. A textbook reveals neither every teacher’s framing nor what pupils believe.",
+    "citations": [
+      {
+        "id": "imp",
+        "title": "Review of the 2025–26 PA school curriculum",
+        "publisher": "IMPACT-se",
+        "sourceTier": 2,
+        "url": "https://www.impact-se.org/wp-content/uploads/Review-of-the-2025-2026-Palestinian-Authority-School-Curriculum-v2.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "gei",
+        "title": "Palestinian textbook study · methods and findings",
+        "publisher": "Georg Eckert Institute",
+        "sourceTier": 2,
+        "url": "https://www.gei.de/en/research/projects/report-on-palestinian-textbooks-paltex/faq-answers-to-frequently-asked-questions",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "digital",
+    "cultureOrRegime": "Social platforms",
+    "era": "2022–present",
+    "mechanism": "digital_narrative",
+    "coreTrope": "Denial through repetition",
+    "historicalOrigin": "Holocaust denial distorts archives, rejects testimony or substitutes fabricated evidence.",
+    "documentedEvidence": "The UNESCO study sampled Holocaust-related public content across five platforms. Its estimates vary by language and platform.",
+    "modernEcho": "Repeated screenshots can resemble independent confirmation. Work backward to the first identifiable document and compare it to separate records.",
+    "citations": [
+      {
+        "id": "web",
+        "title": "Holocaust denial and distortion on social media",
+        "publisher": "UNESCO",
+        "sourceTier": 2,
+        "url": "https://www.unesco.org/en/articles/unesco-social-media-study-exposes-virulent-holocaust-denial-and-distortion",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20261105032741/https://www.unesco.org/en/articles/unesco-social-media-study-exposes-virulent-holocaust-denial-and-distortion"
+      },
+      {
+        "id": "web2",
+        "title": "Platform comparison · Telegram sample",
+        "publisher": "UNESCO",
+        "sourceTier": 2,
+        "url": "https://www.unesco.org/en/articles/unesco-half-holocaust-related-content-telegram-denies-or-distorts-facts",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20260226080012/https://www.unesco.org/en/articles/unesco-half-holocaust-related-content-telegram-denies-or-distorts-facts"
+      },
+      {
+        "id": "hol",
+        "title": "Introduction to the Holocaust",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20260407050701/https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  }
+]

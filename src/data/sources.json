@@ -1,0 +1,806 @@
+[
+  {
+    "id": "hist",
+    "title": "Facts about Israel · History and chronology",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 2,
+    "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+    "status": "verified"
+  },
+  {
+    "id": "gil",
+    "title": "The Routledge Atlas of Jewish History",
+    "publisher": "Martin Gilbert",
+    "sourceTier": 3,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "battle",
+    "title": "The Atlas of the Arab-Israeli Conflict",
+    "publisher": "Martin Gilbert",
+    "sourceTier": 3,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "sch",
+    "title": "The Story of the Jews · Finding the Words",
+    "publisher": "Simon Schama",
+    "sourceTier": 3,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "nir",
+    "title": "Anti-Judaism · The Western Tradition",
+    "publisher": "David Nirenberg",
+    "sourceTier": 3,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "lewis",
+    "title": "The Jews of Islam",
+    "publisher": "Bernard Lewis",
+    "sourceTier": 3,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "israel",
+    "title": "Israel · A History",
+    "publisher": "Anita Shapira",
+    "sourceTier": 3,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "mem",
+    "title": "Merneptah victory stela · Egyptian Museum JE 31408, fig. 31",
+    "publisher": "Israel Museum",
+    "sourceTier": 1,
+    "url": "https://museum.imj.org.il/en/exhibitions/2016/pharaoh-in-canaan/pdf/exodus-en.pdf",
+    "status": "verified",
+    "waybackUrl": "https://web.archive.org/web/20250424153850/https://museum.imj.org.il/en/exhibitions/2016/pharaoh-in-canaan/pdf/exodus-en.pdf"
+  },
+  {
+    "id": "dan",
+    "title": "Tel Dan victory stele · IAA 1996-125, 1993-3162",
+    "publisher": "Israel Museum",
+    "sourceTier": 1,
+    "url": "https://www.imj.org.il/en/collections/371407-0",
+    "status": "verified",
+    "excerpt": "House of David"
+  },
+  {
+    "id": "kings",
+    "title": "1 Kings 6 · The building of the temple",
+    "publisher": "Mechon Mamre",
+    "sourceTier": 1,
+    "url": "https://mechon-mamre.org/p/pt/pt09a06.htm",
+    "status": "verified",
+    "excerpt": "1 Kings 6:1, 37–38 · Traditional account of construction in Solomon’s reign."
+  },
+  {
+    "id": "cyrus",
+    "title": "Cyrus Cylinder · BM 90920",
+    "publisher": "British Museum",
+    "sourceTier": 1,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "arch",
+    "title": "Arch of Titus · Spoils panel",
+    "publisher": "Yeshiva University",
+    "sourceTier": 1,
+    "url": "https://yu.edu/cis/activities/arch-of-titus",
+    "status": "verified",
+    "excerpt": "South relief, passageway · Menorah and other spoils carried in a Roman triumph."
+  },
+  {
+    "id": "met",
+    "title": "The Eastern Mediterranean and Syria, 1–500 CE",
+    "publisher": "Metropolitan Museum of Art",
+    "sourceTier": 2,
+    "url": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+    "status": "verified"
+  },
+  {
+    "id": "pale",
+    "title": "Pale of Settlement",
+    "publisher": "YIVO Encyclopedia",
+    "sourceTier": 2,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "exp",
+    "title": "Alhambra Decree · Law Library commentary",
+    "publisher": "Library of Congress",
+    "sourceTier": 2,
+    "url": "https://blogs.loc.gov/law/2013/03/alhambra-decree-521-years-later",
+    "status": "verified"
+  },
+  {
+    "id": "exp2",
+    "title": "Timeline · 1492–1695",
+    "publisher": "Library of Congress",
+    "sourceTier": 2,
+    "url": "https://www.loc.gov/exhibits/haventohome/timeline/haven-timeline_0.html",
+    "status": "verified"
+  },
+  {
+    "id": "ali",
+    "title": "Aliya · waves of immigration",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 2,
+    "url": "https://www.gov.il/en/pages/aliya",
+    "status": "verified"
+  },
+  {
+    "id": "third",
+    "title": "The Third Aliyah",
+    "publisher": "Ministry of Aliyah and Integration",
+    "sourceTier": 2,
+    "url": "https://www.gov.il/en/pages/the-aliya-story?chapterIndex=4",
+    "status": "verified"
+  },
+  {
+    "id": "fourth",
+    "title": "The Fourth Aliyah",
+    "publisher": "Ministry of Aliyah and Integration",
+    "sourceTier": 2,
+    "url": "https://www.gov.il/en/pages/the-aliya-story?chapterIndex=5",
+    "status": "verified"
+  },
+  {
+    "id": "fifth",
+    "title": "The Fifth Aliyah",
+    "publisher": "Ministry of Aliyah and Integration",
+    "sourceTier": 2,
+    "url": "https://www.gov.il/en/pages/aliyah_5",
+    "status": "verified"
+  },
+  {
+    "id": "jews",
+    "title": "The Jewish world · migration and lost communities",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 2,
+    "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-2018/en/English_ABOUT_ISRAEL_PDF_Israel%20Jewish%20World%202018.pdf",
+    "status": "verified",
+    "excerpt": "The Lost Communities of the Arab World · population estimates for 1948 and 1968."
+  },
+  {
+    "id": "mena",
+    "title": "Jewish refugees from Arab lands and Iran",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 2,
+    "url": "https://www.gov.il/en/pages/jewish-refugees-expelled-from-arab-lands-and-from-iran-30-november-2017",
+    "status": "verified"
+  },
+  {
+    "id": "eth",
+    "title": "Operation Solomon",
+    "publisher": "The Jewish Agency",
+    "sourceTier": 2,
+    "url": "https://www.jewishagency.org/operation-solomon",
+    "status": "verified"
+  },
+  {
+    "id": "sov",
+    "title": "Seven decades of immigration",
+    "publisher": "The Jewish Agency",
+    "sourceTier": 2,
+    "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+    "status": "verified"
+  },
+  {
+    "id": "bal",
+    "title": "Balfour Declaration · 2 November 1917",
+    "publisher": "Yale Law School · Avalon Project",
+    "sourceTier": 1,
+    "url": "https://avalon.law.yale.edu/20th_century/balfour.asp",
+    "status": "verified",
+    "excerpt": "the establishment in Palestine of a national home for the Jewish people"
+  },
+  {
+    "id": "mand",
+    "title": "Mandate for Palestine · 24 July 1922",
+    "publisher": "Yale Law School · Avalon Project",
+    "sourceTier": 1,
+    "url": "https://avalon.law.yale.edu/20th_century/Palmanda.Asp",
+    "status": "verified",
+    "excerpt": "Article 6 · Jewish immigration and settlement under suitable conditions, with safeguards for other sections of the population."
+  },
+  {
+    "id": "white",
+    "title": "British White Paper of 1939",
+    "publisher": "Yale Law School · Avalon Project",
+    "sourceTier": 1,
+    "url": "https://avalon.law.yale.edu/20th_century/brwh1939.asp",
+    "status": "verified",
+    "excerpt": "Section II, paragraph 14 · five-year immigration schedule and subsequent Arab acquiescence."
+  },
+  {
+    "id": "par",
+    "title": "Palestine debate · 17 November 1930",
+    "publisher": "UK Parliament · Hansard",
+    "sourceTier": 1,
+    "url": "https://api.parliament.uk/historic-hansard/commons/1930/nov/17/palestine",
+    "status": "verified"
+  },
+  {
+    "id": "par2",
+    "title": "Palestine debate · 11 December 1947",
+    "publisher": "UK Parliament · Hansard",
+    "sourceTier": 1,
+    "url": "https://api.parliament.uk/historic-hansard/commons/1947/dec/11/palestine",
+    "status": "verified"
+  },
+  {
+    "id": "un",
+    "title": "Resolution 181 (II) · Future government of Palestine",
+    "publisher": "United Nations",
+    "sourceTier": 1,
+    "url": "https://digitallibrary.un.org/record/210008/files/A_RES_181%28II%29-EN.pdf",
+    "status": "verified",
+    "excerpt": "Part I, A.3 and Part III · independent Arab and Jewish states and a special international regime for Jerusalem."
+  },
+  {
+    "id": "decl",
+    "title": "Declaration of Establishment of State of Israel",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 1,
+    "url": "https://www.gov.il/en/pages/declaration-of-establishment-state-of-israel",
+    "status": "verified",
+    "excerpt": "14 May 1948 · proclamation of statehood and pledge of equality of social and political rights."
+  },
+  {
+    "id": "war",
+    "title": "1948 · A History of the First Arab-Israeli War",
+    "publisher": "Benny Morris",
+    "sourceTier": 3,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "conf",
+    "title": "Conflict and peace · official Israeli position",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 1,
+    "url": "https://www.gov.il/en/pages/faq_peace_process_with_palestinians_dec_2009",
+    "status": "verified"
+  },
+  {
+    "id": "res",
+    "title": "Security Council resolution 242",
+    "publisher": "United Nations",
+    "sourceTier": 1,
+    "url": "https://unispal.un.org/pdfs/7D35E1F729DF491C85256EE700686136.pdf",
+    "status": "verified",
+    "excerpt": "S/RES/242 (1967), operative paragraph 1 · withdrawal and termination of belligerency."
+  },
+  {
+    "id": "yom",
+    "title": "The Arab-Israeli War of 1973",
+    "publisher": "US Office of the Historian",
+    "sourceTier": 2,
+    "url": "https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973",
+    "status": "verified"
+  },
+  {
+    "id": "cable",
+    "title": "FRUS 1969–76 · Volume XXV, document 77",
+    "publisher": "US Department of State",
+    "sourceTier": 1,
+    "url": "https://history.state.gov/historicaldocuments/frus1969-76v25/d77",
+    "status": "verified"
+  },
+  {
+    "id": "egy",
+    "title": "Egypt–Israel peace treaty · UNTS 17855",
+    "publisher": "United Nations",
+    "sourceTier": 1,
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201138/volume-1138-I-17855-English.pdf",
+    "status": "verified",
+    "excerpt": "Article I · termination of the state of war and withdrawal from Sinai."
+  },
+  {
+    "id": "oslo",
+    "title": "The Oslo Accords and Arab-Israeli peace",
+    "publisher": "US Office of the Historian",
+    "sourceTier": 2,
+    "url": "https://history.state.gov//milestones/1993-2000/oslo",
+    "status": "verified"
+  },
+  {
+    "id": "jor",
+    "title": "Israel–Jordan treaty of peace",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 1,
+    "url": "https://www.gov.il/en/pages/241-treaty-of-peace-between-the-state-of-israel-and-the-hashemite-kingdom-of-jordan--signed-in-the-arava--26-october-1994",
+    "status": "verified"
+  },
+  {
+    "id": "gaza",
+    "title": "Disengagement from Gaza and northern Samaria",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 1,
+    "url": "https://www.gov.il/en/pages/israel-s-disengagement-from-gaza-and-north-samaria",
+    "status": "verified"
+  },
+  {
+    "id": "int",
+    "title": "Defense archives · 2000–2005",
+    "publisher": "Israel Ministry of Defense",
+    "sourceTier": 2,
+    "url": "https://archives.mod.gov.il/sites/English/theTimeAxis/Pages/2000-2005.aspx",
+    "status": "verified"
+  },
+  {
+    "id": "acc",
+    "title": "UAE–Israel treaty of normalization",
+    "publisher": "White House Archives",
+    "sourceTier": 1,
+    "url": "https://trumpwhitehouse.archives.gov/briefings-statements/abraham-accords-peace-agreement-treaty-of-peace-diplomatic-relations-and-full-normalization-between-the-united-arab-emirates-and-the-state-of-israel",
+    "status": "verified"
+  },
+  {
+    "id": "uae",
+    "title": "Statement on proposed UAE arms sales",
+    "publisher": "White House Archives",
+    "sourceTier": 1,
+    "url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/12/SAP_SJ_RES_77-80.pdf",
+    "status": "verified"
+  },
+  {
+    "id": "blood",
+    "title": "Blood libel · history and impact",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://encyclopedia.ushmm.org/content/en/article/blood-libel",
+    "status": "verified"
+  },
+  {
+    "id": "church",
+    "title": "From the early Church to 1400",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-from-the-early-church-to-1400?series=30",
+    "status": "verified",
+    "waybackUrl": "https://web.archive.org/web/20260406043322/https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-from-the-early-church-to-1400?series=30"
+  },
+  {
+    "id": "hate",
+    "title": "Antisemitism · historical overview",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism?parent=en%2F10091",
+    "status": "verified"
+  },
+  {
+    "id": "proto",
+    "title": "Protocols of the Elders of Zion · key dates",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion-key-dates",
+    "status": "verified",
+    "excerpt": "1921 · The Times prints Philip Graves’s evidence of plagiarism."
+  },
+  {
+    "id": "prop",
+    "title": "500 years of antisemitic propaganda",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://www.ushmm.org/pl/collections/the-museums-collections/collections-highlights/500-years-of-antisemitic-propaganda",
+    "status": "verified"
+  },
+  {
+    "id": "race",
+    "title": "Anti-Jewish legislation before the war",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://encyclopedia.ushmm.org/content/en/article/anti-jewish-legislation-in-prewar-germany",
+    "status": "verified"
+  },
+  {
+    "id": "laws",
+    "title": "Nuremberg laws in contemporary newspapers",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 1,
+    "url": "https://newspapers.ushmm.org/events/hitler-announces-nuremberg-race-laws",
+    "status": "verified",
+    "excerpt": "History Unfolded · September 1935, announcement of the Reich Citizenship Law and Blood Protection Law."
+  },
+  {
+    "id": "hol",
+    "title": "Introduction to the Holocaust",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917",
+    "status": "verified",
+    "waybackUrl": "https://web.archive.org/web/20260407050701/https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917"
+  },
+  {
+    "id": "far",
+    "title": "The Farhud",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://encyclopedia.ushmm.org/narrative/10636/en",
+    "status": "verified"
+  },
+  {
+    "id": "iraq",
+    "title": "Iraq · community history",
+    "publisher": "Yad Vashem",
+    "sourceTier": 2,
+    "url": "https://wwv.yadvashem.org/odot_pdf/microsoft%20word%20-%20323.pdf",
+    "status": "verified"
+  },
+  {
+    "id": "zion",
+    "title": "Resolution 3379 (XXX)",
+    "publisher": "United Nations",
+    "sourceTier": 1,
+    "url": "https://digitallibrary.un.org/record/189598",
+    "status": "verified",
+    "excerpt": "A/RES/3379 (XXX) · 10 November 1975, determination on Zionism."
+  },
+  {
+    "id": "revoke",
+    "title": "Resolution 46/86",
+    "publisher": "United Nations",
+    "sourceTier": 1,
+    "url": "https://digitallibrary.un.org/record/135193?ln=en",
+    "status": "verified",
+    "excerpt": "A/RES/46/86 · 16 December 1991, revocation of the determination contained in resolution 3379."
+  },
+  {
+    "id": "tab",
+    "title": "Soviet Anti-Zionism and Contemporary Left Antisemitism",
+    "publisher": "Izabella Tabarovsky",
+    "sourceTier": 3,
+    "url": "https://fathomjournal.org/soviet-anti-zionism-and-contemporary-left-antisemitism",
+    "status": "verified"
+  },
+  {
+    "id": "gei",
+    "title": "Palestinian textbook study · methods and findings",
+    "publisher": "Georg Eckert Institute",
+    "sourceTier": 2,
+    "url": "https://www.gei.de/en/research/projects/report-on-palestinian-textbooks-paltex/faq-answers-to-frequently-asked-questions",
+    "status": "verified"
+  },
+  {
+    "id": "imp",
+    "title": "Review of the 2025–26 PA school curriculum",
+    "publisher": "IMPACT-se",
+    "sourceTier": 2,
+    "url": "https://www.impact-se.org/wp-content/uploads/Review-of-the-2025-2026-Palestinian-Authority-School-Curriculum-v2.pdf",
+    "status": "verified"
+  },
+  {
+    "id": "memri",
+    "title": "Egyptian television · Horseman Without a Horse",
+    "publisher": "MEMRI",
+    "sourceTier": 2,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "web",
+    "title": "Holocaust denial and distortion on social media",
+    "publisher": "UNESCO",
+    "sourceTier": 2,
+    "url": "https://www.unesco.org/en/articles/unesco-social-media-study-exposes-virulent-holocaust-denial-and-distortion",
+    "status": "verified",
+    "waybackUrl": "https://web.archive.org/web/20261105032741/https://www.unesco.org/en/articles/unesco-social-media-study-exposes-virulent-holocaust-denial-and-distortion"
+  },
+  {
+    "id": "web2",
+    "title": "Platform comparison · Telegram sample",
+    "publisher": "UNESCO",
+    "sourceTier": 2,
+    "url": "https://www.unesco.org/en/articles/unesco-half-holocaust-related-content-telegram-denies-or-distorts-facts",
+    "status": "verified",
+    "waybackUrl": "https://web.archive.org/web/20260226080012/https://www.unesco.org/en/articles/unesco-half-holocaust-related-content-telegram-denies-or-distorts-facts"
+  },
+  {
+    "id": "adl",
+    "title": "Global 100 · 2014 survey",
+    "publisher": "ADL",
+    "sourceTier": 2,
+    "url": "https://www.adl.org/sites/default/files/documents/2026-03/adl-global100-survey-of-over-100-countries-antisemitic-attitudes-2014.pdf",
+    "status": "verified"
+  },
+  {
+    "id": "adl2",
+    "title": "Global 100 · 2024 index overview",
+    "publisher": "ADL",
+    "sourceTier": 2,
+    "url": "https://www.adl.org/sites/default/files/documents/2025-01/antisemitism-around-the-world-global-100-2025.pdf",
+    "status": "verified"
+  },
+  {
+    "id": "demo",
+    "title": "On the Occasion of Holocaust Day, 2026",
+    "publisher": "Israel Central Bureau of Statistics",
+    "sourceTier": 2,
+    "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/105/11_26_105e.pdf",
+    "status": "verified",
+    "excerpt": "Jews in Israel and Throughout the World · 1939, 1948 and 2025 benchmarks."
+  },
+  {
+    "id": "della",
+    "title": "World Jewish Population, 2024 · core estimates",
+    "publisher": "Sergio DellaPergola / Israel CBS",
+    "sourceTier": 2,
+    "url": "https://www.cbs.gov.il/he/Events/Documents/World%20DellaPergola%202024%20complete.pdf",
+    "status": "verified"
+  },
+  {
+    "id": "nli",
+    "title": "Bearing Witness · The October 7 Archive",
+    "publisher": "National Library of Israel",
+    "sourceTier": 1,
+    "url": "https://www.nli.org.il/en/discover/archives/7-october",
+    "status": "verified",
+    "excerpt": "October 7 archive · preserved testimony, photographs and documentary collections.",
+    "waybackUrl": "https://web.archive.org/web/20261030151336/https://www.nli.org.il/en/discover/archives/7-october"
+  },
+  {
+    "id": "edut",
+    "title": "First-person testimony archive",
+    "publisher": "Edut 710",
+    "sourceTier": 1,
+    "url": "https://www.edut710en.org/",
+    "status": "verified"
+  },
+  {
+    "id": "din",
+    "title": "Evidence and legal documentation",
+    "publisher": "The Dinah Project",
+    "sourceTier": 1,
+    "url": "https://thedinahproject.org/the-dinah-project/",
+    "status": "verified"
+  },
+  {
+    "id": "full",
+    "title": "A Quest for Justice · full report",
+    "publisher": "The Dinah Project",
+    "sourceTier": 1,
+    "url": "https://thedinahproject.org/wp-content/uploads/2025/07/The-Dinah-Project-full-report-A4-pages_web-1.pdf",
+    "status": "verified"
+  },
+  {
+    "id": "uk",
+    "title": "Commission panel · Lord Roberts",
+    "publisher": "7 October Parliamentary Commission",
+    "sourceTier": 1,
+    "url": "https://www.7octparliamentarycommission.co.uk/thepanel",
+    "status": "verified"
+  },
+  {
+    "id": "ukev",
+    "title": "Anonymous written submission · IPC0139",
+    "publisher": "UK Parliament",
+    "sourceTier": 1,
+    "url": "https://committees.parliament.uk/writtenevidence/140136/html/",
+    "status": "verified",
+    "excerpt": "This individual submission draws on the Roberts report. It is not a parliamentary finding or independent corroboration.",
+    "waybackUrl": "https://web.archive.org/web/20261021115739/https://committees.parliament.uk/writtenevidence/140136/html/"
+  },
+  {
+    "id": "pat",
+    "title": "Mission report · 4 March 2024",
+    "publisher": "UN Office of the Special Representative on Sexual Violence in Conflict",
+    "sourceTier": 1,
+    "url": "https://www.un.org/sexualviolenceinconflict/wp-content/uploads/2024/03/report/mission-report-official-visit-of-the-office-of-the-srsg-svc-to-israel-and-the-occupied-west-bank-29-january-14-february-2024/20240304-Israel-oWB-CRSV-report.pdf",
+    "status": "verified",
+    "excerpt": "Mission report · executive summary, findings on attacks and on hostages in captivity use distinct evidentiary thresholds."
+  },
+  {
+    "id": "vict",
+    "title": "Swords of Iron · civilian casualties",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 1,
+    "url": "https://www.gov.il/en/pages/swords-of-iron-civilian-casualties",
+    "status": "verified"
+  },
+  {
+    "id": "host",
+    "title": "Hostage return announcements and images",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 1,
+    "url": "https://www.gov.il/en/collectors/informationtype?officeId=6cbf57de-3976-484a-8666-995ca17899ec&TopicId=5a87fd7b-0271-4a75-97a1-a51b460cbc8d&SubTopicId=52988987-c961-4fb7-9c3a-f217e53d950b",
+    "status": "verified"
+  },
+  {
+    "id": "nii",
+    "title": "La’ad · victims of hostile acts memorial registry",
+    "publisher": "National Insurance Institute of Israel",
+    "sourceTier": 1,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "nii2",
+    "title": "October 7 · assistance to bereaved families",
+    "publisher": "National Insurance Institute of Israel",
+    "sourceTier": 1,
+    "url": "https://www.btl.gov.il/About/newspapers/Pages/ArchiveFolder/2025/SiyuaMishpahotShakulotYomHashanaLatevah.aspx",
+    "status": "verified"
+  },
+  {
+    "id": "gpo",
+    "title": "Hostage registry · verify individual entries",
+    "publisher": "Government Press Office",
+    "sourceTier": 1,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "itic",
+    "title": "Research and translated documents · archive",
+    "publisher": "Meir Amit ITIC",
+    "sourceTier": 2,
+    "url": "https://www.terrorism-info.org.il/en/",
+    "status": "verified",
+    "waybackUrl": "https://web.archive.org/web/20261214212726/https://www.terrorism-info.org.il/en/"
+  },
+  {
+    "id": "oren",
+    "title": "Traveling Israel · geography and archaeology",
+    "publisher": "Oren",
+    "sourceTier": 4,
+    "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+    "status": "verified"
+  },
+  {
+    "id": "joe",
+    "title": "Israel Advocacy Movement · advocacy and dialogue",
+    "publisher": "Joseph Cohen",
+    "sourceTier": 4,
+    "url": "https://www.israeladvocacy.net/",
+    "status": "verified"
+  },
+  {
+    "id": "vid0",
+    "title": "Select and review a topic-specific video",
+    "publisher": "Nick Matau",
+    "sourceTier": 4,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "vid1",
+    "title": "Select and review a topic-specific video",
+    "publisher": "Sam Aronow",
+    "sourceTier": 4,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "vid2",
+    "title": "Select and review a topic-specific video",
+    "publisher": "Einat Wilf",
+    "sourceTier": 4,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "vid3",
+    "title": "Select and review a topic-specific video",
+    "publisher": "Haviv Rettig Gur",
+    "sourceTier": 4,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "vid4",
+    "title": "Select and review a topic-specific video",
+    "publisher": "Oren",
+    "sourceTier": 4,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "vid5",
+    "title": "Select and review a topic-specific video",
+    "publisher": "Joseph Cohen",
+    "sourceTier": 4,
+    "url": null,
+    "status": "pending_curation"
+  },
+  {
+    "id": "blaine",
+    "title": "Blaine to Smith · FRUS 1891, document 667",
+    "publisher": "US Department of State",
+    "sourceTier": 1,
+    "url": "https://history.state.gov/historicaldocuments/frus1891/d667",
+    "status": "verified"
+  },
+  {
+    "id": "macc",
+    "title": "1 Maccabees 4 · The battle of Emmaus",
+    "publisher": "USCCB",
+    "sourceTier": 1,
+    "url": "https://bible.usccb.org/bible/1maccabees/4",
+    "status": "verified"
+  },
+  {
+    "id": "umartext",
+    "title": "Pact of Umar · later textual tradition",
+    "publisher": "Fordham University",
+    "sourceTier": 1,
+    "url": "https://sourcebooks.fordham.edu/source/pact-umar.asp",
+    "status": "verified"
+  },
+  {
+    "id": "canon",
+    "title": "Fourth Lateran Council · Canon 68",
+    "publisher": "Fordham University",
+    "sourceTier": 1,
+    "url": "https://sourcebooks.fordham.edu/source/lat4-c68.asp",
+    "status": "verified"
+  },
+  {
+    "id": "saladin",
+    "title": "The capture of Jerusalem by Saladin · 1187",
+    "publisher": "Fordham University",
+    "sourceTier": 1,
+    "url": "https://sourcebooks.fordham.edu/source/1187saladin.asp",
+    "status": "verified"
+  },
+  {
+    "id": "roberts",
+    "title": "7 October Parliamentary Commission Report · second edition",
+    "publisher": "UK–Israel All-Party Parliamentary Group",
+    "sourceTier": 1,
+    "url": "https://www.7octparliamentarycommission.co.uk/s/Second-Edition-7-October-Parliamentary-Commission-Report.pdf",
+    "status": "verified",
+    "excerpt": "Informal parliamentary group inquiry. Neither House of Parliament approved this publication."
+  },
+  {
+    "id": "laad",
+    "title": "Commemoration · access to the La’ad register",
+    "publisher": "National Insurance Institute of Israel",
+    "sourceTier": 1,
+    "url": "https://www.btl.gov.il/English%20Homepage/Benefits/Benefits%20for%20Victims%20of%20Hostilities/YomHazikaron2024/Pages/Hanzaha.aspx",
+    "status": "verified"
+  },
+  {
+    "id": "count",
+    "title": "UNmasked · Israeli government assessment, 2015–2025",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 1,
+    "url": "https://www.gov.il/en/pages/un-bias-against-israel-22-sep-2026",
+    "status": "verified"
+  },
+  {
+    "id": "separate",
+    "title": "S.Res.271, as introduced · 57th session roll-call figures",
+    "publisher": "US Senate",
+    "sourceTier": 1,
+    "url": "https://www.congress.gov/108/bills/sres271/BILLS-108sres271is.pdf",
+    "status": "verified"
+  },
+  {
+    "id": "votes1",
+    "title": "Voting data · A/PV.2400",
+    "publisher": "UN Digital Library",
+    "sourceTier": 1,
+    "url": "https://digitallibrary.un.org/record/650324?ln=en",
+    "status": "verified"
+  },
+  {
+    "id": "votes2",
+    "title": "Voting data · A/46/PV.74",
+    "publisher": "UN Digital Library",
+    "sourceTier": 1,
+    "url": "https://digitallibrary.un.org/record/282543",
+    "status": "verified"
+  }
+]

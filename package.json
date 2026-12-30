@@ -1,0 +1,51 @@
+{
+  "name": "israelearn",
+  "version": "1.0.0",
+  "description": "An interactive historical atlas of Jewish history",
+  "scripts": {
+    "test": "tsx --test scripts/guards.test.ts && tsx scripts/validate-sources.ts",
+    "dev": "vite",
+    "build": "npm test && tsc --noEmit && vite build",
+    "lint": "eslint src scripts",
+    "test:browser": "tsx scripts/browser.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dewdad/israelearn.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/dewdad/israelearn/issues"
+  },
+  "homepage": "https://github.com/dewdad/israelearn#readme",
+  "private": true,
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "d3-geo": "^3.1.2",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/d3-geo": "^3.1.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "eslint": "^10.17.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.5"
+  }
+}

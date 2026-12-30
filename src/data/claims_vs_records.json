@@ -1,0 +1,508 @@
+[
+  {
+    "id": "claim0",
+    "commonClaim": "Did Rome remove every Jew in 70 CE?",
+    "category": "Ancient history",
+    "historicalReality": "The triumphal relief shows captured Temple objects. Later communities and scholarship in Galilee demonstrate continuity. Jewish communities also existed abroad before the war.",
+    "primarySources": [
+      {
+        "id": "arch",
+        "title": "Arch of Titus · Spoils panel",
+        "publisher": "Yeshiva University",
+        "sourceTier": 1,
+        "url": "https://yu.edu/cis/activities/arch-of-titus",
+        "status": "verified",
+        "excerpt": "South relief, passageway · Menorah and other spoils carried in a Roman triumph."
+      },
+      {
+        "id": "met",
+        "title": "The Eastern Mediterranean and Syria, 1–500 CE",
+        "publisher": "Metropolitan Museum of Art",
+        "sourceTier": 2,
+        "url": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "keyMetrics": [
+      "70 CE · destruction",
+      "Around 200 · Mishnah"
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "claim1",
+    "commonClaim": "Did Balfour establish a state in 1917?",
+    "category": "Diplomacy",
+    "historicalReality": "Britain supported a national home and set down safeguards. Neither the letter nor the later Mandate proclaimed a sovereign state.",
+    "primarySources": [
+      {
+        "id": "bal",
+        "title": "Balfour Declaration · 2 November 1917",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/balfour.asp",
+        "status": "verified",
+        "excerpt": "the establishment in Palestine of a national home for the Jewish people"
+      },
+      {
+        "id": "mand",
+        "title": "Mandate for Palestine · 24 July 1922",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/Palmanda.Asp",
+        "status": "verified",
+        "excerpt": "Article 6 · Jewish immigration and settlement under suitable conditions, with safeguards for other sections of the population."
+      },
+      {
+        "id": "decl",
+        "title": "Declaration of Establishment of State of Israel",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/declaration-of-establishment-state-of-israel",
+        "status": "verified",
+        "excerpt": "14 May 1948 · proclamation of statehood and pledge of equality of social and political rights."
+      }
+    ],
+    "keyMetrics": [
+      "1917 · letter",
+      "1922 · Mandate",
+      "1948 · declaration"
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "claim2",
+    "commonClaim": "Was Mandatory Palestine open to all refugees?",
+    "category": "Refuge",
+    "historicalReality": "The White Paper made entry conditional on economic capacity and set a five-year quota. Later entry would require Arab acquiescence.",
+    "primarySources": [
+      {
+        "id": "white",
+        "title": "British White Paper of 1939",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/brwh1939.asp",
+        "status": "verified",
+        "excerpt": "Section II, paragraph 14 · five-year immigration schedule and subsequent Arab acquiescence."
+      },
+      {
+        "id": "mand",
+        "title": "Mandate for Palestine · 24 July 1922",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/Palmanda.Asp",
+        "status": "verified",
+        "excerpt": "Article 6 · Jewish immigration and settlement under suitable conditions, with safeguards for other sections of the population."
+      },
+      {
+        "id": "hol",
+        "title": "Introduction to the Holocaust",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20260407050701/https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917"
+      }
+    ],
+    "keyMetrics": [
+      "75,000 planned admissions",
+      "5 years"
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "claim3",
+    "commonClaim": "Did the UN plan assign all of Palestine to one state?",
+    "category": "Partition",
+    "historicalReality": "The plan recommended two states linked by economic union. It proposed special international administration for Jerusalem.",
+    "primarySources": [
+      {
+        "id": "un",
+        "title": "Resolution 181 (II) · Future government of Palestine",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/210008/files/A_RES_181%28II%29-EN.pdf",
+        "status": "verified",
+        "excerpt": "Part I, A.3 and Part III · independent Arab and Jewish states and a special international regime for Jerusalem."
+      },
+      {
+        "id": "par2",
+        "title": "Palestine debate · 11 December 1947",
+        "publisher": "UK Parliament · Hansard",
+        "sourceTier": 1,
+        "url": "https://api.parliament.uk/historic-hansard/commons/1947/dec/11/palestine",
+        "status": "verified"
+      },
+      {
+        "id": "decl",
+        "title": "Declaration of Establishment of State of Israel",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/declaration-of-establishment-state-of-israel",
+        "status": "verified",
+        "excerpt": "14 May 1948 · proclamation of statehood and pledge of equality of social and political rights."
+      }
+    ],
+    "keyMetrics": [
+      "2 proposed states",
+      "1 international regime"
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "claim4",
+    "commonClaim": "Did all Jewish communities in Arab lands leave at once?",
+    "category": "Migration",
+    "historicalReality": "The timing and pressures varied. In Iraq a citizenship law preceded a property freeze. Many Moroccan Jews left later, and destinations included France as well as Israel.",
+    "primarySources": [
+      {
+        "id": "jews",
+        "title": "The Jewish world · migration and lost communities",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-2018/en/English_ABOUT_ISRAEL_PDF_Israel%20Jewish%20World%202018.pdf",
+        "status": "verified",
+        "excerpt": "The Lost Communities of the Arab World · population estimates for 1948 and 1968."
+      },
+      {
+        "id": "mena",
+        "title": "Jewish refugees from Arab lands and Iran",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/jewish-refugees-expelled-from-arab-lands-and-from-iran-30-november-2017",
+        "status": "verified"
+      },
+      {
+        "id": "iraq",
+        "title": "Iraq · community history",
+        "publisher": "Yad Vashem",
+        "sourceTier": 2,
+        "url": "https://wwv.yadvashem.org/odot_pdf/microsoft%20word%20-%20323.pdf",
+        "status": "verified"
+      }
+    ],
+    "keyMetrics": [
+      "Iraq · 135,000 in 1948",
+      "Iraq · 2,500 in 1968"
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "claim5",
+    "commonClaim": "Did resolution 242 draw final borders?",
+    "category": "Diplomacy",
+    "historicalReality": "The text sets out principles including withdrawal and secure, recognized boundaries. The later Egyptian treaty specified a concrete withdrawal and peace agreement.",
+    "primarySources": [
+      {
+        "id": "res",
+        "title": "Security Council resolution 242",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://unispal.un.org/pdfs/7D35E1F729DF491C85256EE700686136.pdf",
+        "status": "verified",
+        "excerpt": "S/RES/242 (1967), operative paragraph 1 · withdrawal and termination of belligerency."
+      },
+      {
+        "id": "egy",
+        "title": "Egypt–Israel peace treaty · UNTS 17855",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201138/volume-1138-I-17855-English.pdf",
+        "status": "verified",
+        "excerpt": "Article I · termination of the state of war and withdrawal from Sinai."
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "keyMetrics": [
+      "1967 · resolution",
+      "1979 · treaty"
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "claim6",
+    "commonClaim": "Were the Protocols authentic meeting minutes?",
+    "category": "Propaganda",
+    "historicalReality": "No. A comparison with an earlier satire exposed extensive copying. Reprinting and dramatizing the forgery did nothing to authenticate it.",
+    "primarySources": [
+      {
+        "id": "proto",
+        "title": "Protocols of the Elders of Zion · key dates",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion-key-dates",
+        "status": "verified",
+        "excerpt": "1921 · The Times prints Philip Graves’s evidence of plagiarism."
+      },
+      {
+        "id": "prop",
+        "title": "500 years of antisemitic propaganda",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://www.ushmm.org/pl/collections/the-museums-collections/collections-highlights/500-years-of-antisemitic-propaganda",
+        "status": "verified"
+      }
+    ],
+    "keyMetrics": [
+      "1903 · serialization",
+      "1921 · exposé"
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "claim7",
+    "commonClaim": "Does the UN still maintain resolution 3379’s equation?",
+    "category": "Diplomacy",
+    "historicalReality": "The General Assembly voted to revoke the determination in 1991. Quoting the earlier resolution alone omits that change.",
+    "primarySources": [
+      {
+        "id": "zion",
+        "title": "Resolution 3379 (XXX)",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/189598",
+        "status": "verified",
+        "excerpt": "A/RES/3379 (XXX) · 10 November 1975, determination on Zionism."
+      },
+      {
+        "id": "revoke",
+        "title": "Resolution 46/86",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/135193?ln=en",
+        "status": "verified",
+        "excerpt": "A/RES/46/86 · 16 December 1991, revocation of the determination contained in resolution 3379."
+      }
+    ],
+    "keyMetrics": [
+      "1975 · adopted",
+      "1991 · revoked"
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "claim8",
+    "commonClaim": "Is the record of October 7 based on one account?",
+    "category": "Testimony",
+    "historicalReality": "Independent testimony collections coexist with official lists and specialist assessments. Distinguish a witness’s observations from a mission’s findings and check whether accounts share an underlying source.",
+    "primarySources": [
+      {
+        "id": "pat",
+        "title": "Mission report · 4 March 2024",
+        "publisher": "UN Office of the Special Representative on Sexual Violence in Conflict",
+        "sourceTier": 1,
+        "url": "https://www.un.org/sexualviolenceinconflict/wp-content/uploads/2024/03/report/mission-report-official-visit-of-the-office-of-the-srsg-svc-to-israel-and-the-occupied-west-bank-29-january-14-february-2024/20240304-Israel-oWB-CRSV-report.pdf",
+        "status": "verified",
+        "excerpt": "Mission report · executive summary, findings on attacks and on hostages in captivity use distinct evidentiary thresholds."
+      },
+      {
+        "id": "edut",
+        "title": "First-person testimony archive",
+        "publisher": "Edut 710",
+        "sourceTier": 1,
+        "url": "https://www.edut710en.org/",
+        "status": "verified"
+      },
+      {
+        "id": "nli",
+        "title": "Bearing Witness · The October 7 Archive",
+        "publisher": "National Library of Israel",
+        "sourceTier": 1,
+        "url": "https://www.nli.org.il/en/discover/archives/7-october",
+        "status": "verified",
+        "excerpt": "October 7 archive · preserved testimony, photographs and documentary collections.",
+        "waybackUrl": "https://web.archive.org/web/20261030151336/https://www.nli.org.il/en/discover/archives/7-october"
+      },
+      {
+        "id": "full",
+        "title": "A Quest for Justice · full report",
+        "publisher": "The Dinah Project",
+        "sourceTier": 1,
+        "url": "https://thedinahproject.org/wp-content/uploads/2025/07/The-Dinah-Project-full-report-A4-pages_web-1.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "vict",
+        "title": "Swords of Iron · civilian casualties",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/swords-of-iron-civilian-casualties",
+        "status": "verified"
+      }
+    ],
+    "keyMetrics": [
+      "2023 · attacks",
+      "2024 · UN mission",
+      "2025 · Dinah report"
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  }
+]

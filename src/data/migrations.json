@@ -1,0 +1,423 @@
+[
+  {
+    "id": "flow-fall",
+    "name": "Jerusalem → Babylon",
+    "yearStart": -586,
+    "yearEnd": -580,
+    "originCoords": [
+      35.23,
+      31.78
+    ],
+    "destinationCoords": [
+      44.42,
+      32.54
+    ],
+    "estimatedPopulation": null,
+    "cause": "expulsion",
+    "summary": "Nebuchadnezzar’s forces breached Jerusalem after a siege and destroyed the First Temple. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "flow-return",
+    "name": "Babylon → Jerusalem",
+    "yearStart": -538,
+    "yearEnd": -515,
+    "originCoords": [
+      44.42,
+      32.54
+    ],
+    "destinationCoords": [
+      35.23,
+      31.78
+    ],
+    "estimatedPopulation": null,
+    "cause": "voluntary",
+    "summary": "After conquering Babylon, Cyrus permitted displaced peoples to restore sanctuaries. Ezra records permission for a Judean return. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "flow-alhambra",
+    "name": "Granada → Fez",
+    "yearStart": 1492,
+    "yearEnd": 1497,
+    "originCoords": [
+      -3.6,
+      37.18
+    ],
+    "destinationCoords": [
+      -5.0,
+      34.04
+    ],
+    "estimatedPopulation": null,
+    "cause": "expulsion",
+    "summary": "Ferdinand and Isabella ordered practicing Jews to leave their kingdoms or convert. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "exp",
+        "title": "Alhambra Decree · Law Library commentary",
+        "publisher": "Library of Congress",
+        "sourceTier": 2,
+        "url": "https://blogs.loc.gov/law/2013/03/alhambra-decree-521-years-later",
+        "status": "verified"
+      },
+      {
+        "id": "exp2",
+        "title": "Timeline · 1492–1695",
+        "publisher": "Library of Congress",
+        "sourceTier": 2,
+        "url": "https://www.loc.gov/exhibits/haventohome/timeline/haven-timeline_0.html",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-first",
+    "name": "Odessa → Jaffa",
+    "yearStart": 1882,
+    "yearEnd": 1903,
+    "originCoords": [
+      30.73,
+      46.48
+    ],
+    "destinationCoords": [
+      34.75,
+      32.05
+    ],
+    "estimatedPopulation": 35000,
+    "cause": "aliyah",
+    "summary": "About 35,000 Jews arrived in Ottoman Palestine, including groups from Eastern Europe and Yemen. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "ali",
+        "title": "Aliya · waves of immigration",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliya",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-second",
+    "name": "Warsaw → Jaffa",
+    "yearStart": 1904,
+    "yearEnd": 1914,
+    "originCoords": [
+      21,
+      52.23
+    ],
+    "destinationCoords": [
+      34.75,
+      32.05
+    ],
+    "estimatedPopulation": 40000,
+    "cause": "aliyah",
+    "summary": "Around 40,000 Jews arrived before World War I, many from the Russian Empire. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "ali",
+        "title": "Aliya · waves of immigration",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliya",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-thirdwave",
+    "name": "Odessa → Haifa",
+    "yearStart": 1919,
+    "yearEnd": 1923,
+    "originCoords": [
+      30.73,
+      46.48
+    ],
+    "destinationCoords": [
+      34.99,
+      32.82
+    ],
+    "estimatedPopulation": 35000,
+    "cause": "aliyah",
+    "summary": "Around 35,000 immigrants arrived amid revolution and pogroms in Eastern Europe. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "third",
+        "title": "The Third Aliyah",
+        "publisher": "Ministry of Aliyah and Integration",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/the-aliya-story?chapterIndex=4",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-fourthwave",
+    "name": "Warsaw → Tel Aviv",
+    "yearStart": 1924,
+    "yearEnd": 1928,
+    "originCoords": [
+      21,
+      52.23
+    ],
+    "destinationCoords": [
+      34.78,
+      32.08
+    ],
+    "estimatedPopulation": 67000,
+    "cause": "aliyah",
+    "summary": "More than 67,000 immigrants arrived in this period in the Ministry of Aliyah’s series, many from Poland. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "fourth",
+        "title": "The Fourth Aliyah",
+        "publisher": "Ministry of Aliyah and Integration",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/the-aliya-story?chapterIndex=5",
+        "status": "verified"
+      },
+      {
+        "id": "ali",
+        "title": "Aliya · waves of immigration",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliya",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-fifthwave",
+    "name": "Berlin → Haifa",
+    "yearStart": 1929,
+    "yearEnd": 1939,
+    "originCoords": [
+      13.4,
+      52.52
+    ],
+    "destinationCoords": [
+      34.99,
+      32.82
+    ],
+    "estimatedPopulation": null,
+    "cause": "flight",
+    "summary": "Immigration accelerated after the Nazi seizure of power. Doctors, musicians, craftspeople and business owners reached Mandatory Palestine. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "fifth",
+        "title": "The Fifth Aliyah",
+        "publisher": "Ministry of Aliyah and Integration",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliyah_5",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-yemen",
+    "name": "Aden → Tel Aviv",
+    "yearStart": 1949,
+    "yearEnd": 1950,
+    "originCoords": [
+      45.03,
+      12.79
+    ],
+    "destinationCoords": [
+      34.78,
+      32.08
+    ],
+    "estimatedPopulation": 50000,
+    "cause": "aliyah",
+    "summary": "Around 50,000 Jews from Yemen and nearby communities were brought to Israel via Aden. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      },
+      {
+        "id": "jews",
+        "title": "The Jewish world · migration and lost communities",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-2018/en/English_ABOUT_ISRAEL_PDF_Israel%20Jewish%20World%202018.pdf",
+        "status": "verified",
+        "excerpt": "The Lost Communities of the Arab World · population estimates for 1948 and 1968."
+      }
+    ]
+  },
+  {
+    "id": "flow-iraqali",
+    "name": "Baghdad → Tel Aviv",
+    "yearStart": 1950,
+    "yearEnd": 1951,
+    "originCoords": [
+      44.37,
+      33.32
+    ],
+    "destinationCoords": [
+      34.78,
+      32.08
+    ],
+    "estimatedPopulation": 120000,
+    "cause": "flight",
+    "summary": "A denaturalization law and later property freezes accompanied the mass departure of Iraqi Jews. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "mena",
+        "title": "Jewish refugees from Arab lands and Iran",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/jewish-refugees-expelled-from-arab-lands-and-from-iran-30-november-2017",
+        "status": "verified"
+      },
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-soviet",
+    "name": "Moscow → Tel Aviv",
+    "yearStart": 1989,
+    "yearEnd": 2001,
+    "originCoords": [
+      37.62,
+      55.75
+    ],
+    "destinationCoords": [
+      34.78,
+      32.08
+    ],
+    "estimatedPopulation": null,
+    "cause": "aliyah",
+    "summary": "Relaxed exit rules and Soviet collapse enabled mass immigration from across the former USSR. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-solomon",
+    "name": "Addis Ababa → Tel Aviv",
+    "yearStart": 1991,
+    "yearEnd": 1991,
+    "originCoords": [
+      38.75,
+      9.02
+    ],
+    "destinationCoords": [
+      34.78,
+      32.08
+    ],
+    "estimatedPopulation": 14300,
+    "cause": "aliyah",
+    "summary": "On May 24–25, more than 14,300 Ethiopian Jews were flown from Addis Ababa to Israel. Route represents one corridor within a wider movement.",
+    "citations": [
+      {
+        "id": "eth",
+        "title": "Operation Solomon",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/operation-solomon",
+        "status": "verified"
+      },
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      }
+    ]
+  }
+]

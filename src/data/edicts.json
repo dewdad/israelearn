@@ -1,0 +1,970 @@
+[
+  {
+    "id": "return",
+    "title": "Cyrus and the return",
+    "yearStart": -538,
+    "eraId": "exile",
+    "datasetScope": "antiquity_premodern",
+    "category": "edict",
+    "coordinates": [
+      44.42,
+      32.54
+    ],
+    "region": "Babylon",
+    "summary": "After conquering Babylon, Cyrus permitted displaced peoples to restore sanctuaries. Ezra records permission for a Judean return.",
+    "significance": "Persian rule accommodated local cults as a means of governing diverse provinces.",
+    "impactOnJews": "Families rebuilt in Yehud while a substantial community remained in Babylonia.",
+    "worldPerceptionShift": "The Cyrus Cylinder describes restoration policy without naming Jerusalem or the Jews.",
+    "citations": [
+      {
+        "id": "cyrus",
+        "title": "Cyrus Cylinder · BM 90920",
+        "publisher": "British Museum",
+        "sourceTier": 1,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "hadrian",
+    "title": "Hadrian and Syria Palaestina",
+    "yearStart": 135,
+    "eraId": "rab",
+    "datasetScope": "antiquity_premodern",
+    "category": "edict",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Rome refounded Jerusalem as Aelia Capitolina. The provincial name Syria Palaestina appears in the aftermath of the revolt.",
+    "significance": "Imperial reorganization accompanied restrictions on Jewish access to the city.",
+    "impactOnJews": "Jewish learning continued in other towns.",
+    "worldPerceptionShift": "The precise chronology and motivation of the renaming are debated.",
+    "citations": [
+      {
+        "id": "met",
+        "title": "The Eastern Mediterranean and Syria, 1–500 CE",
+        "publisher": "Metropolitan Museum of Art",
+        "sourceTier": 2,
+        "url": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "umar",
+    "title": "Jerusalem under the caliphate",
+    "yearStart": 638,
+    "eraId": "islam",
+    "datasetScope": "antiquity_premodern",
+    "category": "edict",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Jerusalem passed to Muslim rule around 637–638. Later traditions associate surrender terms with Caliph Umar.",
+    "significance": "Protected status came to combine communal autonomy with taxation and legal inequality.",
+    "impactOnJews": "Jews could again establish a community in Jerusalem under early Muslim rule.",
+    "worldPerceptionShift": "The later Pact of Umar circulated in different versions. Its clauses cannot all be dated to the surrender.",
+    "citations": [
+      {
+        "id": "umartext",
+        "title": "Pact of Umar · later textual tradition",
+        "publisher": "Fordham University",
+        "sourceTier": 1,
+        "url": "https://sourcebooks.fordham.edu/source/pact-umar.asp",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "lewis",
+        "title": "The Jews of Islam",
+        "publisher": "Bernard Lewis",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "lateran",
+    "title": "Fourth Lateran Council",
+    "yearStart": 1215,
+    "eraId": "crus",
+    "datasetScope": "antiquity_premodern",
+    "category": "edict",
+    "coordinates": [
+      12.49,
+      41.9
+    ],
+    "region": "Rome",
+    "summary": "Canon 68 required Jews and Muslims to be distinguishable from Christians by dress.",
+    "significance": "Church legislation made religious boundaries visible.",
+    "impactOnJews": "Local rulers imposed different forms of identification and enforcement.",
+    "worldPerceptionShift": "Legal separation helped normalize social exclusion.",
+    "citations": [
+      {
+        "id": "canon",
+        "title": "Fourth Lateran Council · Canon 68",
+        "publisher": "Fordham University",
+        "sourceTier": 1,
+        "url": "https://sourcebooks.fordham.edu/source/lat4-c68.asp",
+        "status": "verified"
+      },
+      {
+        "id": "nir",
+        "title": "Anti-Judaism · The Western Tradition",
+        "publisher": "David Nirenberg",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "church",
+        "title": "From the early Church to 1400",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-from-the-early-church-to-1400?series=30",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20260406043322/https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-from-the-early-church-to-1400?series=30"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "alhambra",
+    "title": "The Alhambra Decree",
+    "yearStart": 1492,
+    "eraId": "crus",
+    "datasetScope": "antiquity_premodern",
+    "category": "edict",
+    "coordinates": [
+      -3.6,
+      37.18
+    ],
+    "region": "Granada",
+    "summary": "Ferdinand and Isabella ordered practicing Jews to leave their kingdoms or convert.",
+    "significance": "The monarchy pursued confessional uniformity after the conquest of Granada.",
+    "impactOnJews": "Exiles carried Sephardi traditions to North Africa, Italy and Ottoman ports.",
+    "worldPerceptionShift": "Ladino communities preserved memories of Iberia for generations.",
+    "citations": [
+      {
+        "id": "exp",
+        "title": "Alhambra Decree · Law Library commentary",
+        "publisher": "Library of Congress",
+        "sourceTier": 2,
+        "url": "https://blogs.loc.gov/law/2013/03/alhambra-decree-521-years-later",
+        "status": "verified"
+      },
+      {
+        "id": "exp2",
+        "title": "Timeline · 1492–1695",
+        "publisher": "Library of Congress",
+        "sourceTier": 2,
+        "url": "https://www.loc.gov/exhibits/haventohome/timeline/haven-timeline_0.html",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "pale",
+    "title": "The Pale of Settlement",
+    "yearStart": 1791,
+    "eraId": "ott",
+    "datasetScope": "antiquity_premodern",
+    "category": "edict",
+    "coordinates": [
+      23.83,
+      53.68
+    ],
+    "region": "Grodno",
+    "summary": "After partitioning Poland, imperial Russia restricted where most Jewish subjects could live.",
+    "significance": "Residence rules connected legal status to geography.",
+    "impactOnJews": "Families built dense networks of schools and trades within the western provinces.",
+    "worldPerceptionShift": "Exceptions by profession and class produced uneven mobility.",
+    "citations": [
+      {
+        "id": "blaine",
+        "title": "Blaine to Smith · FRUS 1891, document 667",
+        "publisher": "US Department of State",
+        "sourceTier": 1,
+        "url": "https://history.state.gov/historicaldocuments/frus1891/d667",
+        "status": "verified"
+      },
+      {
+        "id": "pale",
+        "title": "Pale of Settlement",
+        "publisher": "YIVO Encyclopedia",
+        "sourceTier": 2,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "may",
+    "title": "The May Laws",
+    "yearStart": 1882,
+    "eraId": "return",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      30.31,
+      59.94
+    ],
+    "region": "Saint Petersburg",
+    "summary": "After pogroms, new Russian restrictions limited Jewish rural settlement and property transactions.",
+    "significance": "Temporary regulations entrenched restrictions within the Pale.",
+    "impactOnJews": "Economic insecurity added to pressures for emigration, particularly to America.",
+    "worldPerceptionShift": "Legal restrictions gave discrimination administrative force.",
+    "citations": [
+      {
+        "id": "blaine",
+        "title": "Blaine to Smith · FRUS 1891, document 667",
+        "publisher": "US Department of State",
+        "sourceTier": 1,
+        "url": "https://history.state.gov/historicaldocuments/frus1891/d667",
+        "status": "verified"
+      },
+      {
+        "id": "pale",
+        "title": "Pale of Settlement",
+        "publisher": "YIVO Encyclopedia",
+        "sourceTier": 2,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "ali",
+        "title": "Aliya · waves of immigration",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliya",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "balfour",
+    "title": "The Balfour Declaration",
+    "yearStart": 1917,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      -0.12,
+      51.5
+    ],
+    "region": "London",
+    "summary": "Britain endorsed a national home for the Jewish people in Palestine, with safeguards for existing non-Jewish communities’ civil and religious rights.",
+    "significance": "A wartime letter became a reference point for international administration.",
+    "impactOnJews": "Zionist leaders gained diplomatic recognition while Arab leaders protested the lack of political consultation.",
+    "worldPerceptionShift": "The letter left the final constitutional form open.",
+    "citations": [
+      {
+        "id": "bal",
+        "title": "Balfour Declaration · 2 November 1917",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/balfour.asp",
+        "status": "verified",
+        "excerpt": "the establishment in Palestine of a national home for the Jewish people"
+      },
+      {
+        "id": "mand",
+        "title": "Mandate for Palestine · 24 July 1922",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/Palmanda.Asp",
+        "status": "verified",
+        "excerpt": "Article 6 · Jewish immigration and settlement under suitable conditions, with safeguards for other sections of the population."
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "primarySourceQuote": "the establishment in Palestine of a national home for the Jewish people"
+  },
+  {
+    "id": "sanremo",
+    "title": "The San Remo conference",
+    "yearStart": 1920,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      7.78,
+      43.82
+    ],
+    "region": "San Remo",
+    "summary": "Allied powers assigned Britain responsibility for the Palestine mandate.",
+    "significance": "The postwar settlement incorporated the national-home undertaking.",
+    "impactOnJews": "Jewish organizations pursued formal standing in the administration.",
+    "worldPerceptionShift": "Representatives of local Arab communities contested decisions made by outside powers.",
+    "citations": [
+      {
+        "id": "mand",
+        "title": "Mandate for Palestine · 24 July 1922",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/Palmanda.Asp",
+        "status": "verified",
+        "excerpt": "Article 6 · Jewish immigration and settlement under suitable conditions, with safeguards for other sections of the population."
+      },
+      {
+        "id": "par",
+        "title": "Palestine debate · 17 November 1930",
+        "publisher": "UK Parliament · Hansard",
+        "sourceTier": 1,
+        "url": "https://api.parliament.uk/historic-hansard/commons/1930/nov/17/palestine",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "mandated",
+    "title": "The Mandate for Palestine",
+    "yearStart": 1922,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      6.14,
+      46.2
+    ],
+    "region": "Geneva",
+    "summary": "The League approved a text directing Britain to facilitate a Jewish national home and protect the rights of all inhabitants.",
+    "significance": "Article 6 paired immigration with safeguards for other sections of the population.",
+    "impactOnJews": "The Jewish Agency gained a formal advisory role.",
+    "worldPerceptionShift": "Interpretation of Britain’s obligations remained contested throughout the Mandate.",
+    "citations": [
+      {
+        "id": "mand",
+        "title": "Mandate for Palestine · 24 July 1922",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/Palmanda.Asp",
+        "status": "verified",
+        "excerpt": "Article 6 · Jewish immigration and settlement under suitable conditions, with safeguards for other sections of the population."
+      },
+      {
+        "id": "par",
+        "title": "Palestine debate · 17 November 1930",
+        "publisher": "UK Parliament · Hansard",
+        "sourceTier": 1,
+        "url": "https://api.parliament.uk/historic-hansard/commons/1930/nov/17/palestine",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "nuremberg",
+    "title": "The Nuremberg Laws",
+    "yearStart": 1935,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      11.08,
+      49.45
+    ],
+    "region": "Nuremberg",
+    "summary": "Nazi Germany stripped Jews of full citizenship and prohibited certain marriages and relationships.",
+    "significance": "Ancestry rules made racial persecution a bureaucratic process.",
+    "impactOnJews": "Conversion provided no exemption from classification by grandparents.",
+    "worldPerceptionShift": "A regime turned racial fiction into enforceable categories.",
+    "citations": [
+      {
+        "id": "race",
+        "title": "Anti-Jewish legislation before the war",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/anti-jewish-legislation-in-prewar-germany",
+        "status": "verified"
+      },
+      {
+        "id": "laws",
+        "title": "Nuremberg laws in contemporary newspapers",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 1,
+        "url": "https://newspapers.ushmm.org/events/hitler-announces-nuremberg-race-laws",
+        "status": "verified",
+        "excerpt": "History Unfolded · September 1935, announcement of the Reich Citizenship Law and Blood Protection Law."
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "paper",
+    "title": "The White Paper closes doors",
+    "yearStart": 1939,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      -0.12,
+      51.5
+    ],
+    "region": "London",
+    "summary": "British policy provided for up to 75,000 Jewish immigrants over five years subject to conditions, then required Arab consent.",
+    "significance": "The government sought to contain conflict as another world war approached.",
+    "impactOnJews": "Refugees faced tightening restrictions just as persecution in Europe intensified.",
+    "worldPerceptionShift": "Zionist leaders denounced a reversal of British commitments.",
+    "citations": [
+      {
+        "id": "white",
+        "title": "British White Paper of 1939",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/brwh1939.asp",
+        "status": "verified",
+        "excerpt": "Section II, paragraph 14 · five-year immigration schedule and subsequent Arab acquiescence."
+      },
+      {
+        "id": "mand",
+        "title": "Mandate for Palestine · 24 July 1922",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/Palmanda.Asp",
+        "status": "verified",
+        "excerpt": "Article 6 · Jewish immigration and settlement under suitable conditions, with safeguards for other sections of the population."
+      },
+      {
+        "id": "hol",
+        "title": "Introduction to the Holocaust",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20260407050701/https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "partition",
+    "title": "The UN Partition Plan",
+    "yearStart": 1947,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      -73.97,
+      40.75
+    ],
+    "region": "New York",
+    "summary": "The General Assembly recommended Arab and Jewish states, economic union and an international regime for Jerusalem.",
+    "significance": "The Jewish Agency accepted partition. Arab leaders rejected it, challenging its legitimacy and allocation of land.",
+    "impactOnJews": "Fighting between communities escalated as Britain prepared to leave.",
+    "worldPerceptionShift": "The recommended map differed from the armistice lines that followed.",
+    "citations": [
+      {
+        "id": "un",
+        "title": "Resolution 181 (II) · Future government of Palestine",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/210008/files/A_RES_181%28II%29-EN.pdf",
+        "status": "verified",
+        "excerpt": "Part I, A.3 and Part III · independent Arab and Jewish states and a special international regime for Jerusalem."
+      },
+      {
+        "id": "par2",
+        "title": "Palestine debate · 11 December 1947",
+        "publisher": "UK Parliament · Hansard",
+        "sourceTier": 1,
+        "url": "https://api.parliament.uk/historic-hansard/commons/1947/dec/11/palestine",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "vote75",
+    "title": "Resolution 3379",
+    "yearStart": 1975,
+    "eraId": "warpeace",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      -73.97,
+      40.75
+    ],
+    "region": "New York",
+    "summary": "The General Assembly equated Zionism with racism in a resolution adopted during the Cold War.",
+    "significance": "Soviet and allied diplomacy helped make the definition an international issue.",
+    "impactOnJews": "Many Jews regarded the equation as a denial of Jewish self-determination.",
+    "worldPerceptionShift": "The Assembly revoked that determination in 1991.",
+    "citations": [
+      {
+        "id": "zion",
+        "title": "Resolution 3379 (XXX)",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/189598",
+        "status": "verified",
+        "excerpt": "A/RES/3379 (XXX) · 10 November 1975, determination on Zionism."
+      },
+      {
+        "id": "revoke",
+        "title": "Resolution 46/86",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/135193?ln=en",
+        "status": "verified",
+        "excerpt": "A/RES/46/86 · 16 December 1991, revocation of the determination contained in resolution 3379."
+      },
+      {
+        "id": "tab",
+        "title": "Soviet Anti-Zionism and Contemporary Left Antisemitism",
+        "publisher": "Izabella Tabarovsky",
+        "sourceTier": 3,
+        "url": "https://fathomjournal.org/soviet-anti-zionism-and-contemporary-left-antisemitism",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "egypt",
+    "title": "Peace with Egypt",
+    "yearStart": 1979,
+    "eraId": "warpeace",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      -77.04,
+      38.9
+    ],
+    "region": "Washington",
+    "summary": "Egypt and Israel signed a treaty after the Camp David negotiations.",
+    "significance": "Israel agreed to withdraw from Sinai in stages and both states established diplomatic relations.",
+    "impactOnJews": "The agreement ended the state of war along Israel’s southwestern frontier.",
+    "worldPerceptionShift": "Egypt became the first Arab country to recognize Israel through a peace treaty.",
+    "citations": [
+      {
+        "id": "egy",
+        "title": "Egypt–Israel peace treaty · UNTS 17855",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201138/volume-1138-I-17855-English.pdf",
+        "status": "verified",
+        "excerpt": "Article I · termination of the state of war and withdrawal from Sinai."
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "accord",
+    "title": "The Oslo Accords",
+    "yearStart": 1993,
+    "eraId": "now",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      -77.04,
+      38.9
+    ],
+    "region": "Washington",
+    "summary": "Mutual recognition between Israel and the PLO accompanied a declaration of principles for interim self-government.",
+    "significance": "The agreement deferred borders, settlements, refugees and Jerusalem to later negotiations.",
+    "impactOnJews": "Hope for an end to conflict competed with fear of attacks and territorial concessions.",
+    "worldPerceptionShift": "Diplomatic recognition preceded agreement on a final settlement.",
+    "citations": [
+      {
+        "id": "oslo",
+        "title": "The Oslo Accords and Arab-Israeli peace",
+        "publisher": "US Office of the Historian",
+        "sourceTier": 2,
+        "url": "https://history.state.gov//milestones/1993-2000/oslo",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "conf",
+        "title": "Conflict and peace · official Israeli position",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/faq_peace_process_with_palestinians_dec_2009",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "jordan",
+    "title": "Peace with Jordan",
+    "yearStart": 1994,
+    "eraId": "now",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      35.16,
+      29.6
+    ],
+    "region": "Arava",
+    "summary": "Israel and Jordan established formal peace and agreed on boundaries and water arrangements.",
+    "significance": "Cooperation replaced decades of formal belligerency.",
+    "impactOnJews": "Crossings opened new routes for travel and commerce.",
+    "worldPerceptionShift": "Jordan’s special role at Muslim holy shrines in Jerusalem received recognition.",
+    "citations": [
+      {
+        "id": "jor",
+        "title": "Israel–Jordan treaty of peace",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/241-treaty-of-peace-between-the-state-of-israel-and-the-hashemite-kingdom-of-jordan--signed-in-the-arava--26-october-1994",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "abraham",
+    "title": "The Abraham Accords",
+    "yearStart": 2020,
+    "eraId": "now",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      -77.04,
+      38.9
+    ],
+    "region": "Washington",
+    "summary": "Israel normalized relations with the United Arab Emirates and Bahrain in September 2020.",
+    "significance": "Commercial and regional security interests supported formal cooperation.",
+    "impactOnJews": "Direct flights brought business travelers, tourists and Jewish visitors to Gulf states.",
+    "worldPerceptionShift": "Normalization proceeded without a final Israeli–Palestinian agreement.",
+    "citations": [
+      {
+        "id": "acc",
+        "title": "UAE–Israel treaty of normalization",
+        "publisher": "White House Archives",
+        "sourceTier": 1,
+        "url": "https://trumpwhitehouse.archives.gov/briefings-statements/abraham-accords-peace-agreement-treaty-of-peace-diplomatic-relations-and-full-normalization-between-the-united-arab-emirates-and-the-state-of-israel",
+        "status": "verified"
+      },
+      {
+        "id": "uae",
+        "title": "Statement on proposed UAE arms sales",
+        "publisher": "White House Archives",
+        "sourceTier": 1,
+        "url": "https://trumpwhitehouse.archives.gov/wp-content/uploads/2020/12/SAP_SJ_RES_77-80.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  }
+]

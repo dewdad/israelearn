@@ -1,0 +1,2515 @@
+[
+  {
+    "id": "villages",
+    "title": "Villages in the highlands",
+    "yearStart": -1200,
+    "eraId": "early",
+    "datasetScope": "antiquity_premodern",
+    "category": "culture",
+    "coordinates": [
+      35.25,
+      32.1
+    ],
+    "region": "Central highlands",
+    "summary": "Small farming villages spread across the central hills of Canaan as the Bronze Age city system weakened.",
+    "significance": "House plans, pottery and food remains preserve everyday decisions outside palace archives.",
+    "impactOnJews": "These sites form part of the debate over how early Israel emerged.",
+    "worldPerceptionShift": "Material similarities alone cannot identify every household’s ancestry.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "stele",
+    "title": "An Egyptian record of Israel",
+    "yearStart": -1200,
+    "eraId": "early",
+    "datasetScope": "antiquity_premodern",
+    "category": "culture",
+    "coordinates": [
+      32.61,
+      25.72
+    ],
+    "region": "Thebes",
+    "summary": "Merneptah’s victory inscription, dated around 1208 BCE, lists Israel among peoples encountered in Canaan.",
+    "significance": "A royal boast preserves an early independent reference to Israel.",
+    "impactOnJews": "It places a named people in the region before later royal inscriptions.",
+    "worldPerceptionShift": "A campaign text gives neither a census nor a border.",
+    "citations": [
+      {
+        "id": "mem",
+        "title": "Merneptah victory stela · Egyptian Museum JE 31408, fig. 31",
+        "publisher": "Israel Museum",
+        "sourceTier": 1,
+        "url": "https://museum.imj.org.il/en/exhibitions/2016/pharaoh-in-canaan/pdf/exodus-en.pdf",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20250424153850/https://museum.imj.org.il/en/exhibitions/2016/pharaoh-in-canaan/pdf/exodus-en.pdf"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "david",
+    "title": "David and Jerusalem",
+    "yearStart": -1000,
+    "eraId": "king",
+    "datasetScope": "antiquity_premodern",
+    "category": "geopolitics",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Biblical tradition tells of David capturing Jerusalem and making it his royal seat.",
+    "significance": "A hilltop stronghold became a political link between northern and southern groups in the account.",
+    "impactOnJews": "Jerusalem became central to memories of kingship.",
+    "worldPerceptionShift": "The later Tel Dan inscription attests a dynastic name. The extent of David’s rule remains debated.",
+    "citations": [
+      {
+        "id": "dan",
+        "title": "Tel Dan victory stele · IAA 1996-125, 1993-3162",
+        "publisher": "Israel Museum",
+        "sourceTier": 1,
+        "url": "https://www.imj.org.il/en/collections/371407-0",
+        "status": "verified",
+        "excerpt": "House of David"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "temple",
+    "title": "The First Temple",
+    "yearStart": -960,
+    "eraId": "king",
+    "datasetScope": "antiquity_premodern",
+    "category": "religion",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "According to the Book of Kings, Solomon built the First Temple in Jerusalem, making the city a center of Israelite worship.",
+    "significance": "The account describes cedar from Lebanon, skilled labor and a royal sanctuary. Building the Temple tied worship to the court and to trade along the coast.",
+    "impactOnJews": "The Temple became a focus of pilgrimage and, after its destruction, of prayer and longing for return.",
+    "worldPerceptionShift": "The date is traditional. The later Tel Dan inscription names a dynasty but cannot establish the Temple’s dimensions or the kingdom’s borders.",
+    "citations": [
+      {
+        "id": "kings",
+        "title": "1 Kings 6 · The building of the temple",
+        "publisher": "Mechon Mamre",
+        "sourceTier": 1,
+        "url": "https://mechon-mamre.org/p/pt/pt09a06.htm",
+        "status": "verified",
+        "excerpt": "1 Kings 6:1, 37–38 · Traditional account of construction in Solomon’s reign."
+      },
+      {
+        "id": "dan",
+        "title": "Tel Dan victory stele · IAA 1996-125, 1993-3162",
+        "publisher": "Israel Museum",
+        "sourceTier": 1,
+        "url": "https://www.imj.org.il/en/collections/371407-0",
+        "status": "verified",
+        "excerpt": "House of David"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "split",
+    "title": "Two kingdoms emerge",
+    "yearStart": -930,
+    "eraId": "div",
+    "datasetScope": "antiquity_premodern",
+    "category": "geopolitics",
+    "coordinates": [
+      35.28,
+      32.22
+    ],
+    "region": "Shechem",
+    "summary": "Kings describes a dispute over royal labor demands splitting the monarchy into northern Israel and southern Judah.",
+    "significance": "The kingdoms developed different capitals, sanctuaries and alliances.",
+    "impactOnJews": "Jerusalem remained Judah’s center while Samaria later became Israel’s capital.",
+    "worldPerceptionShift": "Inscriptions illuminate the two kingdoms more clearly than their precise moment of separation.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "dan",
+        "title": "Tel Dan victory stele · IAA 1996-125, 1993-3162",
+        "publisher": "Israel Museum",
+        "sourceTier": 1,
+        "url": "https://www.imj.org.il/en/collections/371407-0",
+        "status": "verified",
+        "excerpt": "House of David"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "danstone",
+    "title": "The House of David",
+    "yearStart": -840,
+    "eraId": "div",
+    "datasetScope": "antiquity_premodern",
+    "category": "culture",
+    "coordinates": [
+      35.65,
+      33.25
+    ],
+    "region": "Tel Dan",
+    "summary": "An Aramaic victory inscription from Tel Dan refers to the House of David.",
+    "significance": "A rival ruler recorded a dynastic name in a claim of victory.",
+    "impactOnJews": "The inscription offers an external point of reference for Judah’s royal tradition.",
+    "worldPerceptionShift": "Fragments and missing lines constrain reconstructions of the campaign.",
+    "citations": [
+      {
+        "id": "dan",
+        "title": "Tel Dan victory stele · IAA 1996-125, 1993-3162",
+        "publisher": "Israel Museum",
+        "sourceTier": 1,
+        "url": "https://www.imj.org.il/en/collections/371407-0",
+        "status": "verified",
+        "excerpt": "House of David"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "secondtemple",
+    "title": "The Second Temple",
+    "yearStart": -515,
+    "eraId": "second",
+    "datasetScope": "antiquity_premodern",
+    "category": "religion",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Returnees and local communities completed a new sanctuary under Persian rule around 516–515 BCE.",
+    "significance": "The Temple could function without an independent monarchy.",
+    "impactOnJews": "Pilgrims and gifts connected Jerusalem to communities abroad.",
+    "worldPerceptionShift": "Religious restoration and political independence occurred on different timelines.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "alex",
+    "title": "Alexander takes the coast",
+    "yearStart": -332,
+    "eraId": "second",
+    "datasetScope": "antiquity_premodern",
+    "category": "geopolitics",
+    "coordinates": [
+      35.2,
+      33.27
+    ],
+    "region": "Tyre",
+    "summary": "Alexander’s conquest displaced Persian rule and opened the region to competing Hellenistic dynasties.",
+    "significance": "Ports connected armies and merchants across the eastern Mediterranean.",
+    "impactOnJews": "Greek joined Hebrew and Aramaic in Jewish cultural life.",
+    "worldPerceptionShift": "Jewish responses to Greek culture varied by place and generation.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "revolt",
+    "title": "The Maccabean revolt",
+    "yearStart": -167,
+    "eraId": "second",
+    "datasetScope": "antiquity_premodern",
+    "category": "religion",
+    "coordinates": [
+      35.01,
+      31.9
+    ],
+    "region": "Modiin",
+    "summary": "Restrictions under Antiochus IV and conflict over the high priesthood helped ignite a revolt in Judea.",
+    "significance": "Rural insurgents challenged a powerful dynasty already facing rival claims.",
+    "impactOnJews": "The rededication of the Temple became the basis of Hanukkah.",
+    "worldPerceptionShift": "Ancient accounts also describe conflict among Jews over authority and practice.",
+    "citations": [
+      {
+        "id": "macc",
+        "title": "1 Maccabees 4 · The battle of Emmaus",
+        "publisher": "USCCB",
+        "sourceTier": 1,
+        "url": "https://bible.usccb.org/bible/1maccabees/4",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "hasm",
+    "title": "Hasmonean independence",
+    "yearStart": -142,
+    "eraId": "second",
+    "datasetScope": "antiquity_premodern",
+    "category": "geopolitics",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Simon secured relief from Seleucid tribute as dynastic struggles weakened outside rule.",
+    "significance": "Priestly leadership expanded into territorial government.",
+    "impactOnJews": "Jewish rulers minted coins and negotiated with foreign powers.",
+    "worldPerceptionShift": "The dynasty’s expansion raised new disputes over identity and authority.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "herod",
+    "title": "Herod rebuilds the Temple",
+    "yearStart": -20,
+    "eraId": "second",
+    "datasetScope": "antiquity_premodern",
+    "category": "culture",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Herod began a vast expansion of the Temple complex around 20 BCE.",
+    "significance": "Retaining walls supported an enormous new platform.",
+    "impactOnJews": "Pilgrims encountered a monumental sanctuary built under Roman patronage.",
+    "worldPerceptionShift": "Surviving masonry illustrates the scale of the platform.",
+    "citations": [
+      {
+        "id": "met",
+        "title": "The Eastern Mediterranean and Syria, 1–500 CE",
+        "publisher": "Metropolitan Museum of Art",
+        "sourceTier": 2,
+        "url": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "mishnah",
+    "title": "The Mishnah takes shape",
+    "yearStart": 200,
+    "eraId": "rab",
+    "datasetScope": "antiquity_premodern",
+    "category": "culture",
+    "coordinates": [
+      35.28,
+      32.75
+    ],
+    "region": "Sepphoris",
+    "summary": "Tradition associates Judah ha-Nasi with the compilation of the Mishnah in Galilee around 200 CE.",
+    "significance": "A structured collection preserved competing rulings and arguments.",
+    "impactOnJews": "Later generations studied its Hebrew text in the land and Babylonia.",
+    "worldPerceptionShift": "Its debates offer a window into rabbinic priorities.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "byz",
+    "title": "Christian imperial patronage",
+    "yearStart": 330,
+    "eraId": "rab",
+    "datasetScope": "antiquity_premodern",
+    "category": "religion",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Constantine’s patronage reshaped Jerusalem as churches rose at sites associated with Jesus.",
+    "significance": "Imperial funding and pilgrimage transformed the city’s sacred geography.",
+    "impactOnJews": "Jewish communities continued in Galilee under changing legal constraints.",
+    "worldPerceptionShift": "Visitors’ accounts increasingly described the region through Christian sacred history.",
+    "citations": [
+      {
+        "id": "met",
+        "title": "The Eastern Mediterranean and Syria, 1–500 CE",
+        "publisher": "Metropolitan Museum of Art",
+        "sourceTier": 2,
+        "url": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "talmud",
+    "title": "The Babylonian Talmud",
+    "yearStart": 500,
+    "eraId": "rab",
+    "datasetScope": "antiquity_premodern",
+    "category": "culture",
+    "coordinates": [
+      44.43,
+      32.25
+    ],
+    "region": "Sura",
+    "summary": "Generations of scholars in Sasanian Babylonia developed discussions around the Mishnah.",
+    "significance": "Academies linked distant communities through legal questions and teaching.",
+    "impactOnJews": "The Babylonian Talmud became foundational to Jewish learning alongside the earlier Jerusalem Talmud.",
+    "worldPerceptionShift": "The date marks a long editorial process.",
+    "citations": [
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "lewis",
+        "title": "The Jews of Islam",
+        "publisher": "Bernard Lewis",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "spain",
+    "title": "Jewish life in al-Andalus",
+    "yearStart": 950,
+    "eraId": "islam",
+    "datasetScope": "antiquity_premodern",
+    "category": "culture",
+    "coordinates": [
+      -4.78,
+      37.88
+    ],
+    "region": "Córdoba",
+    "summary": "Patronage at the court of Córdoba supported diplomacy, medicine and Hebrew poetry.",
+    "significance": "Arabic scholarship connected Iberian Jews to a wider intellectual world.",
+    "impactOnJews": "Poets adapted Arabic forms for secular and religious Hebrew verse.",
+    "worldPerceptionShift": "The label Golden Age can obscure differences across cities and rulers.",
+    "citations": [
+      {
+        "id": "lewis",
+        "title": "The Jews of Islam",
+        "publisher": "Bernard Lewis",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "granada",
+    "title": "Violence in Granada",
+    "yearStart": 1066,
+    "eraId": "islam",
+    "datasetScope": "antiquity_premodern",
+    "category": "antisemitism",
+    "coordinates": [
+      -3.6,
+      37.18
+    ],
+    "region": "Granada",
+    "summary": "A mob killed Jewish vizier Joseph ibn Naghrela and attacked Granada’s Jewish community.",
+    "significance": "Court rivalry and anti-Jewish incitement converged.",
+    "impactOnJews": "The violence shattered the security that elite patronage seemed to offer.",
+    "worldPerceptionShift": "One city’s experience complicates generalizations about medieval coexistence.",
+    "citations": [
+      {
+        "id": "lewis",
+        "title": "The Jews of Islam",
+        "publisher": "Bernard Lewis",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "nir",
+        "title": "Anti-Judaism · The Western Tradition",
+        "publisher": "David Nirenberg",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "fez",
+    "title": "Upheaval in Fez",
+    "yearStart": 1465,
+    "eraId": "crus",
+    "datasetScope": "antiquity_premodern",
+    "category": "antisemitism",
+    "coordinates": [
+      -5.0,
+      34.04
+    ],
+    "region": "Fez",
+    "summary": "A revolt against the Marinid ruler brought lethal violence against Jews in Fez.",
+    "significance": "Hostility toward court officials was directed at a wider community.",
+    "impactOnJews": "Families faced killing and coerced conversion.",
+    "worldPerceptionShift": "Political crisis could quickly undermine legal protection.",
+    "citations": [
+      {
+        "id": "lewis",
+        "title": "The Jews of Islam",
+        "publisher": "Bernard Lewis",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "safed",
+    "title": "Safed and Jewish law",
+    "yearStart": 1563,
+    "eraId": "ott",
+    "datasetScope": "antiquity_premodern",
+    "category": "culture",
+    "coordinates": [
+      35.49,
+      32.97
+    ],
+    "region": "Safed",
+    "summary": "Joseph Karo completed the Shulchan Aruch in Safed in the sixteenth century.",
+    "significance": "Sephardi immigration and Mediterranean trade sustained a scholarly center.",
+    "impactOnJews": "Printing carried its treatment of daily religious practice across continents.",
+    "worldPerceptionShift": "Later commentaries preserved regional differences alongside the common text.",
+    "citations": [
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "revival",
+    "title": "Hebrew returns to daily life",
+    "yearStart": 1881,
+    "eraId": "return",
+    "datasetScope": "modern",
+    "category": "culture",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Eliezer Ben-Yehuda arrived in Jerusalem and promoted Hebrew as a household language.",
+    "significance": "Schools, newspapers and families gradually built a shared spoken vocabulary.",
+    "impactOnJews": "Newcomers with different mother tongues gained a common public language.",
+    "worldPerceptionShift": "Revival drew on centuries of literary and religious use.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "ali",
+        "title": "Aliya · waves of immigration",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliya",
+        "status": "verified"
+      },
+      {
+        "id": "israel",
+        "title": "Israel · A History",
+        "publisher": "Anita Shapira",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "first",
+    "title": "The First Aliyah",
+    "yearStart": 1882,
+    "eraId": "return",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      34.8,
+      31.97
+    ],
+    "region": "Rishon LeZion",
+    "summary": "About 35,000 Jews arrived in Ottoman Palestine, including groups from Eastern Europe and Yemen.",
+    "significance": "Pogroms, religious ties and national aspirations shaped different decisions to migrate.",
+    "impactOnJews": "Some founded agricultural colonies. Difficult conditions led others to leave.",
+    "worldPerceptionShift": "The word aliyah, ascent, gave migration an explicitly Jewish frame.",
+    "citations": [
+      {
+        "id": "ali",
+        "title": "Aliya · waves of immigration",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliya",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "israel",
+        "title": "Israel · A History",
+        "publisher": "Anita Shapira",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1903
+  },
+  {
+    "id": "basel",
+    "title": "The First Zionist Congress",
+    "yearStart": 1897,
+    "eraId": "return",
+    "datasetScope": "modern",
+    "category": "geopolitics",
+    "coordinates": [
+      7.59,
+      47.56
+    ],
+    "region": "Basel",
+    "summary": "Delegates in Basel organized a movement for a publicly secured Jewish home in Palestine.",
+    "significance": "Herzl turned scattered initiatives into international diplomacy.",
+    "impactOnJews": "Supporters created institutions to fund and organize settlement.",
+    "worldPerceptionShift": "Jewish opinion remained divided over nationalism, emancipation and religion.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "ali",
+        "title": "Aliya · waves of immigration",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliya",
+        "status": "verified"
+      },
+      {
+        "id": "israel",
+        "title": "Israel · A History",
+        "publisher": "Anita Shapira",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "forgery",
+    "title": "The Protocols forgery",
+    "yearStart": 1903,
+    "eraId": "return",
+    "datasetScope": "modern",
+    "category": "antisemitism",
+    "coordinates": [
+      30.31,
+      59.94
+    ],
+    "region": "Saint Petersburg",
+    "summary": "A Russian newspaper serialized a fabricated account of a Jewish plot for world control.",
+    "significance": "The text recycled earlier political satire and supplied a scapegoat for social change.",
+    "impactOnJews": "Readers were encouraged to treat unrelated Jewish individuals as a coordinated enemy.",
+    "worldPerceptionShift": "Journalists exposed plagiarism in 1921, yet translations continued to circulate.",
+    "citations": [
+      {
+        "id": "proto",
+        "title": "Protocols of the Elders of Zion · key dates",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion-key-dates",
+        "status": "verified",
+        "excerpt": "1921 · The Times prints Philip Graves’s evidence of plagiarism."
+      },
+      {
+        "id": "prop",
+        "title": "500 years of antisemitic propaganda",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://www.ushmm.org/pl/collections/the-museums-collections/collections-highlights/500-years-of-antisemitic-propaganda",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "second",
+    "title": "The Second Aliyah",
+    "yearStart": 1904,
+    "eraId": "return",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      35.58,
+      32.71
+    ],
+    "region": "Degania",
+    "summary": "Around 40,000 Jews arrived before World War I, many from the Russian Empire.",
+    "significance": "Labor activists experimented with cooperative agriculture and organized self-defense.",
+    "impactOnJews": "Communal settlements and Hebrew schools shaped the growing Yishuv.",
+    "worldPerceptionShift": "Labor politics also sharpened disputes over employment and land.",
+    "citations": [
+      {
+        "id": "ali",
+        "title": "Aliya · waves of immigration",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliya",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "israel",
+        "title": "Israel · A History",
+        "publisher": "Anita Shapira",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1914
+  },
+  {
+    "id": "city",
+    "title": "A new city beside Jaffa",
+    "yearStart": 1909,
+    "eraId": "return",
+    "datasetScope": "modern",
+    "category": "culture",
+    "coordinates": [
+      34.78,
+      32.08
+    ],
+    "region": "Tel Aviv",
+    "summary": "A housing society laid out a new neighborhood on dunes north of Jaffa.",
+    "significance": "Planned streets and Hebrew civic institutions helped a suburb become a city.",
+    "impactOnJews": "Tel Aviv became a center of publishing, business and theater.",
+    "worldPerceptionShift": "Its growth added an urban dimension to a movement often depicted through farms.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "ali",
+        "title": "Aliya · waves of immigration",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliya",
+        "status": "verified"
+      },
+      {
+        "id": "israel",
+        "title": "Israel · A History",
+        "publisher": "Anita Shapira",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "wwi",
+    "title": "The end of Ottoman rule",
+    "yearStart": 1917,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "geopolitics",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "British forces entered Jerusalem in December 1917. The Ottoman front collapsed the following year.",
+    "significance": "Military occupation preceded a League of Nations mandate.",
+    "impactOnJews": "The Yishuv now dealt with British officials over immigration and development.",
+    "worldPerceptionShift": "Arab and Jewish national movements pursued conflicting expectations of the postwar order.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "par",
+        "title": "Palestine debate · 17 November 1930",
+        "publisher": "UK Parliament · Hansard",
+        "sourceTier": 1,
+        "url": "https://api.parliament.uk/historic-hansard/commons/1930/nov/17/palestine",
+        "status": "verified"
+      },
+      {
+        "id": "mand",
+        "title": "Mandate for Palestine · 24 July 1922",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/Palmanda.Asp",
+        "status": "verified",
+        "excerpt": "Article 6 · Jewish immigration and settlement under suitable conditions, with safeguards for other sections of the population."
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1918
+  },
+  {
+    "id": "thirdwave",
+    "title": "The Third Aliyah",
+    "yearStart": 1919,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      34.99,
+      32.82
+    ],
+    "region": "Haifa",
+    "summary": "Around 35,000 immigrants arrived amid revolution and pogroms in Eastern Europe.",
+    "significance": "Public works and agricultural settlements provided employment.",
+    "impactOnJews": "Workers built roads and cooperatives and developed national labor institutions.",
+    "worldPerceptionShift": "Immigration became intertwined with the emerging mandate system.",
+    "citations": [
+      {
+        "id": "third",
+        "title": "The Third Aliyah",
+        "publisher": "Ministry of Aliyah and Integration",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/the-aliya-story?chapterIndex=4",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1923
+  },
+  {
+    "id": "fourthwave",
+    "title": "The Fourth Aliyah",
+    "yearStart": 1924,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      34.78,
+      32.08
+    ],
+    "region": "Tel Aviv",
+    "summary": "More than 67,000 immigrants arrived in this period in the Ministry of Aliyah’s series, many from Poland.",
+    "significance": "American immigration quotas and economic pressures redirected some families.",
+    "impactOnJews": "New arrivals invested in urban workshops, shops and construction.",
+    "worldPerceptionShift": "Different end dates account for variation between historical estimates.",
+    "citations": [
+      {
+        "id": "fourth",
+        "title": "The Fourth Aliyah",
+        "publisher": "Ministry of Aliyah and Integration",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/the-aliya-story?chapterIndex=5",
+        "status": "verified"
+      },
+      {
+        "id": "ali",
+        "title": "Aliya · waves of immigration",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliya",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1928
+  },
+  {
+    "id": "fifthwave",
+    "title": "The Fifth Aliyah",
+    "yearStart": 1929,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      34.99,
+      32.82
+    ],
+    "region": "Haifa",
+    "summary": "Immigration accelerated after the Nazi seizure of power. Doctors, musicians, craftspeople and business owners reached Mandatory Palestine.",
+    "significance": "Flight from persecution intersected with an expanding urban economy.",
+    "impactOnJews": "New arrivals built hospitals, factories and cultural institutions.",
+    "worldPerceptionShift": "The need for refuge intensified as governments restricted entry.",
+    "citations": [
+      {
+        "id": "fifth",
+        "title": "The Fifth Aliyah",
+        "publisher": "Ministry of Aliyah and Integration",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/aliyah_5",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "hol",
+        "title": "Introduction to the Holocaust",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20260407050701/https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1939
+  },
+  {
+    "id": "arabrevolt",
+    "title": "The Arab Revolt",
+    "yearStart": 1936,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "geopolitics",
+    "coordinates": [
+      34.75,
+      32.05
+    ],
+    "region": "Jaffa",
+    "summary": "A general strike and armed revolt challenged British rule and Jewish immigration in Palestine.",
+    "significance": "Britain suppressed the revolt and reconsidered partition and immigration policy.",
+    "impactOnJews": "Attacks on Jewish communities accelerated defense organization. British repression weakened Palestinian leadership.",
+    "worldPerceptionShift": "The revolt exposed the failure to reconcile competing national demands.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "white",
+        "title": "British White Paper of 1939",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/brwh1939.asp",
+        "status": "verified",
+        "excerpt": "Section II, paragraph 14 · five-year immigration schedule and subsequent Arab acquiescence."
+      },
+      {
+        "id": "mand",
+        "title": "Mandate for Palestine · 24 July 1922",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/Palmanda.Asp",
+        "status": "verified",
+        "excerpt": "Article 6 · Jewish immigration and settlement under suitable conditions, with safeguards for other sections of the population."
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1939
+  },
+  {
+    "id": "shoah",
+    "title": "The Shoah",
+    "yearStart": 1933,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "antisemitism",
+    "coordinates": [
+      13.4,
+      52.52
+    ],
+    "region": "Berlin",
+    "summary": "Nazi Germany and its collaborators murdered six million Jews in the Holocaust. Persecution escalated from exclusion to deportation, mass shootings and killing centers.",
+    "significance": "Occupation and collaboration extended genocide across Europe.",
+    "impactOnJews": "Entire communities disappeared. Survivors faced destroyed homes and closed borders.",
+    "worldPerceptionShift": "Survivor testimony and perpetrator records document the organization of genocide.",
+    "citations": [
+      {
+        "id": "hol",
+        "title": "Introduction to the Holocaust",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20260407050701/https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust?parent=en%2F10917"
+      },
+      {
+        "id": "race",
+        "title": "Anti-Jewish legislation before the war",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/anti-jewish-legislation-in-prewar-germany",
+        "status": "verified"
+      },
+      {
+        "id": "demo",
+        "title": "On the Occasion of Holocaust Day, 2026",
+        "publisher": "Israel Central Bureau of Statistics",
+        "sourceTier": 2,
+        "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/105/11_26_105e.pdf",
+        "status": "verified",
+        "excerpt": "Jews in Israel and Throughout the World · 1939, 1948 and 2025 benchmarks."
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1945
+  },
+  {
+    "id": "farhud",
+    "title": "The Farhud",
+    "yearStart": 1941,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "antisemitism",
+    "coordinates": [
+      44.37,
+      33.32
+    ],
+    "region": "Baghdad",
+    "summary": "On June 1 and 2, Jews in Baghdad faced lethal attacks and looting after the collapse of a pro-Axis government.",
+    "significance": "A power vacuum, local agitation and Nazi propaganda converged.",
+    "impactOnJews": "The pogrom shook confidence in citizenship among Iraqi Jews.",
+    "worldPerceptionShift": "Many stayed and rebuilt before a much larger departure a decade later.",
+    "citations": [
+      {
+        "id": "far",
+        "title": "The Farhud",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/narrative/10636/en",
+        "status": "verified"
+      },
+      {
+        "id": "iraq",
+        "title": "Iraq · community history",
+        "publisher": "Yad Vashem",
+        "sourceTier": 2,
+        "url": "https://wwv.yadvashem.org/odot_pdf/microsoft%20word%20-%20323.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "refuge",
+    "title": "The Exodus refugee ship",
+    "yearStart": 1947,
+    "eraId": "mandate",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      34.99,
+      32.82
+    ],
+    "region": "Haifa",
+    "summary": "British forces intercepted the Exodus carrying Holocaust survivors and other Jewish displaced people.",
+    "significance": "Passengers were eventually forced ashore in Germany.",
+    "impactOnJews": "The voyage dramatized the gap between the need for refuge and immigration quotas.",
+    "worldPerceptionShift": "Images of survivors under guard drew international attention.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "par2",
+        "title": "Palestine debate · 11 December 1947",
+        "publisher": "UK Parliament · Hansard",
+        "sourceTier": 1,
+        "url": "https://api.parliament.uk/historic-hansard/commons/1947/dec/11/palestine",
+        "status": "verified"
+      },
+      {
+        "id": "white",
+        "title": "British White Paper of 1939",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/brwh1939.asp",
+        "status": "verified",
+        "excerpt": "Section II, paragraph 14 · five-year immigration schedule and subsequent Arab acquiescence."
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "independence",
+    "title": "Israel declares independence",
+    "yearStart": 1948,
+    "eraId": "state",
+    "datasetScope": "modern",
+    "category": "geopolitics",
+    "coordinates": [
+      34.78,
+      32.08
+    ],
+    "region": "Tel Aviv",
+    "summary": "On May 14, David Ben-Gurion read the declaration establishing the State of Israel as British rule ended.",
+    "significance": "State institutions assumed responsibility for defense, immigration and citizenship.",
+    "impactOnJews": "Jewish self-government offered a route to citizenship for refugees.",
+    "worldPerceptionShift": "Recognition came quickly from some powers while neighboring governments opposed the new state.",
+    "citations": [
+      {
+        "id": "decl",
+        "title": "Declaration of Establishment of State of Israel",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/declaration-of-establishment-state-of-israel",
+        "status": "verified",
+        "excerpt": "14 May 1948 · proclamation of statehood and pledge of equality of social and political rights."
+      },
+      {
+        "id": "un",
+        "title": "Resolution 181 (II) · Future government of Palestine",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/210008/files/A_RES_181%28II%29-EN.pdf",
+        "status": "verified",
+        "excerpt": "Part I, A.3 and Part III · independent Arab and Jewish states and a special international regime for Jerusalem."
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "exodus",
+    "title": "An exodus from Arab lands",
+    "yearStart": 1948,
+    "eraId": "state",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      44.37,
+      33.32
+    ],
+    "region": "Baghdad",
+    "summary": "Roughly 850,000 Jews left Arab countries over the following decades in commonly cited estimates. Scope and totals differ by source.",
+    "significance": "Expulsion, violence, legal restrictions, decolonization and Zionist aspirations varied in weight by country.",
+    "impactOnJews": "Many Mizrahi and Sephardi families rebuilt in Israel, France and the Americas, often after losing property.",
+    "worldPerceptionShift": "Country histories complicate any single account of voluntary departure or forced flight.",
+    "citations": [
+      {
+        "id": "mena",
+        "title": "Jewish refugees from Arab lands and Iran",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/jewish-refugees-expelled-from-arab-lands-and-from-iran-30-november-2017",
+        "status": "verified"
+      },
+      {
+        "id": "jews",
+        "title": "The Jewish world · migration and lost communities",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-2018/en/English_ABOUT_ISRAEL_PDF_Israel%20Jewish%20World%202018.pdf",
+        "status": "verified",
+        "excerpt": "The Lost Communities of the Arab World · population estimates for 1948 and 1968."
+      },
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      },
+      {
+        "id": "iraq",
+        "title": "Iraq · community history",
+        "publisher": "Yad Vashem",
+        "sourceTier": 2,
+        "url": "https://wwv.yadvashem.org/odot_pdf/microsoft%20word%20-%20323.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1972
+  },
+  {
+    "id": "yemen",
+    "title": "On Eagles’ Wings",
+    "yearStart": 1949,
+    "eraId": "state",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      45.03,
+      12.79
+    ],
+    "region": "Aden",
+    "summary": "Around 50,000 Jews from Yemen and nearby communities were brought to Israel via Aden.",
+    "significance": "An organized airlift compressed a difficult migration into months.",
+    "impactOnJews": "Newcomers faced transit camps and major inequalities in housing and services.",
+    "worldPerceptionShift": "The operation is also known as Magic Carpet.",
+    "citations": [
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      },
+      {
+        "id": "jews",
+        "title": "The Jewish world · migration and lost communities",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-2018/en/English_ABOUT_ISRAEL_PDF_Israel%20Jewish%20World%202018.pdf",
+        "status": "verified",
+        "excerpt": "The Lost Communities of the Arab World · population estimates for 1948 and 1968."
+      },
+      {
+        "id": "mena",
+        "title": "Jewish refugees from Arab lands and Iran",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/jewish-refugees-expelled-from-arab-lands-and-from-iran-30-november-2017",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1950
+  },
+  {
+    "id": "iraqali",
+    "title": "From Baghdad to Israel",
+    "yearStart": 1950,
+    "eraId": "state",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      44.37,
+      33.32
+    ],
+    "region": "Baghdad",
+    "summary": "A denaturalization law and later property freezes accompanied the mass departure of Iraqi Jews.",
+    "significance": "A narrow registration window forced families to make consequential decisions quickly.",
+    "impactOnJews": "More than 120,000 people left for Israel in the early years of statehood.",
+    "worldPerceptionShift": "A major center of Jewish learning and commerce shrank rapidly.",
+    "citations": [
+      {
+        "id": "iraq",
+        "title": "Iraq · community history",
+        "publisher": "Yad Vashem",
+        "sourceTier": 2,
+        "url": "https://wwv.yadvashem.org/odot_pdf/microsoft%20word%20-%20323.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "mena",
+        "title": "Jewish refugees from Arab lands and Iran",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/jewish-refugees-expelled-from-arab-lands-and-from-iran-30-november-2017",
+        "status": "verified"
+      },
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1951
+  },
+  {
+    "id": "moses",
+    "title": "Operation Moses",
+    "yearStart": 1984,
+    "eraId": "warpeace",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      37.47,
+      12.61
+    ],
+    "region": "Gondar",
+    "summary": "Ethiopian Jews traveled on foot to Sudan before a covert airlift to Israel.",
+    "significance": "A secret transit route offered escape amid famine and conflict.",
+    "impactOnJews": "Thousands reached Israel while others died en route or remained separated from family.",
+    "worldPerceptionShift": "Later operations sought to reunite families.",
+    "citations": [
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1985
+  },
+  {
+    "id": "intifada",
+    "title": "The First Intifada",
+    "yearStart": 1987,
+    "eraId": "warpeace",
+    "datasetScope": "modern",
+    "category": "geopolitics",
+    "coordinates": [
+      34.49,
+      31.53
+    ],
+    "region": "Jabalia",
+    "summary": "A Palestinian uprising began in Gaza and spread to the West Bank, combining strikes, protests and violent attacks.",
+    "significance": "Local organizing challenged the sustainability of military administration. Israeli forces imposed curfews and made widespread arrests.",
+    "impactOnJews": "Israeli civilians and soldiers faced violence and an intensifying debate over occupation.",
+    "worldPerceptionShift": "The uprising drew international attention to Palestinian demands for self-determination.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "oslo",
+        "title": "The Oslo Accords and Arab-Israeli peace",
+        "publisher": "US Office of the Historian",
+        "sourceTier": 2,
+        "url": "https://history.state.gov//milestones/1993-2000/oslo",
+        "status": "verified"
+      },
+      {
+        "id": "conf",
+        "title": "Conflict and peace · official Israeli position",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/faq_peace_process_with_palestinians_dec_2009",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1993
+  },
+  {
+    "id": "soviet",
+    "title": "The Soviet gates open",
+    "yearStart": 1989,
+    "eraId": "warpeace",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      37.62,
+      55.75
+    ],
+    "region": "Moscow",
+    "summary": "Relaxed exit rules and Soviet collapse enabled mass immigration from across the former USSR.",
+    "significance": "Family networks and state absorption programs helped direct the movement.",
+    "impactOnJews": "Russian-speaking newcomers reshaped Israeli science, music, politics and urban life.",
+    "worldPerceptionShift": "The movement ended decades of campaigns on behalf of refuseniks.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      },
+      {
+        "id": "jews",
+        "title": "The Jewish world · migration and lost communities",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-2018/en/English_ABOUT_ISRAEL_PDF_Israel%20Jewish%20World%202018.pdf",
+        "status": "verified",
+        "excerpt": "The Lost Communities of the Arab World · population estimates for 1948 and 1968."
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 2001
+  },
+  {
+    "id": "solomon",
+    "title": "Operation Solomon",
+    "yearStart": 1991,
+    "eraId": "now",
+    "datasetScope": "modern",
+    "category": "aliyah",
+    "coordinates": [
+      38.75,
+      9.02
+    ],
+    "region": "Addis Ababa",
+    "summary": "On May 24–25, more than 14,300 Ethiopian Jews were flown from Addis Ababa to Israel.",
+    "significance": "Negotiators secured a brief window as the Ethiopian regime collapsed.",
+    "impactOnJews": "Families reunited after years of separation and faced new struggles over integration.",
+    "worldPerceptionShift": "The scale of the airlift became a symbol of collective responsibility.",
+    "citations": [
+      {
+        "id": "eth",
+        "title": "Operation Solomon",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/operation-solomon",
+        "status": "verified"
+      },
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "secondint",
+    "title": "The Second Intifada",
+    "yearStart": 2000,
+    "eraId": "now",
+    "datasetScope": "modern",
+    "category": "geopolitics",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "After failed negotiations and rising tensions, demonstrations and clashes escalated into sustained violence.",
+    "significance": "Suicide bombings targeting Israeli civilians, Israeli military operations and movement restrictions reshaped daily life.",
+    "impactOnJews": "Attacks on buses and public places eroded confidence in peace. Palestinian communities suffered extensive losses and disruption.",
+    "worldPerceptionShift": "Arguments over security and rights hardened around the separation barrier.",
+    "citations": [
+      {
+        "id": "int",
+        "title": "Defense archives · 2000–2005",
+        "publisher": "Israel Ministry of Defense",
+        "sourceTier": 2,
+        "url": "https://archives.mod.gov.il/sites/English/theTimeAxis/Pages/2000-2005.aspx",
+        "status": "verified"
+      },
+      {
+        "id": "conf",
+        "title": "Conflict and peace · official Israeli position",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/faq_peace_process_with_palestinians_dec_2009",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 2005
+  },
+  {
+    "id": "withdraw",
+    "title": "Gaza disengagement",
+    "yearStart": 2005,
+    "eraId": "now",
+    "datasetScope": "modern",
+    "category": "geopolitics",
+    "coordinates": [
+      34.46,
+      31.5
+    ],
+    "region": "Gaza",
+    "summary": "Israel evacuated all settlements in Gaza and four in the northern West Bank, withdrawing permanent ground forces from Gaza.",
+    "significance": "Israel retained control over important access routes, airspace and maritime approaches. Egypt controlled its side of Rafah.",
+    "impactOnJews": "Evacuated families resettled within Israel. Rocket fire remained a security threat.",
+    "worldPerceptionShift": "The legal implications of continuing external control remained disputed.",
+    "citations": [
+      {
+        "id": "gaza",
+        "title": "Disengagement from Gaza and northern Samaria",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/israel-s-disengagement-from-gaza-and-north-samaria",
+        "status": "verified"
+      },
+      {
+        "id": "int",
+        "title": "Defense archives · 2000–2005",
+        "publisher": "Israel Ministry of Defense",
+        "sourceTier": 2,
+        "url": "https://archives.mod.gov.il/sites/English/theTimeAxis/Pages/2000-2005.aspx",
+        "status": "verified"
+      },
+      {
+        "id": "conf",
+        "title": "Conflict and peace · official Israeli position",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/faq_peace_process_with_palestinians_dec_2009",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "october",
+    "title": "October 7, 2023",
+    "yearStart": 2023,
+    "eraId": "now",
+    "datasetScope": "modern",
+    "category": "geopolitics",
+    "coordinates": [
+      34.49,
+      31.42
+    ],
+    "region": "Be’eri",
+    "summary": "Hamas-led attackers breached the Gaza perimeter, murdered civilians in Israeli communities and at a music festival, attacked military posts and took hostages into Gaza.",
+    "significance": "Survivors describe hours without rescue. A UN mission found reasonable grounds to believe conflict-related sexual violence occurred at several locations and clear and convincing information of sexual violence against some hostages.",
+    "impactOnJews": "Families mourned victims, searched for captives and evacuated border towns. The ensuing war brought widespread death and displacement in Gaza.",
+    "worldPerceptionShift": "Testimony, official lists and specialist assessments answer different questions. The UN mission did not conduct a full criminal investigation.",
+    "citations": [
+      {
+        "id": "roberts",
+        "title": "7 October Parliamentary Commission Report · second edition",
+        "publisher": "UK–Israel All-Party Parliamentary Group",
+        "sourceTier": 1,
+        "url": "https://www.7octparliamentarycommission.co.uk/s/Second-Edition-7-October-Parliamentary-Commission-Report.pdf",
+        "status": "verified",
+        "excerpt": "Informal parliamentary group inquiry. Neither House of Parliament approved this publication."
+      },
+      {
+        "id": "laad",
+        "title": "Commemoration · access to the La’ad register",
+        "publisher": "National Insurance Institute of Israel",
+        "sourceTier": 1,
+        "url": "https://www.btl.gov.il/English%20Homepage/Benefits/Benefits%20for%20Victims%20of%20Hostilities/YomHazikaron2024/Pages/Hanzaha.aspx",
+        "status": "verified"
+      },
+      {
+        "id": "nli",
+        "title": "Bearing Witness · The October 7 Archive",
+        "publisher": "National Library of Israel",
+        "sourceTier": 1,
+        "url": "https://www.nli.org.il/en/discover/archives/7-october",
+        "status": "verified",
+        "excerpt": "October 7 archive · preserved testimony, photographs and documentary collections.",
+        "waybackUrl": "https://web.archive.org/web/20261030151336/https://www.nli.org.il/en/discover/archives/7-october"
+      },
+      {
+        "id": "edut",
+        "title": "First-person testimony archive",
+        "publisher": "Edut 710",
+        "sourceTier": 1,
+        "url": "https://www.edut710en.org/",
+        "status": "verified"
+      },
+      {
+        "id": "pat",
+        "title": "Mission report · 4 March 2024",
+        "publisher": "UN Office of the Special Representative on Sexual Violence in Conflict",
+        "sourceTier": 1,
+        "url": "https://www.un.org/sexualviolenceinconflict/wp-content/uploads/2024/03/report/mission-report-official-visit-of-the-office-of-the-srsg-svc-to-israel-and-the-occupied-west-bank-29-january-14-february-2024/20240304-Israel-oWB-CRSV-report.pdf",
+        "status": "verified",
+        "excerpt": "Mission report · executive summary, findings on attacks and on hostages in captivity use distinct evidentiary thresholds."
+      },
+      {
+        "id": "din",
+        "title": "Evidence and legal documentation",
+        "publisher": "The Dinah Project",
+        "sourceTier": 1,
+        "url": "https://thedinahproject.org/the-dinah-project/",
+        "status": "verified"
+      },
+      {
+        "id": "full",
+        "title": "A Quest for Justice · full report",
+        "publisher": "The Dinah Project",
+        "sourceTier": 1,
+        "url": "https://thedinahproject.org/wp-content/uploads/2025/07/The-Dinah-Project-full-report-A4-pages_web-1.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "uk",
+        "title": "Commission panel · Lord Roberts",
+        "publisher": "7 October Parliamentary Commission",
+        "sourceTier": 1,
+        "url": "https://www.7octparliamentarycommission.co.uk/thepanel",
+        "status": "verified"
+      },
+      {
+        "id": "ukev",
+        "title": "Anonymous written submission · IPC0139",
+        "publisher": "UK Parliament",
+        "sourceTier": 1,
+        "url": "https://committees.parliament.uk/writtenevidence/140136/html/",
+        "status": "verified",
+        "excerpt": "This individual submission draws on the Roberts report. It is not a parliamentary finding or independent corroboration.",
+        "waybackUrl": "https://web.archive.org/web/20261021115739/https://committees.parliament.uk/writtenevidence/140136/html/"
+      },
+      {
+        "id": "vict",
+        "title": "Swords of Iron · civilian casualties",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/swords-of-iron-civilian-casualties",
+        "status": "verified"
+      },
+      {
+        "id": "nii",
+        "title": "La’ad · victims of hostile acts memorial registry",
+        "publisher": "National Insurance Institute of Israel",
+        "sourceTier": 1,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "nii2",
+        "title": "October 7 · assistance to bereaved families",
+        "publisher": "National Insurance Institute of Israel",
+        "sourceTier": 1,
+        "url": "https://www.btl.gov.il/About/newspapers/Pages/ArchiveFolder/2025/SiyuaMishpahotShakulotYomHashanaLatevah.aspx",
+        "status": "verified"
+      },
+      {
+        "id": "host",
+        "title": "Hostage return announcements and images",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/collectors/informationtype?officeId=6cbf57de-3976-484a-8666-995ca17899ec&TopicId=5a87fd7b-0271-4a75-97a1-a51b460cbc8d&SubTopicId=52988987-c961-4fb7-9c3a-f217e53d950b",
+        "status": "verified"
+      },
+      {
+        "id": "gpo",
+        "title": "Hostage registry · verify individual entries",
+        "publisher": "Government Press Office",
+        "sourceTier": 1,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "itic",
+        "title": "Research and translated documents · archive",
+        "publisher": "Meir Amit ITIC",
+        "sourceTier": 2,
+        "url": "https://www.terrorism-info.org.il/en/",
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20261214212726/https://www.terrorism-info.org.il/en/"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "archives",
+    "title": "Preserving the record",
+    "yearStart": 2024,
+    "eraId": "now",
+    "datasetScope": "modern",
+    "category": "culture",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Archivists and survivors are collecting testimony, recordings and documents from October 7 and its aftermath.",
+    "significance": "Separate collections allow researchers to compare memories with records created during the attacks.",
+    "impactOnJews": "Families and communities influence how testimony is preserved and shared.",
+    "worldPerceptionShift": "An archive can grow as accounts are checked. Publication is distinct from judicial determination.",
+    "citations": [
+      {
+        "id": "nli",
+        "title": "Bearing Witness · The October 7 Archive",
+        "publisher": "National Library of Israel",
+        "sourceTier": 1,
+        "url": "https://www.nli.org.il/en/discover/archives/7-october",
+        "status": "verified",
+        "excerpt": "October 7 archive · preserved testimony, photographs and documentary collections.",
+        "waybackUrl": "https://web.archive.org/web/20261030151336/https://www.nli.org.il/en/discover/archives/7-october"
+      },
+      {
+        "id": "edut",
+        "title": "First-person testimony archive",
+        "publisher": "Edut 710",
+        "sourceTier": 1,
+        "url": "https://www.edut710en.org/",
+        "status": "verified"
+      },
+      {
+        "id": "pat",
+        "title": "Mission report · 4 March 2024",
+        "publisher": "UN Office of the Special Representative on Sexual Violence in Conflict",
+        "sourceTier": 1,
+        "url": "https://www.un.org/sexualviolenceinconflict/wp-content/uploads/2024/03/report/mission-report-official-visit-of-the-office-of-the-srsg-svc-to-israel-and-the-occupied-west-bank-29-january-14-february-2024/20240304-Israel-oWB-CRSV-report.pdf",
+        "status": "verified",
+        "excerpt": "Mission report · executive summary, findings on attacks and on hostages in captivity use distinct evidentiary thresholds."
+      },
+      {
+        "id": "host",
+        "title": "Hostage return announcements and images",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/collectors/informationtype?officeId=6cbf57de-3976-484a-8666-995ca17899ec&TopicId=5a87fd7b-0271-4a75-97a1-a51b460cbc8d&SubTopicId=52988987-c961-4fb7-9c3a-f217e53d950b",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 2026
+  }
+]

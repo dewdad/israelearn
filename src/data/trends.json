@@ -1,0 +1,236 @@
+[
+  {
+    "id": "population",
+    "title": "Jewish population worldwide",
+    "description": "Millions of people. Diaspora is the difference between world and local totals. Rounded inputs limit precision. The 1939 point refers to Mandatory Palestine. The 1970 values use DellaPergola’s revised series.",
+    "series": [
+      "Land of Israel",
+      "Diaspora"
+    ],
+    "rows": [
+      [
+        "1939",
+        0.449,
+        16.151
+      ],
+      [
+        "1948",
+        0.65,
+        10.85
+      ],
+      [
+        "1970",
+        2.581,
+        10.154
+      ],
+      [
+        "2024",
+        7.1,
+        8.6
+      ],
+      [
+        "2025",
+        7.2,
+        8.6
+      ]
+    ],
+    "citations": [
+      {
+        "id": "demo",
+        "title": "On the Occasion of Holocaust Day, 2026",
+        "publisher": "Israel Central Bureau of Statistics",
+        "sourceTier": 2,
+        "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/105/11_26_105e.pdf",
+        "status": "verified",
+        "excerpt": "Jews in Israel and Throughout the World · 1939, 1948 and 2025 benchmarks."
+      },
+      {
+        "id": "della",
+        "title": "World Jewish Population, 2024 · core estimates",
+        "publisher": "Sergio DellaPergola / Israel CBS",
+        "sourceTier": 2,
+        "url": "https://www.cbs.gov.il/he/Events/Documents/World%20DellaPergola%202024%20complete.pdf",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "communities",
+    "title": "Jewish communities in North Africa",
+    "description": "Selected communities in the MENA region. MFA estimates for 1948 and 1968, then DellaPergola’s 2024 core estimates. Small populations are rounded and definitions differ.",
+    "series": [
+      "1948",
+      "1968",
+      "2024"
+    ],
+    "rows": [
+      [
+        "Morocco",
+        265000,
+        50000,
+        2100
+      ],
+      [
+        "Tunisia",
+        105000,
+        10000,
+        1000
+      ],
+      [
+        "Egypt",
+        75000,
+        1000,
+        100
+      ]
+    ],
+    "citations": [
+      {
+        "id": "jews",
+        "title": "The Jewish world · migration and lost communities",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-2018/en/English_ABOUT_ISRAEL_PDF_Israel%20Jewish%20World%202018.pdf",
+        "status": "verified",
+        "excerpt": "The Lost Communities of the Arab World · population estimates for 1948 and 1968."
+      },
+      {
+        "id": "della",
+        "title": "World Jewish Population, 2024 · core estimates",
+        "publisher": "Sergio DellaPergola / Israel CBS",
+        "sourceTier": 2,
+        "url": "https://www.cbs.gov.il/he/Events/Documents/World%20DellaPergola%202024%20complete.pdf",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "survey",
+    "title": "Antisemitic attitudes",
+    "description": "Percent of adults meeting the ADL Global 100 threshold of at least six of eleven stereotypes judged probably true. Survey benchmarks measure responses, not hate crimes.",
+    "series": [
+      "Index (%)"
+    ],
+    "rows": [
+      [
+        "2014",
+        26
+      ],
+      [
+        "2024",
+        46
+      ]
+    ],
+    "citations": [
+      {
+        "id": "adl",
+        "title": "Global 100 · 2014 survey",
+        "publisher": "ADL",
+        "sourceTier": 2,
+        "url": "https://www.adl.org/sites/default/files/documents/2026-03/adl-global100-survey-of-over-100-countries-antisemitic-attitudes-2014.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "adl2",
+        "title": "Global 100 · 2024 index overview",
+        "publisher": "ADL",
+        "sourceTier": 2,
+        "url": "https://www.adl.org/sites/default/files/documents/2025-01/antisemitism-around-the-world-global-100-2025.pdf",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "votes",
+    "title": "Zionism at the General Assembly",
+    "description": "Roll calls on the 1975 determination and its 1991 repeal. A yes vote has the opposite meaning in the second row. Assessing institutional bias also requires comparison with the treatment of other states.",
+    "series": [
+      "Yes",
+      "No",
+      "Abstain"
+    ],
+    "rows": [
+      [
+        "1975 · 3379",
+        72,
+        35,
+        32
+      ],
+      [
+        "1991 · 46/86",
+        111,
+        25,
+        13
+      ]
+    ],
+    "citations": [
+      {
+        "id": "votes1",
+        "title": "Voting data · A/PV.2400",
+        "publisher": "UN Digital Library",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/650324?ln=en",
+        "status": "verified"
+      },
+      {
+        "id": "votes2",
+        "title": "Voting data · A/46/PV.74",
+        "publisher": "UN Digital Library",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/282543",
+        "status": "verified"
+      },
+      {
+        "id": "zion",
+        "title": "Resolution 3379 (XXX)",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/189598",
+        "status": "verified",
+        "excerpt": "A/RES/3379 (XXX) · 10 November 1975, determination on Zionism."
+      },
+      {
+        "id": "revoke",
+        "title": "Resolution 46/86",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/135193?ln=en",
+        "status": "verified",
+        "excerpt": "A/RES/46/86 · 16 December 1991, revocation of the determination contained in resolution 3379."
+      }
+    ]
+  },
+  {
+    "id": "scrutiny",
+    "title": "Measuring UN scrutiny",
+    "description": "Israel’s Foreign Ministry counts country-specific critical General Assembly resolutions in 2015–25. The grouping reflects its classification. A separate US Senate proposal counted 22 of 69 roll calls as Israel-related in the 57th session, a broader category with a different denominator. Neither measure alone establishes motive.",
+    "series": [
+      "Israel",
+      "All other countries"
+    ],
+    "rows": [
+      [
+        "2015–25",
+        109,
+        83
+      ]
+    ],
+    "citations": [
+      {
+        "id": "count",
+        "title": "UNmasked · Israeli government assessment, 2015–2025",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/un-bias-against-israel-22-sep-2026",
+        "status": "verified"
+      },
+      {
+        "id": "separate",
+        "title": "S.Res.271, as introduced · 57th session roll-call figures",
+        "publisher": "US Senate",
+        "sourceTier": 1,
+        "url": "https://www.congress.gov/108/bills/sres271/BILLS-108sres271is.pdf",
+        "status": "verified"
+      }
+    ]
+  }
+]

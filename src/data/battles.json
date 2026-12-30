@@ -1,0 +1,994 @@
+[
+  {
+    "id": "samaria",
+    "title": "The fall of Samaria",
+    "yearStart": -722,
+    "eraId": "div",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      35.19,
+      32.28
+    ],
+    "region": "Samaria",
+    "summary": "After a long siege, Assyria incorporated the northern kingdom of Israel into its empire.",
+    "significance": "Deportation and resettlement weakened local political networks.",
+    "impactOnJews": "Some inhabitants were deported. Others stayed or moved into Judah.",
+    "worldPerceptionShift": "The later memory of lost tribes compresses a more varied history.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "lachish",
+    "title": "The siege of Lachish",
+    "yearStart": -701,
+    "eraId": "div",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      34.85,
+      31.56
+    ],
+    "region": "Lachish",
+    "summary": "Sennacherib’s siege forces breached a fortified approach to the Judean hills.",
+    "significance": "Ramps and siege engines brought a major defensive center down.",
+    "impactOnJews": "Deportations followed, while Jerusalem survived under Hezekiah.",
+    "worldPerceptionShift": "Assyrian palace reliefs present conquest through the victor’s eyes.",
+    "citations": [
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "megiddo",
+    "title": "Josiah at Megiddo",
+    "yearStart": -609,
+    "eraId": "div",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      35.18,
+      32.58
+    ],
+    "region": "Megiddo",
+    "summary": "Judah’s King Josiah died at Megiddo as Pharaoh Necho moved north toward the Euphrates.",
+    "significance": "The pass controlled an important military road. Accounts differ over how Josiah died.",
+    "impactOnJews": "Judah lost a king as Egypt and Babylon contested the region.",
+    "worldPerceptionShift": "Biblical narratives give different interpretations of the encounter.",
+    "citations": [
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "fall",
+    "title": "Jerusalem falls to Babylon",
+    "yearStart": -586,
+    "eraId": "exile",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Nebuchadnezzar’s forces breached Jerusalem after a siege and destroyed the First Temple.",
+    "significance": "Babylon dismantled the royal center following rebellion.",
+    "impactOnJews": "Deportees joined earlier exiles in Babylonia. Other Judeans remained in the land.",
+    "worldPerceptionShift": "Exilic writing made defeat a turning point in Jewish religious memory.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "emmaus",
+    "title": "Battle of Emmaus",
+    "yearStart": -165,
+    "eraId": "second",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      34.99,
+      31.84
+    ],
+    "region": "Emmaus",
+    "summary": "According to 1 Maccabees 4, Judah attacked the Seleucid camp while a column searched for his fighters.",
+    "significance": "Surprise offset the rebels’ disadvantage in open battle.",
+    "impactOnJews": "Success opened the way toward Jerusalem and renewed worship.",
+    "worldPerceptionShift": "The surviving account celebrates the rebels and requires critical reading.",
+    "citations": [
+      {
+        "id": "macc",
+        "title": "1 Maccabees 4 · The battle of Emmaus",
+        "publisher": "USCCB",
+        "sourceTier": 1,
+        "url": "https://bible.usccb.org/bible/1maccabees/4",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "pompey",
+    "title": "Pompey enters Jerusalem",
+    "yearStart": -63,
+    "eraId": "second",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "A Hasmonean succession dispute invited Roman intervention. Pompey took the fortified Temple precinct.",
+    "significance": "Rome could now arbitrate local succession and demand tribute.",
+    "impactOnJews": "Local rulers retained limited authority under Roman supremacy.",
+    "worldPerceptionShift": "Later accounts remember a profound breach of sacred space.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "great",
+    "title": "The Great Revolt",
+    "yearStart": 66,
+    "eraId": "second",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      34.89,
+      32.5
+    ],
+    "region": "Caesarea",
+    "summary": "Local violence and conflict over Roman administration escalated into revolt.",
+    "significance": "Early rebel successes drew a sustained Roman campaign through Galilee toward Jerusalem.",
+    "impactOnJews": "Communities faced siege, displacement and conflict between factions.",
+    "worldPerceptionShift": "Josephus wrote as both participant and client of the victorious dynasty.",
+    "citations": [
+      {
+        "id": "met",
+        "title": "The Eastern Mediterranean and Syria, 1–500 CE",
+        "publisher": "Metropolitan Museum of Art",
+        "sourceTier": 2,
+        "url": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "titus",
+    "title": "Destruction of the Second Temple",
+    "yearStart": 70,
+    "eraId": "rab",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Titus surrounded Jerusalem and Roman troops broke through successive defenses. The sanctuary burned.",
+    "significance": "The siege ended the Temple sacrificial system.",
+    "impactOnJews": "Death, captivity and displacement devastated Judea. Jewish communities survived in the land and abroad.",
+    "worldPerceptionShift": "The Arch of Titus celebrated Roman victory with an image of the Temple menorah.",
+    "citations": [
+      {
+        "id": "arch",
+        "title": "Arch of Titus · Spoils panel",
+        "publisher": "Yeshiva University",
+        "sourceTier": 1,
+        "url": "https://yu.edu/cis/activities/arch-of-titus",
+        "status": "verified",
+        "excerpt": "South relief, passageway · Menorah and other spoils carried in a Roman triumph."
+      },
+      {
+        "id": "met",
+        "title": "The Eastern Mediterranean and Syria, 1–500 CE",
+        "publisher": "Metropolitan Museum of Art",
+        "sourceTier": 2,
+        "url": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "masada",
+    "title": "Rome besieges Masada",
+    "yearStart": 73,
+    "eraId": "rab",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      35.35,
+      31.32
+    ],
+    "region": "Masada",
+    "summary": "Roman troops encircled the desert fortress and raised a ramp against its defenses around 73–74 CE.",
+    "significance": "A permanent siege line cut off a remaining rebel stronghold.",
+    "impactOnJews": "The fall marked the closing stages of the revolt.",
+    "worldPerceptionShift": "The camps survive. Details of the defenders’ deaths depend heavily on Josephus.",
+    "citations": [
+      {
+        "id": "met",
+        "title": "The Eastern Mediterranean and Syria, 1–500 CE",
+        "publisher": "Metropolitan Museum of Art",
+        "sourceTier": 2,
+        "url": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "kokhba",
+    "title": "Bar Kokhba’s revolt",
+    "yearStart": 132,
+    "eraId": "rab",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      35.13,
+      31.93
+    ],
+    "region": "Betar",
+    "summary": "Rebels used fortified villages and hiding complexes to contest Roman control of Judea.",
+    "significance": "Roman forces isolated pockets of resistance and took Betar.",
+    "impactOnJews": "Judea suffered devastation and Galilee gained importance as a center of Jewish life.",
+    "worldPerceptionShift": "Rebel coins preserve aspirations for the freedom of Jerusalem.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "met",
+        "title": "The Eastern Mediterranean and Syria, 1–500 CE",
+        "publisher": "Metropolitan Museum of Art",
+        "sourceTier": 2,
+        "url": "https://artistproject.metmuseum.org/toah/ht/05/wae.html",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 136
+  },
+  {
+    "id": "yarmouk",
+    "title": "Battle of Yarmouk",
+    "yearStart": 636,
+    "eraId": "islam",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      35.94,
+      32.71
+    ],
+    "region": "Yarmouk",
+    "summary": "Arab Muslim forces defeated a Byzantine army near the Yarmouk River.",
+    "significance": "The loss weakened Byzantine field defenses across Syria.",
+    "impactOnJews": "Jewish towns came under new authorities as cities negotiated surrender.",
+    "worldPerceptionShift": "Military conquest preceded the gradual spread of Arabic and Islam.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "crusade",
+    "title": "Crusaders take Jerusalem",
+    "yearStart": 1099,
+    "eraId": "crus",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Siege towers brought the First Crusade across the walls of Jerusalem.",
+    "significance": "The conquest established a Latin Christian kingdom.",
+    "impactOnJews": "Crusaders killed Muslim and Jewish residents. Other captives were ransomed.",
+    "worldPerceptionShift": "Accounts of holy victory contrast with survivors’ letters seeking aid.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "hattin",
+    "title": "The Horns of Hattin",
+    "yearStart": 1187,
+    "eraId": "crus",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      35.45,
+      32.8
+    ],
+    "region": "Hattin",
+    "summary": "Saladin cut the Crusader field army off from water on its march toward Tiberias.",
+    "significance": "The defeat left Jerusalem exposed to reconquest.",
+    "impactOnJews": "Jewish resettlement became possible under Ayyubid authority.",
+    "worldPerceptionShift": "The reversal prompted a new crusade from Europe.",
+    "citations": [
+      {
+        "id": "saladin",
+        "title": "The capture of Jerusalem by Saladin · 1187",
+        "publisher": "Fordham University",
+        "sourceTier": 1,
+        "url": "https://sourcebooks.fordham.edu/source/1187saladin.asp",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "acre",
+    "title": "The Mamluks take Acre",
+    "yearStart": 1291,
+    "eraId": "crus",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      35.07,
+      32.92
+    ],
+    "region": "Acre",
+    "summary": "Mamluk siege forces breached Acre’s defenses, ending the major mainland Crusader foothold.",
+    "significance": "The sultanate secured the coast and dismantled fortifications.",
+    "impactOnJews": "Trade and settlement shifted toward inland centers.",
+    "worldPerceptionShift": "Cairo became a key political center for the region.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "marj",
+    "title": "Marj Dabiq",
+    "yearStart": 1516,
+    "eraId": "ott",
+    "datasetScope": "antiquity_premodern",
+    "category": "battle",
+    "coordinates": [
+      37.27,
+      36.54
+    ],
+    "region": "Marj Dabiq",
+    "summary": "Ottoman forces defeated the Mamluk army north of Aleppo, opening the road south.",
+    "significance": "The conquest joined Syria and then Egypt to the Ottoman Empire.",
+    "impactOnJews": "Jewish communities from Salonika to Jerusalem came under one dynasty.",
+    "worldPerceptionShift": "The imperial framework lasted in the Levant for four centuries.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "gil",
+        "title": "The Routledge Atlas of Jewish History",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "war48",
+    "title": "The 1948 war",
+    "yearStart": 1948,
+    "eraId": "state",
+    "datasetScope": "modern",
+    "category": "battle",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Fighting over roads and mixed cities widened when neighboring Arab armies entered after Israel declared independence.",
+    "significance": "Convoys and an alternative road helped maintain access to Jewish west Jerusalem. Armistices left the city divided.",
+    "impactOnJews": "Israel survived with heavy losses. Jewish communities were displaced, including from the Old City. Hundreds of thousands of Palestinians fled or were expelled in the Nakba.",
+    "worldPerceptionShift": "Israelis remember independence and Palestinians remember dispossession. Neither experience explains every locality.",
+    "citations": [
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "decl",
+        "title": "Declaration of Establishment of State of Israel",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/declaration-of-establishment-state-of-israel",
+        "status": "verified",
+        "excerpt": "14 May 1948 · proclamation of statehood and pledge of equality of social and political rights."
+      },
+      {
+        "id": "un",
+        "title": "Resolution 181 (II) · Future government of Palestine",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/210008/files/A_RES_181%28II%29-EN.pdf",
+        "status": "verified",
+        "excerpt": "Part I, A.3 and Part III · independent Arab and Jewish states and a special international regime for Jerusalem."
+      },
+      {
+        "id": "war",
+        "title": "1948 · A History of the First Arab-Israeli War",
+        "publisher": "Benny Morris",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "yearEnd": 1949
+  },
+  {
+    "id": "six",
+    "title": "The Six-Day War",
+    "yearStart": 1967,
+    "eraId": "warpeace",
+    "datasetScope": "modern",
+    "category": "battle",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Amid mobilization and Egypt’s closure of the Straits of Tiran, Israel struck Egyptian airfields and fought Egypt, Jordan and Syria.",
+    "significance": "Air superiority accelerated advances into Sinai, Gaza, the West Bank including East Jerusalem, and the Golan Heights.",
+    "impactOnJews": "Jews regained access to the Western Wall. Large Palestinian populations came under Israeli military rule.",
+    "worldPerceptionShift": "Resolution 242 linked withdrawal and the right of states to live in peace within secure boundaries.",
+    "citations": [
+      {
+        "id": "res",
+        "title": "Security Council resolution 242",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://unispal.un.org/pdfs/7D35E1F729DF491C85256EE700686136.pdf",
+        "status": "verified",
+        "excerpt": "S/RES/242 (1967), operative paragraph 1 · withdrawal and termination of belligerency."
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "battle",
+        "title": "The Atlas of the Arab-Israeli Conflict",
+        "publisher": "Martin Gilbert",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "yomkippur",
+    "title": "The Yom Kippur War",
+    "yearStart": 1973,
+    "eraId": "warpeace",
+    "datasetScope": "modern",
+    "category": "battle",
+    "coordinates": [
+      32.55,
+      30.01
+    ],
+    "region": "Suez",
+    "summary": "Egyptian and Syrian forces attacked on Yom Kippur, crossing the canal and advancing on the Golan.",
+    "significance": "Israeli reserves reversed early gains and crossed west of the canal before a ceasefire.",
+    "impactOnJews": "Heavy losses prompted demands for accountability over intelligence and readiness.",
+    "worldPerceptionShift": "The war opened a path to US-mediated disengagement agreements.",
+    "citations": [
+      {
+        "id": "yom",
+        "title": "The Arab-Israeli War of 1973",
+        "publisher": "US Office of the Historian",
+        "sourceTier": 2,
+        "url": "https://history.state.gov/milestones/1969-1976/arab-israeli-war-1973",
+        "status": "verified"
+      },
+      {
+        "id": "cable",
+        "title": "FRUS 1969–76 · Volume XXV, document 77",
+        "publisher": "US Department of State",
+        "sourceTier": 1,
+        "url": "https://history.state.gov/historicaldocuments/frus1969-76v25/d77",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  }
+]

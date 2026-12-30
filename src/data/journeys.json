@@ -1,0 +1,96 @@
+[
+  {
+    "title": "From Temple to Exile",
+    "description": "Follow the centers of Jewish life from Jerusalem to the academies of Babylonia.",
+    "steps": [
+      [
+        "herod",
+        "A sanctuary transformed"
+      ],
+      [
+        "great",
+        "A province in revolt"
+      ],
+      [
+        "titus",
+        "The loss of the Temple"
+      ],
+      [
+        "kokhba",
+        "Resistance in Judea"
+      ],
+      [
+        "mishnah",
+        "A new center in Galilee"
+      ],
+      [
+        "talmud",
+        "A conversation across empires"
+      ]
+    ]
+  },
+  {
+    "title": "The Return, 1881–1948",
+    "description": "Trace the routes, languages and diplomatic decisions that shaped statehood.",
+    "steps": [
+      [
+        "revival",
+        "A language at home"
+      ],
+      [
+        "first",
+        "Across the Black Sea"
+      ],
+      [
+        "balfour",
+        "A promise in wartime"
+      ],
+      [
+        "thirdwave",
+        "Building the Yishuv"
+      ],
+      [
+        "paper",
+        "A narrowing refuge"
+      ],
+      [
+        "partition",
+        "A proposed division"
+      ],
+      [
+        "independence",
+        "A declaration in Tel Aviv"
+      ]
+    ]
+  },
+  {
+    "title": "How Antisemitic Tropes Mutate",
+    "description": "Compare legal exclusion, fabricated evidence and state propaganda.",
+    "steps": [
+      [
+        "lateran",
+        "Visible distinctions"
+      ],
+      [
+        "alhambra",
+        "Suspicion and expulsion"
+      ],
+      [
+        "forgery",
+        "The fabricated plot"
+      ],
+      [
+        "nuremberg",
+        "Ancestry becomes law"
+      ],
+      [
+        "farhud",
+        "Propaganda reaches Baghdad"
+      ],
+      [
+        "vote75",
+        "The politics of definition"
+      ]
+    ]
+  }
+]

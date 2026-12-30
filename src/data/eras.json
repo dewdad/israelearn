@@ -1,0 +1,86 @@
+[
+  {
+    "id": "early",
+    "title": "Early Israel",
+    "yearStart": -1200,
+    "yearEnd": -1001
+  },
+  {
+    "id": "king",
+    "title": "United Monarchy",
+    "yearStart": -1000,
+    "yearEnd": -931
+  },
+  {
+    "id": "div",
+    "title": "Divided Kingdoms",
+    "yearStart": -930,
+    "yearEnd": -587
+  },
+  {
+    "id": "exile",
+    "title": "Exile & Return",
+    "yearStart": -586,
+    "yearEnd": -516
+  },
+  {
+    "id": "second",
+    "title": "Second Temple",
+    "yearStart": -515,
+    "yearEnd": 69
+  },
+  {
+    "id": "rab",
+    "title": "Roman & Byzantine",
+    "yearStart": 70,
+    "yearEnd": 635
+  },
+  {
+    "id": "islam",
+    "title": "Early Islamic",
+    "yearStart": 636,
+    "yearEnd": 1098
+  },
+  {
+    "id": "crus",
+    "title": "Crusaders & Mamluks",
+    "yearStart": 1099,
+    "yearEnd": 1515
+  },
+  {
+    "id": "ott",
+    "title": "Ottoman Era",
+    "yearStart": 1516,
+    "yearEnd": 1880
+  },
+  {
+    "id": "return",
+    "title": "Early Aliyah",
+    "yearStart": 1881,
+    "yearEnd": 1916
+  },
+  {
+    "id": "mandate",
+    "title": "British Mandate",
+    "yearStart": 1917,
+    "yearEnd": 1947
+  },
+  {
+    "id": "state",
+    "title": "Statehood",
+    "yearStart": 1948,
+    "yearEnd": 1966
+  },
+  {
+    "id": "warpeace",
+    "title": "War & Peace",
+    "yearStart": 1967,
+    "yearEnd": 1989
+  },
+  {
+    "id": "now",
+    "title": "Contemporary",
+    "yearStart": 1990,
+    "yearEnd": 2026
+  }
+]
