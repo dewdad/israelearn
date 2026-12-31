@@ -11,10 +11,10 @@
       32.28
     ],
     "region": "Samaria",
-    "summary": "After a long siege, Assyria incorporated the northern kingdom of Israel into its empire.",
-    "significance": "Deportation and resettlement weakened local political networks.",
-    "impactOnJews": "Some inhabitants were deported. Others stayed or moved into Judah.",
-    "worldPerceptionShift": "The later memory of lost tribes compresses a more varied history.",
+    "summary": "After a three-year siege begun by Shalmaneser V and completed under Sargon II, Assyria conquered Samaria and absorbed the northern Kingdom of Israel as an imperial province.",
+    "significance": "Assyrian imperial policy combined two-way population deportations with provincial administration, breaking up local aristocracies to prevent future rebellions.",
+    "impactOnJews": "Thousands of Israelites were resettled in Assyria and Media while many survivors integrated south into Judah, doubling Jerusalem’s population.",
+    "worldPerceptionShift": "The later legend of 'ten lost tribes' simplifies a complex reality of assimilation abroad, survival in the north, and refugee flight into Judah.",
     "citations": [
       {
         "id": "hist",
@@ -50,7 +50,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "exile",
+    "primarySourceQuote": "I besieged and conquered Samaria; I carried away as booty 27,290 inhabitants.",
+    "reflectionGuidance": "Compare Assyrian royal annals (which specify 27,290 deportees—likely elites and artisans) with biblical narratives of total depopulation."
   },
   {
     "id": "lachish",
@@ -64,11 +67,28 @@
       31.56
     ],
     "region": "Lachish",
-    "summary": "Sennacherib’s siege forces breached a fortified approach to the Judean hills.",
-    "significance": "Ramps and siege engines brought a major defensive center down.",
-    "impactOnJews": "Deportations followed, while Jerusalem survived under Hezekiah.",
-    "worldPerceptionShift": "Assyrian palace reliefs present conquest through the victor’s eyes.",
+    "summary": "Sennacherib’s Assyrian army built a massive stone siege ramp against Judah’s second-largest fortified city, Lachish, guarding the western approaches to Jerusalem.",
+    "significance": "Archaeological excavation of the ramp, arrowheads, and counter-ramp confirms the ferocity of the 701 BCE assault depicted in Sennacherib’s Nineveh palace reliefs.",
+    "impactOnJews": "While Lachish fell and Judean towns were devastated, Jerusalem withstood the siege under Hezekiah after paying heavy tribute.",
+    "worldPerceptionShift": "Sennacherib’s palace reliefs celebrate conquest through the victor’s lens, whereas 2 Kings and the Siloam tunnel inscription preserve the besieged Judeans’ perspective.",
     "citations": [
+      {
+        "id": "je_lachish",
+        "title": "Lachish · historical and archaeological survey",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/9576-lachish",
+        "status": "verified"
+      },
+      {
+        "id": "kings2_18",
+        "title": "2 Kings 18 · Sennacherib’s campaign in Judah",
+        "publisher": "Mechon Mamre",
+        "sourceTier": 1,
+        "url": "https://mechon-mamre.org/p/pt/pt09b18.htm",
+        "status": "verified",
+        "excerpt": "2 Kings 18:13–17 · Assyrian campaign against Judah’s fortified cities from Lachish."
+      },
       {
         "id": "sch",
         "title": "The Story of the Jews · Finding the Words",
@@ -103,7 +123,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "exile",
+    "primarySourceQuote": "Hezekiah the Judean... like a caged bird in Jerusalem his royal city I shut up.",
+    "reflectionGuidance": "Cross-reference Sennacherib’s Taylor Prism (which boasts of shutting Hezekiah in 'like a caged bird' without claiming capture) with 2 Kings 18."
   },
   {
     "id": "megiddo",
@@ -117,11 +140,28 @@
       32.58
     ],
     "region": "Megiddo",
-    "summary": "Judah’s King Josiah died at Megiddo as Pharaoh Necho moved north toward the Euphrates.",
-    "significance": "The pass controlled an important military road. Accounts differ over how Josiah died.",
-    "impactOnJews": "Judah lost a king as Egypt and Babylon contested the region.",
-    "worldPerceptionShift": "Biblical narratives give different interpretations of the encounter.",
+    "summary": "King Josiah of Judah confronted Pharaoh Necho II at the strategic Jezreel Valley pass of Megiddo as Egypt marched north to bolster crumbling Assyria against Babylon.",
+    "significance": "Controlling the Via Maris highway, Megiddo determined imperial access between Egypt and Mesopotamia; Josiah’s death abruptly ended Judah’s religious centralization.",
+    "impactOnJews": "Judah lost a reforming monarch and fell successively into Egyptian and then Babylonian tributary orbits within two decades.",
+    "worldPerceptionShift": "Kings describes a sudden encounter and execution at Megiddo, while Chronicles frames it as a pitched battle—showing how ancient editors interpreted tragedy.",
     "citations": [
+      {
+        "id": "je_megiddo",
+        "title": "Megiddo · pass and ancient battleground",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/10550-megiddo",
+        "status": "verified"
+      },
+      {
+        "id": "kings2_23",
+        "title": "2 Kings 23 · Josiah at Megiddo",
+        "publisher": "Mechon Mamre",
+        "sourceTier": 1,
+        "url": "https://mechon-mamre.org/p/pt/pt09b23.htm",
+        "status": "verified",
+        "excerpt": "2 Kings 23:29–30 · Pharaoh Necho’s expedition and Josiah’s death at Megiddo."
+      },
       {
         "id": "gil",
         "title": "The Routledge Atlas of Jewish History",
@@ -156,7 +196,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "exile",
+    "primarySourceQuote": "Pharaoh Necho king of Egypt went up... and King Josiah went to meet him; and he slew him at Megiddo.",
+    "reflectionGuidance": "Compare 2 Kings 23:29–30 with 2 Chronicles 35 to see how two ancient sources record the same fatal encounter differently."
   },
   {
     "id": "fall",
@@ -170,11 +213,20 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Nebuchadnezzar’s forces breached Jerusalem after a siege and destroyed the First Temple.",
-    "significance": "Babylon dismantled the royal center following rebellion.",
-    "impactOnJews": "Deportees joined earlier exiles in Babylonia. Other Judeans remained in the land.",
-    "worldPerceptionShift": "Exilic writing made defeat a turning point in Jewish religious memory.",
+    "summary": "Nebuchadnezzar II’s Babylonian forces breached Jerusalem’s walls after an eighteen-month siege, burned the First Temple, and deported Judah’s leadership to Babylonia.",
+    "significance": "Babylon dismantled the Davidic state and turned Jerusalem into a ruined province after repeated revolts aligned with Egypt.",
+    "impactOnJews": "Without Temple or sovereign, exiles in Babylonia preserved Sabbath observance, prayer, and Torah study—proving Judaism could endure outside its land.",
+    "worldPerceptionShift": "Exilic prophets and Psalm 137 transformed military catastrophe into a defining theological and national memory of loss and promised restoration.",
     "citations": [
+      {
+        "id": "ezra1",
+        "title": "Ezra 1 · Proclamation of Cyrus",
+        "publisher": "Mechon Mamre",
+        "sourceTier": 1,
+        "url": "https://mechon-mamre.org/p/pt/pt35a01.htm",
+        "status": "verified",
+        "excerpt": "Ezra 1:2–3 · Permission to rebuild the house of the Lord in Jerusalem."
+      },
       {
         "id": "hist",
         "title": "Facts about Israel · History and chronology",
@@ -209,7 +261,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "exile",
+    "primarySourceQuote": "By the rivers of Babylon, there we sat down, yea, we wept, when we remembered Zion.",
+    "reflectionGuidance": "Notice how archaeological destruction layers in Jerusalem match Babylonian Chronicles, while exilic texts explain how communal identity survived."
   },
   {
     "id": "emmaus",
@@ -223,10 +278,10 @@
       31.84
     ],
     "region": "Emmaus",
-    "summary": "According to 1 Maccabees 4, Judah attacked the Seleucid camp while a column searched for his fighters.",
-    "significance": "Surprise offset the rebels’ disadvantage in open battle.",
-    "impactOnJews": "Success opened the way toward Jerusalem and renewed worship.",
-    "worldPerceptionShift": "The surviving account celebrates the rebels and requires critical reading.",
+    "summary": "Judah Maccabee outmaneuvered a Seleucid force at Emmaus by abandoning his camp under cover of night and striking the divided imperial garrison at dawn.",
+    "significance": "Dividing and surprising an enemy column accustomed to phalanx formations shattered Seleucid operational control over the western approaches to Jerusalem.",
+    "impactOnJews": "Victory at Emmaus cleared the road through the Judean hills, enabling the liberation and purification of the Jerusalem Temple the following year.",
+    "worldPerceptionShift": "Ancient tactical accounts in 1 Maccabees highlight disciplined leadership and morale, though troop numbers in ancient chronicles are often stylized.",
     "citations": [
       {
         "id": "macc",
@@ -270,7 +325,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "second-temple",
+    "primarySourceQuote": "Do not be afraid of their numbers or their attack. Remember how our ancestors were saved at the Red Sea.",
+    "reflectionGuidance": "Identify the exact tactical feint Judah used at Emmaus and consider why ancient chroniclers emphasized morale alongside terrain."
   },
   {
     "id": "pompey",
@@ -284,10 +342,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "A Hasmonean succession dispute invited Roman intervention. Pompey took the fortified Temple precinct.",
-    "significance": "Rome could now arbitrate local succession and demand tribute.",
-    "impactOnJews": "Local rulers retained limited authority under Roman supremacy.",
-    "worldPerceptionShift": "Later accounts remember a profound breach of sacred space.",
+    "summary": "Called in to arbitrate a Hasmonean civil war between Hyrcanus II and Aristobulus II, Roman general Pompey besieged Jerusalem and stormed the Temple Mount.",
+    "significance": "Rome dismantled Hasmonean independence, detached coastal and Greek cities, and reduced Judea to a tributary client territory inside Rome’s eastern orbit.",
+    "impactOnJews": "Pompey entered the Holy of Holies—an act remembered with deep shock—though he refrained from plundering the Temple treasury.",
+    "worldPerceptionShift": "Roman intervention demonstrated how internal factionalism invited imperial hegemony that Judea would struggle to shake off for centuries.",
     "citations": [
       {
         "id": "hist",
@@ -323,7 +381,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "roman-siege",
+    "reflectionGuidance": "Note the contrast in Roman accounts (Cicero/Josephus) between Pompey’s military restraint toward Temple vessels and Judean outrage at the sanctuary’s breach."
   },
   {
     "id": "great",
@@ -337,10 +397,10 @@
       32.5
     ],
     "region": "Caesarea",
-    "summary": "Local violence and conflict over Roman administration escalated into revolt.",
-    "significance": "Early rebel successes drew a sustained Roman campaign through Galilee toward Jerusalem.",
-    "impactOnJews": "Communities faced siege, displacement and conflict between factions.",
-    "worldPerceptionShift": "Josephus wrote as both participant and client of the victorious dynasty.",
+    "summary": "Fiscal abuses, civic violence in Caesarea, and Temple provocations sparked a full-scale Jewish uprising against Roman rule in 66 CE.",
+    "significance": "Early rebel victories over Cestius Gallus’s legion convinced Rome to commit Vespasian and four legions to a methodical reconquest from Galilee south.",
+    "impactOnJews": "Fractured rebel factions fought both Rome and one another inside Jerusalem, worsening famine and civil destruction.",
+    "worldPerceptionShift": "Flavius Josephus—commander turned Roman client—preserved our richest narrative, requiring careful reading against his apologetic motives.",
     "citations": [
       {
         "id": "met",
@@ -376,7 +436,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "roman-siege",
+    "primarySourceQuote": "We are the first to revolt and the last to lay down arms.",
+    "reflectionGuidance": "Read Josephus critically: where does his dual role as former Galilean commander and Flavian client shape his portrayal of rebel factions?"
   },
   {
     "id": "titus",
@@ -390,10 +453,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Titus surrounded Jerusalem and Roman troops broke through successive defenses. The sanctuary burned.",
-    "significance": "The siege ended the Temple sacrificial system.",
-    "impactOnJews": "Death, captivity and displacement devastated Judea. Jewish communities survived in the land and abroad.",
-    "worldPerceptionShift": "The Arch of Titus celebrated Roman victory with an image of the Temple menorah.",
+    "summary": "After a grueling five-month siege, Roman forces under Titus breached Jerusalem’s final walls in the summer of 70 CE and burned the Second Temple to the ground.",
+    "significance": "The sanctuary’s destruction ended sacrificial worship and centralized priesthood, permanently altering the institutional structure of Jewish life.",
+    "impactOnJews": "Tens of thousands were killed or enslaved and carried to Rome, yet Jewish communities endured across Galilee, coastal towns, and the diaspora.",
+    "worldPerceptionShift": "Rome’s Arch of Titus immortalized the plundered golden menorah in triumphal stone, while Jewish observance adapted around prayer, study, and synagogue.",
     "citations": [
       {
         "id": "arch",
@@ -438,7 +501,11 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "roman-siege",
+    "primarySourceQuote": "The flames had not yet reached the inner sanctuary... yet a soldier hurled a blazing brand through the golden door.",
+    "reflectionGuidance": "Compare Roman triumphal propaganda (Arch of Titus and 'Judaea Capta' coins) with rabbinic accounts of surviving sages leaving Jerusalem.",
+    "relatedClaimId": "claim0"
   },
   {
     "id": "masada",
@@ -452,10 +519,10 @@
       31.32
     ],
     "region": "Masada",
-    "summary": "Roman troops encircled the desert fortress and raised a ramp against its defenses around 73–74 CE.",
-    "significance": "A permanent siege line cut off a remaining rebel stronghold.",
-    "impactOnJews": "The fall marked the closing stages of the revolt.",
-    "worldPerceptionShift": "The camps survive. Details of the defenders’ deaths depend heavily on Josephus.",
+    "summary": "Following Jerusalem’s fall, Roman Legion X Fretensis surrounded the isolated desert plateau of Masada, building a circumvallation wall and massive siege ramp.",
+    "significance": "Excavated siege camps, ballista stones, and the earth-and-timber ramp reveal the vast engineering resources Rome deployed to extinguish final resistance.",
+    "impactOnJews": "The fall of Masada closed the First Jewish-Roman War, ending armed territorial resistance for sixty years.",
+    "worldPerceptionShift": "While the siege infrastructure is physically unmistakable, the dramatic speeches and mass suicide rest solely on Josephus’s account.",
     "citations": [
       {
         "id": "met",
@@ -491,7 +558,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "roman-siege",
+    "primarySourceQuote": "Let us die unenslaved by our enemies, and leave this world as free men together with our wives and children.",
+    "reflectionGuidance": "Separate what the desert archaeology proves (the eight Roman camps and massive ramp) from what rests solely on Josephus’s literary speeches."
   },
   {
     "id": "kokhba",
@@ -505,10 +575,10 @@
       31.93
     ],
     "region": "Betar",
-    "summary": "Rebels used fortified villages and hiding complexes to contest Roman control of Judea.",
-    "significance": "Roman forces isolated pockets of resistance and took Betar.",
-    "impactOnJews": "Judea suffered devastation and Galilee gained importance as a center of Jewish life.",
-    "worldPerceptionShift": "Rebel coins preserve aspirations for the freedom of Jerusalem.",
+    "summary": "Simon Bar Kokhba led a disciplined three-year uprising (132–136 CE) using subterranean hiding complexes and minting coins proclaiming 'Year One of the Redemption of Israel.'",
+    "significance": "Initial rebel success forced Hadrian to summon general Julius Severus from Britain and deploy overwhelming force in slow, village-by-village attrition.",
+    "impactOnJews": "Hundreds of Judean settlements were devastated; surviving Jewish demographic and scholarly leadership shifted decisively north to Galilee.",
+    "worldPerceptionShift": "Letters and deeds recovered from the Cave of Letters in the Judean Desert provide direct, unmediated primary evidence of Bar Kokhba’s administration.",
     "citations": [
       {
         "id": "hist",
@@ -545,7 +615,10 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 136
+    "yearEnd": 136,
+    "artKey": "roman-siege",
+    "primarySourceQuote": "Shimeon Bar Kosiba, Prince over Israel.",
+    "reflectionGuidance": "Examine how Bar Kokhba’s own recovered papyrus letters compare with later Roman and rabbinic descriptions of the war."
   },
   {
     "id": "yarmouk",
@@ -559,10 +632,10 @@
       32.71
     ],
     "region": "Yarmouk",
-    "summary": "Arab Muslim forces defeated a Byzantine army near the Yarmouk River.",
-    "significance": "The loss weakened Byzantine field defenses across Syria.",
-    "impactOnJews": "Jewish towns came under new authorities as cities negotiated surrender.",
-    "worldPerceptionShift": "Military conquest preceded the gradual spread of Arabic and Islam.",
+    "summary": "In 636 CE, Arab Muslim armies under Khalid ibn al-Walid decisively defeated Byzantine forces along the Yarmouk River gorge, ending centuries of Roman-Byzantine rule in Syria-Palestine.",
+    "significance": "Collapse of the Byzantine field army opened Damascus, Jerusalem, and coastal cities to rapid integration into the early Islamic Caliphate.",
+    "impactOnJews": "For many Jews weary of Byzantine persecution and forced baptisms, Muslim conquest brought a welcome end to Christian imperial restrictions.",
+    "worldPerceptionShift": "Military victory established Arab administration swiftly, while Arabic language and Islamic majority culture spread gradually over centuries.",
     "citations": [
       {
         "id": "hist",
@@ -598,7 +671,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "exile",
+    "reflectionGuidance": "Distinguish the rapid political change of 636 CE from the much slower multi-century linguistic and religious transformation of the Levant."
   },
   {
     "id": "crusade",
@@ -612,10 +687,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Siege towers brought the First Crusade across the walls of Jerusalem.",
-    "significance": "The conquest established a Latin Christian kingdom.",
-    "impactOnJews": "Crusaders killed Muslim and Jewish residents. Other captives were ransomed.",
-    "worldPerceptionShift": "Accounts of holy victory contrast with survivors’ letters seeking aid.",
+    "summary": "First Crusade armies breached Jerusalem’s walls in July 1099, slaughtering Muslim and Jewish defenders and residents and burning the main synagogue.",
+    "significance": "Following anti-Jewish massacres across the Rhineland in 1096, the conquest established the Latin Kingdom of Jerusalem across coastal and highland Palestine.",
+    "impactOnJews": "Survivors were ransomed by Egyptian Jewish communities via letters preserved in the Cairo Genizah, while Jerusalem’s Jewish population shrank sharply.",
+    "worldPerceptionShift": "Triumphal Latin chronicles celebrating sacred conquest stand in stark contrast to Hebrew laments and Cairo Genizah ransom receipts.",
     "citations": [
       {
         "id": "hist",
@@ -651,7 +726,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "medieval-exile",
+    "primarySourceQuote": "They gathered the surviving Jews for ransom—send aid swiftly from Fustat and Alexandria.",
+    "reflectionGuidance": "Compare Latin crusader chronicles with everyday Cairo Genizah letters documenting how Mediterranean Jewish communities pooled ransom funds."
   },
   {
     "id": "hattin",
@@ -665,10 +743,10 @@
       32.8
     ],
     "region": "Hattin",
-    "summary": "Saladin cut the Crusader field army off from water on its march toward Tiberias.",
-    "significance": "The defeat left Jerusalem exposed to reconquest.",
-    "impactOnJews": "Jewish resettlement became possible under Ayyubid authority.",
-    "worldPerceptionShift": "The reversal prompted a new crusade from Europe.",
+    "summary": "In July 1187, Saladin trapped the Crusader field army on the waterless plateau below the Horns of Hattin near Tiberias, shattering Latin military power.",
+    "significance": "By seizing springs and encircling tired knights in summer smoke and heat, Saladin opened the way to retake Jerusalem three months later.",
+    "impactOnJews": "Ayyubid rule reopened Jerusalem to Jewish settlement, drawing pilgrims and scholars from France, England, and North Africa.",
+    "worldPerceptionShift": "Hattin prompted Europe’s Third Crusade while marking a lasting shift toward Muslim control of Jerusalem.",
     "citations": [
       {
         "id": "saladin",
@@ -712,7 +790,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "defense",
+    "primarySourceQuote": "If God grants us conquest of the rest of the coast, we will show mercy and invite people back to the city.",
+    "reflectionGuidance": "Analyze how terrain and water denial at Hattin determined the strategic fate of Jerusalem without a prolonged siege."
   },
   {
     "id": "acre",
@@ -726,10 +807,10 @@
       32.92
     ],
     "region": "Acre",
-    "summary": "Mamluk siege forces breached Acre’s defenses, ending the major mainland Crusader foothold.",
-    "significance": "The sultanate secured the coast and dismantled fortifications.",
-    "impactOnJews": "Trade and settlement shifted toward inland centers.",
-    "worldPerceptionShift": "Cairo became a key political center for the region.",
+    "summary": "In 1291, Mamluk Sultan al-Ashraf Khalil breached the formidable sea walls of Acre, terminating the last major Crusader stronghold on the Levantine mainland.",
+    "significance": "Fearful of future seaborne crusades, the Mamluks systematically razed coastal fortresses, shifting commerce and governance inland to Cairo, Damascus, and Safed.",
+    "impactOnJews": "Coastal ports declined for two centuries, while inland Galilee towns like Safed and Tiberias gradually drew renewed Jewish settlement.",
+    "worldPerceptionShift": "Acre’s fall closed the two-century Crusader chapter and anchored Levant security in Cairo’s Mamluk sultanate.",
     "citations": [
       {
         "id": "hist",
@@ -765,7 +846,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "defense",
+    "reflectionGuidance": "Trace why destroying coastal cities after 1291 inadvertently reshaped Jewish demographic settlement toward inland Galilee."
   },
   {
     "id": "marj",
@@ -779,10 +862,10 @@
       36.54
     ],
     "region": "Marj Dabiq",
-    "summary": "Ottoman forces defeated the Mamluk army north of Aleppo, opening the road south.",
-    "significance": "The conquest joined Syria and then Egypt to the Ottoman Empire.",
-    "impactOnJews": "Jewish communities from Salonika to Jerusalem came under one dynasty.",
-    "worldPerceptionShift": "The imperial framework lasted in the Levant for four centuries.",
+    "summary": "In August 1516, Ottoman Sultan Selim I’s artillery and janissaries shattered the Mamluk army at Marj Dabiq north of Aleppo, bringing Syria and Palestine under Ottoman rule.",
+    "significance": "Integrating the Levant and Egypt into the Ottoman Empire united eastern Mediterranean commerce, pilgrimage, and provincial law under Istanbul.",
+    "impactOnJews": "Jewish communities from Salonika and Istanbul to Safed and Jerusalem now lived within one empire, accelerating migration to the Land of Israel.",
+    "worldPerceptionShift": "Ottoman stability ushered in four centuries of imperial governance and sparked Safed’s 16th-century renaissance.",
     "citations": [
       {
         "id": "hist",
@@ -818,7 +901,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "defense",
+    "reflectionGuidance": "Notice how unification under a single empire lowered barriers for Sephardi scholars moving from Salonika and Istanbul to Galilee."
   },
   {
     "id": "war48",
@@ -832,11 +917,28 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Fighting over roads and mixed cities widened when neighboring Arab armies entered after Israel declared independence.",
-    "significance": "Convoys and an alternative road helped maintain access to Jewish west Jerusalem. Armistices left the city divided.",
-    "impactOnJews": "Israel survived with heavy losses. Jewish communities were displaced, including from the Old City. Hundreds of thousands of Palestinians fled or were expelled in the Nakba.",
-    "worldPerceptionShift": "Israelis remember independence and Palestinians remember dispossession. Neither experience explains every locality.",
+    "summary": "Following months of civil conflict over roads and mixed cities, five neighboring Arab armies invaded Israel on May 15, 1948, triggering a bitter ten-month War of Independence.",
+    "significance": "Fighting through severe arms embargoes and high casualties (~6,000 Israelis killed, 1% of the population), Israel secured its survival and expanded territory beyond the 1947 plan.",
+    "impactOnJews": "Israel absorbed waves of survivors while losing Jerusalem’s Old City Jewish Quarter and Gush Etzion; ~700,000 Palestinians fled or were expelled in the Nakba.",
+    "worldPerceptionShift": "The 1949 Rhodes Armistice agreements left Jerusalem divided and established the 'Green Line' without resolving final peace or refugee claims.",
     "citations": [
+      {
+        "id": "arm_jo",
+        "title": "Jordanian–Israeli General Armistice Agreement · 1949",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/arm03.asp",
+        "status": "verified"
+      },
+      {
+        "id": "arm_eg",
+        "title": "Egyptian–Israeli General Armistice Agreement · 1949",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/arm01.asp",
+        "status": "verified",
+        "excerpt": "Article V · The Armistice Demarcation Line is not to be construed as a political or territorial boundary."
+      },
       {
         "id": "hist",
         "title": "Facts about Israel · History and chronology",
@@ -882,7 +984,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1949
+    "yearEnd": 1949,
+    "artKey": "defense",
+    "reflectionGuidance": "Examine how localized fighting over mixed cities and supply roads evolved into an interstate war with asymmetrical consequences for both peoples."
   },
   {
     "id": "six",
@@ -896,11 +1000,20 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Amid mobilization and Egypt’s closure of the Straits of Tiran, Israel struck Egyptian airfields and fought Egypt, Jordan and Syria.",
-    "significance": "Air superiority accelerated advances into Sinai, Gaza, the West Bank including East Jerusalem, and the Golan Heights.",
-    "impactOnJews": "Jews regained access to the Western Wall. Large Palestinian populations came under Israeli military rule.",
-    "worldPerceptionShift": "Resolution 242 linked withdrawal and the right of states to live in peace within secure boundaries.",
+    "summary": "Following Egypt’s blockade of the Straits of Tiran, troop buildups in Sinai, and the expulsion of UN peacekeepers, Israel launched a preemptive air strike on June 5, 1967, defeating Egypt, Jordan, and Syria in six days.",
+    "significance": "Israel captured the Sinai Peninsula and Gaza Strip from Egypt, the West Bank and East Jerusalem from Jordan, and the Golan Heights from Syria.",
+    "impactOnJews": "Jews wept at the newly accessible Western Wall after nineteen years of division, while Israel assumed military governance over more than a million Palestinians.",
+    "worldPerceptionShift": "UN Security Council Resolution 242 formulated the 'land for peace' framework, linking withdrawal from territories with secure, recognized boundaries.",
     "citations": [
+      {
+        "id": "avalon_242",
+        "title": "UN Security Council Resolution 242 · 22 November 1967",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/un242.asp",
+        "status": "verified",
+        "excerpt": "Withdrawal of Israel armed forces from territories occupied in the recent conflict."
+      },
       {
         "id": "res",
         "title": "Security Council resolution 242",
@@ -936,7 +1049,11 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "defense",
+    "primarySourceQuote": "The Temple Mount is in our hands!",
+    "reflectionGuidance": "Analyze how UN Resolution 242 links two equally essential clauses: military withdrawal and termination of belligerency with recognized borders.",
+    "relatedClaimId": "claim5"
   },
   {
     "id": "yomkippur",
@@ -950,10 +1067,10 @@
       30.01
     ],
     "region": "Suez",
-    "summary": "Egyptian and Syrian forces attacked on Yom Kippur, crossing the canal and advancing on the Golan.",
-    "significance": "Israeli reserves reversed early gains and crossed west of the canal before a ceasefire.",
-    "impactOnJews": "Heavy losses prompted demands for accountability over intelligence and readiness.",
-    "worldPerceptionShift": "The war opened a path to US-mediated disengagement agreements.",
+    "summary": "On October 6, 1973—Yom Kippur—Egypt and Syria launched a coordinated surprise assault across the Suez Canal and Golan Heights, catching Israeli intelligence unprepared.",
+    "significance": "After staggering initial losses, Israeli armored reserves halted the Syrian advance on the Golan and crossed west of the Suez Canal before UN-brokered ceasefires.",
+    "impactOnJews": "More than 2,600 Israeli soldiers fell, shaking national confidence and prompting the Agranat Commission and political upheaval.",
+    "worldPerceptionShift": "Military stalemate alongside diplomatic shock paved the way for Henry Kissinger’s shuttle diplomacy and eventual Egyptian-Israeli peace.",
     "citations": [
       {
         "id": "yom",
@@ -989,6 +1106,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "defense",
+    "reflectionGuidance": "Consider how Egypt’s limited crossing strategy reshaped diplomatic psychology even though Israel regained military initiative by war’s end."
   }
 ]

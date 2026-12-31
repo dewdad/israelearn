@@ -52,7 +52,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Check the date, author, and legal authority of each primary document: distinguish what a resolution, letter, or archaeological object literally says from later political summaries."
   },
   {
     "id": "claim1",
@@ -110,7 +111,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Check the date, author, and legal authority of each primary document: distinguish what a resolution, letter, or archaeological object literally says from later political summaries."
   },
   {
     "id": "claim2",
@@ -167,7 +169,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Check the date, author, and legal authority of each primary document: distinguish what a resolution, letter, or archaeological object literally says from later political summaries."
   },
   {
     "id": "claim3",
@@ -223,7 +226,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Check the date, author, and legal authority of each primary document: distinguish what a resolution, letter, or archaeological object literally says from later political summaries."
   },
   {
     "id": "claim4",
@@ -278,7 +282,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Check the date, author, and legal authority of each primary document: distinguish what a resolution, letter, or archaeological object literally says from later political summaries."
   },
   {
     "id": "claim5",
@@ -334,7 +339,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Check the date, author, and legal authority of each primary document: distinguish what a resolution, letter, or archaeological object literally says from later political summaries."
   },
   {
     "id": "claim6",
@@ -381,7 +387,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Check the date, author, and legal authority of each primary document: distinguish what a resolution, letter, or archaeological object literally says from later political summaries."
   },
   {
     "id": "claim7",
@@ -429,7 +436,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Check the date, author, and legal authority of each primary document: distinguish what a resolution, letter, or archaeological object literally says from later political summaries."
   },
   {
     "id": "claim8",
@@ -503,6 +511,7 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Check the date, author, and legal authority of each primary document: distinguish what a resolution, letter, or archaeological object literally says from later political summaries."
   }
 ]

@@ -32,7 +32,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
   },
   {
     "id": "flow-return",
@@ -67,7 +68,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
   },
   {
     "id": "flow-alhambra",
@@ -79,7 +81,7 @@
       37.18
     ],
     "destinationCoords": [
-      -5.0,
+      -5,
       34.04
     ],
     "estimatedPopulation": null,
@@ -102,7 +104,8 @@
         "url": "https://www.loc.gov/exhibits/haventohome/timeline/haven-timeline_0.html",
         "status": "verified"
       }
-    ]
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
   },
   {
     "id": "flow-first",
@@ -137,7 +140,8 @@
         "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
         "status": "verified"
       }
-    ]
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
   },
   {
     "id": "flow-second",
@@ -172,7 +176,8 @@
         "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
         "status": "verified"
       }
-    ]
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
   },
   {
     "id": "flow-thirdwave",
@@ -207,7 +212,8 @@
         "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
         "status": "verified"
       }
-    ]
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
   },
   {
     "id": "flow-fourthwave",
@@ -242,7 +248,8 @@
         "url": "https://www.gov.il/en/pages/aliya",
         "status": "verified"
       }
-    ]
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
   },
   {
     "id": "flow-fifthwave",
@@ -277,7 +284,8 @@
         "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
         "status": "verified"
       }
-    ]
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
   },
   {
     "id": "flow-yemen",
@@ -313,7 +321,8 @@
         "status": "verified",
         "excerpt": "The Lost Communities of the Arab World · population estimates for 1948 and 1968."
       }
-    ]
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
   },
   {
     "id": "flow-iraqali",
@@ -348,7 +357,8 @@
         "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
         "status": "verified"
       }
-    ]
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
   },
   {
     "id": "flow-soviet",
@@ -383,7 +393,8 @@
         "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
         "status": "verified"
       }
-    ]
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
   },
   {
     "id": "flow-solomon",
@@ -416,6 +427,233 @@
         "publisher": "The Jewish Agency",
         "sourceTier": 2,
         "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      }
+    ],
+    "reflectionGuidance": "Distinguish push factors (violence, decrees, economic collapse) from pull factors (family networks, religious ties, legal refuge) along this corridor."
+  },
+  {
+    "id": "flow-alhambra-ottoman",
+    "name": "Toledo → Salonika",
+    "yearStart": 1492,
+    "yearEnd": 1500,
+    "originCoords": [
+      -4.02,
+      39.86
+    ],
+    "destinationCoords": [
+      22.94,
+      40.64
+    ],
+    "estimatedPopulation": 50000,
+    "cause": "expulsion",
+    "summary": "Sultan Bayezid II welcomed tens of thousands of Sephardi exiles from Spain into Ottoman port cities—turning Salonika and Istanbul into major centers of Ladino printing and trade.",
+    "reflectionGuidance": "Compare Ottoman pragmatic welcome of Iberian craftsmen and merchants with the expulsion policy of Catholic Spain.",
+    "citations": [
+      {
+        "id": "exp",
+        "title": "Alhambra Decree · Law Library commentary",
+        "publisher": "Library of Congress",
+        "sourceTier": 2,
+        "url": "https://blogs.loc.gov/law/2013/03/alhambra-decree-521-years-later",
+        "status": "verified"
+      },
+      {
+        "id": "je_spain",
+        "title": "Spain · Jewish communities in Iberia",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/13940-spain",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-alhambra-italy",
+    "name": "Valencia → Rome",
+    "yearStart": 1492,
+    "yearEnd": 1498,
+    "originCoords": [
+      -0.38,
+      39.47
+    ],
+    "destinationCoords": [
+      12.49,
+      41.9
+    ],
+    "estimatedPopulation": null,
+    "cause": "expulsion",
+    "summary": "Exiles from Aragon and Castile sailed to Naples, Rome, Venice, and Ferrara, enriching Italian Jewish scholarship and printing despite local restrictions.",
+    "reflectionGuidance": "Notice how proximity across the western Mediterranean made Italian city-states an immediate first refuge before later shifts east.",
+    "citations": [
+      {
+        "id": "exp",
+        "title": "Alhambra Decree · Law Library commentary",
+        "publisher": "Library of Congress",
+        "sourceTier": 2,
+        "url": "https://blogs.loc.gov/law/2013/03/alhambra-decree-521-years-later",
+        "status": "verified"
+      },
+      {
+        "id": "je_venice",
+        "title": "Venice · creation of the 1516 Ghetto",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/14667-venice",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-pale-america",
+    "name": "Vilna → New York",
+    "yearStart": 1881,
+    "yearEnd": 1924,
+    "originCoords": [
+      25.28,
+      54.69
+    ],
+    "destinationCoords": [
+      -74,
+      40.71
+    ],
+    "estimatedPopulation": 2000000,
+    "cause": "flight",
+    "summary": "Over two million Eastern European Jews fled pogroms, May Laws, and poverty across the Atlantic to North America before strict 1924 US quotas halted open entry.",
+    "reflectionGuidance": "Compare the scale of transatlantic migration (~2 million) with simultaneous aliyah waves to Ottoman Palestine (~75,000).",
+    "citations": [
+      {
+        "id": "loc_cent19",
+        "title": "A Century of Immigration, 1820–1924",
+        "publisher": "Library of Congress",
+        "sourceTier": 2,
+        "url": "https://www.loc.gov/exhibits/haventohome/haven-century.html",
+        "status": "verified"
+      },
+      {
+        "id": "blaine",
+        "title": "Blaine to Smith · FRUS 1891, document 667",
+        "publisher": "US Department of State",
+        "sourceTier": 1,
+        "url": "https://history.state.gov/historicaldocuments/frus1891/d667",
+        "status": "verified"
+      },
+      {
+        "id": "je_pale",
+        "title": "Pale of Settlement · imperial decrees",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/11862-pale-of-settlement",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-egypt-exodus",
+    "name": "Cairo → Tel Aviv",
+    "yearStart": 1948,
+    "yearEnd": 1957,
+    "originCoords": [
+      31.24,
+      30.04
+    ],
+    "destinationCoords": [
+      34.78,
+      32.08
+    ],
+    "estimatedPopulation": 35000,
+    "cause": "flight",
+    "summary": "Following 1948 bombings, internment, and the 1956 Suez Crisis asset sequestrations and expulsions, Egypt’s 75,000-strong Jewish community dispersed to Israel, France, and the Americas.",
+    "reflectionGuidance": "Note that Egyptian Jewry dispersed to multiple destinations—not only Israel, but also Paris, Milan, and New York.",
+    "citations": [
+      {
+        "id": "jews",
+        "title": "The Jewish world · migration and lost communities",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-2018/en/English_ABOUT_ISRAEL_PDF_Israel%20Jewish%20World%202018.pdf",
+        "status": "verified",
+        "excerpt": "The Lost Communities of the Arab World · population estimates for 1948 and 1968."
+      },
+      {
+        "id": "mena",
+        "title": "Jewish refugees from Arab lands and Iran",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/jewish-refugees-expelled-from-arab-lands-and-from-iran-30-november-2017",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-morocco-aliyah",
+    "name": "Casablanca → Tel Aviv",
+    "yearStart": 1948,
+    "yearEnd": 1964,
+    "originCoords": [
+      -7.59,
+      33.57
+    ],
+    "destinationCoords": [
+      34.78,
+      32.08
+    ],
+    "estimatedPopulation": 250000,
+    "cause": "aliyah",
+    "summary": "Through covert departures and post-1961 diplomatic arrangements, roughly 250,000 Moroccan Jews emigrated to Israel—while tens of thousands more settled in France and Canada.",
+    "reflectionGuidance": "Contrast Morocco’s more gradual post-colonial emigration with Iraq’s abrupt 1950–51 airlift.",
+    "citations": [
+      {
+        "id": "jews",
+        "title": "The Jewish world · migration and lost communities",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-2018/en/English_ABOUT_ISRAEL_PDF_Israel%20Jewish%20World%202018.pdf",
+        "status": "verified",
+        "excerpt": "The Lost Communities of the Arab World · population estimates for 1948 and 1968."
+      },
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      }
+    ]
+  },
+  {
+    "id": "flow-moses",
+    "name": "Gedaref → Tel Aviv",
+    "yearStart": 1984,
+    "yearEnd": 1985,
+    "originCoords": [
+      35.38,
+      14.03
+    ],
+    "destinationCoords": [
+      34.78,
+      32.08
+    ],
+    "estimatedPopulation": 8000,
+    "cause": "aliyah",
+    "summary": "After walking hundreds of miles from northern Ethiopia to Sudanese camps, around 8,000 Beta Israel were covertly airlifted to Israel in Operation Moses.",
+    "reflectionGuidance": "Observe the indirect route via Sudan and why covert secrecy was vital to keep the corridor open.",
+    "citations": [
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
         "status": "verified"
       }
     ]

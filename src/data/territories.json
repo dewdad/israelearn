@@ -5,124 +5,119 @@
       {
         "name": "Highland settlements",
         "color": "#efb956",
-        "religionDominant": "Local cults",
+        "status": "sovereign",
+        "religionDominant": "Early Israelite & Canaanite traditions",
+        "labelCoords": [
+          35.14,
+          32.05
+        ],
+        "notes": "Dense Iron Age I village networks across the central hills of Samaria and Judea alongside Egypt’s Merneptah reference to Israel (c. 1208 BCE).",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.83,
-                31.83
+                34.9,
+                32.42
               ],
               [
-                35.01,
-                31.85
+                35.22,
+                32.56
               ],
               [
-                35.15,
-                31.94
-              ],
-              [
-                35.37,
-                31.91
+                35.48,
+                32.44
               ],
               [
                 35.52,
-                31.82
+                32.05
               ],
               [
-                35.42,
-                31.55
+                35.44,
+                31.68
               ],
               [
-                35.37,
-                31.25
+                35.35,
+                31.34
               ],
               [
-                35.24,
-                31.02
+                35.14,
+                31.18
               ],
               [
-                34.94,
-                30.92
+                34.88,
+                31.3
               ],
               [
-                34.7,
-                31.02
+                34.85,
+                31.66
               ],
               [
-                34.65,
-                31.29
+                34.9,
+                32.05
               ],
               [
-                34.78,
-                31.52
-              ],
-              [
-                34.83,
-                31.69
-              ],
-              [
-                34.83,
-                31.83
+                34.9,
+                32.42
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Philistia",
         "color": "#d5867e",
-        "religionDominant": "Philistine cults",
+        "status": "empire",
+        "religionDominant": "Philistine & Aegean-Canaanite cults",
+        "labelCoords": [
+          34.56,
+          31.6
+        ],
+        "labelAngle": -42,
+        "notes": "Pentapolis city-states along the southern coastal plain: Gaza, Ashkelon, Ashdod, Ekron, and Gath.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.18,
-                31.31
+                34.22,
+                31.32
               ],
               [
                 34.45,
+                31.56
+              ],
+              [
+                34.63,
+                31.81
+              ],
+              [
+                34.73,
+                32
+              ],
+              [
+                34.85,
+                31.86
+              ],
+              [
+                34.84,
                 31.55
               ],
               [
-                34.62,
-                31.82
+                34.72,
+                31.32
               ],
               [
-                34.74,
-                32.02
+                34.44,
+                31.22
               ],
               [
-                34.83,
-                31.83
-              ],
-              [
-                34.83,
-                31.69
-              ],
-              [
-                34.78,
-                31.52
-              ],
-              [
-                34.65,
-                31.29
-              ],
-              [
-                34.45,
-                31.23
-              ],
-              [
-                34.18,
-                31.31
+                34.22,
+                31.32
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       }
     ]
   },
@@ -132,73 +127,63 @@
       {
         "name": "Kingdom of Israel",
         "color": "#efb956",
-        "religionDominant": "Israelite traditions",
+        "status": "sovereign",
+        "religionDominant": "Israelite traditions centered in Jerusalem",
+        "labelCoords": [
+          35.25,
+          32.22
+        ],
+        "notes": "Illustrative extent of the United Monarchy under David and Solomon per biblical accounts; modern historians debate the geographic reach of royal control.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.83,
+                34.86,
                 31.83
               ],
               [
-                34.76,
+                34.77,
                 32.06
               ],
               [
-                34.86,
-                32.29
+                34.85,
+                32.33
               ],
               [
-                34.9,
-                32.47
+                34.94,
+                32.62
               ],
               [
-                35.04,
-                32.66
-              ],
-              [
-                35.22,
-                32.76
+                35.06,
+                32.85
               ],
               [
                 35.25,
-                32.94
+                33.04
               ],
               [
-                35.4,
-                33.05
+                35.56,
+                33.28
               ],
               [
-                35.53,
-                33.27
+                35.72,
+                33.24
               ],
               [
-                35.68,
-                33.27
-              ],
-              [
-                35.77,
-                33.03
+                35.86,
+                32.95
               ],
               [
                 35.98,
-                32.84
+                32.64
               ],
               [
-                36.05,
-                32.6
+                35.78,
+                32.32
               ],
               [
-                35.91,
-                32.41
-              ],
-              [
-                35.76,
-                32.28
-              ],
-              [
-                35.64,
+                35.62,
                 32.02
               ],
               [
@@ -206,403 +191,374 @@
                 31.82
               ],
               [
-                35.42,
-                31.55
+                35.44,
+                31.48
               ],
               [
-                35.37,
-                31.25
+                35.35,
+                31.14
               ],
               [
-                35.24,
-                31.02
-              ],
-              [
-                34.94,
+                35.04,
                 30.92
               ],
               [
-                34.7,
-                31.02
+                34.72,
+                31.04
               ],
               [
-                34.65,
-                31.29
+                34.68,
+                31.32
               ],
               [
-                34.78,
-                31.52
+                34.82,
+                31.58
               ],
               [
-                34.83,
-                31.69
-              ],
-              [
-                34.83,
+                34.86,
                 31.83
               ]
             ]
           ]
-        },
-        "notes": "Illustrative united monarchy according to biblical tradition. Its extent and political unity are debated."
+        }
       },
       {
         "name": "Phoenicia",
         "color": "#a286ce",
-        "religionDominant": "Phoenician cults",
+        "status": "empire",
+        "religionDominant": "Phoenician maritime cults",
+        "labelCoords": [
+          35.34,
+          33.48
+        ],
+        "labelAngle": -55,
+        "notes": "Autonomous maritime city-states of Tyre, Sidon, Byblos, and Beirut supplying timber and trade.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.95,
-                32.75
-              ],
-              [
-                35.09,
+                34.96,
                 32.83
               ],
               [
-                35.1,
-                33.07
-              ],
-              [
-                35.21,
-                33.26
-              ],
-              [
-                35.38,
-                33.58
-              ],
-              [
-                35.46,
-                33.9
-              ],
-              [
-                35.65,
-                34.06
-              ],
-              [
-                35.8,
-                34.45
-              ],
-              [
-                35.95,
-                34.64
-              ],
-              [
-                36.12,
-                34.23
-              ],
-              [
-                35.93,
-                33.85
-              ],
-              [
-                35.68,
-                33.27
-              ],
-              [
-                35.53,
-                33.27
-              ],
-              [
-                35.4,
-                33.05
-              ],
-              [
-                35.25,
+                35.09,
                 32.94
               ],
               [
-                35.22,
-                32.76
+                35.19,
+                33.27
               ],
               [
-                35.04,
-                32.66
+                35.37,
+                33.56
               ],
               [
-                34.95,
-                32.75
+                35.48,
+                33.9
+              ],
+              [
+                35.64,
+                34.12
+              ],
+              [
+                35.82,
+                34.45
+              ],
+              [
+                36.08,
+                34.42
+              ],
+              [
+                35.95,
+                33.86
+              ],
+              [
+                35.72,
+                33.24
+              ],
+              [
+                35.56,
+                33.28
+              ],
+              [
+                35.25,
+                33.04
+              ],
+              [
+                34.96,
+                32.83
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Aram",
         "color": "#5fb2ac",
-        "religionDominant": "West Semitic traditions",
+        "status": "empire",
+        "religionDominant": "Aramean West Semitic traditions",
+        "labelCoords": [
+          36.68,
+          33.65
+        ],
+        "notes": "Aram-Damascus and northern Aramean states contesting upper Galilee and trade highways.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.68,
-                33.27
+                35.72,
+                33.24
               ],
               [
-                35.93,
-                33.85
+                35.95,
+                33.86
               ],
               [
-                36.12,
-                34.23
+                36.08,
+                34.42
               ],
               [
-                36.64,
+                36.75,
                 34.55
               ],
               [
-                37.16,
-                34.49
+                37.45,
+                34.35
               ],
               [
-                37.6,
-                34.08
+                37.55,
+                33.6
               ],
               [
-                37.4,
-                33.41
-              ],
-              [
-                36.96,
+                37.05,
                 33.05
               ],
               [
-                36.6,
-                32.91
+                36.45,
+                32.82
               ],
               [
-                35.98,
-                32.84
+                35.86,
+                32.95
               ],
               [
-                35.77,
-                33.03
-              ],
-              [
-                35.68,
-                33.27
+                35.72,
+                33.24
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Ammon",
         "color": "#78a5ca",
+        "status": "empire",
         "religionDominant": "Ammonite cults",
+        "labelCoords": [
+          36.05,
+          32.06
+        ],
+        "notes": "Transjordanian highland kingdom centered at Rabbah (modern Amman).",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.52,
+                35.56,
                 31.82
               ],
               [
                 35.64,
-                32.02
+                32.04
               ],
               [
-                35.76,
-                32.28
+                35.78,
+                32.32
               ],
               [
-                35.91,
-                32.41
+                35.98,
+                32.45
               ],
               [
-                36.37,
-                32.51
+                36.42,
+                32.48
               ],
               [
-                36.58,
-                32.2
+                36.56,
+                32.14
               ],
               [
-                36.4,
-                31.89
+                36.38,
+                31.82
               ],
               [
-                36.08,
-                31.61
+                36.06,
+                31.65
               ],
               [
-                35.85,
-                31.76
-              ],
-              [
-                35.52,
+                35.56,
                 31.82
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Moab",
         "color": "#cd856a",
-        "religionDominant": "Moabite cults",
+        "status": "empire",
+        "religionDominant": "Moabite cults (Chemosh)",
+        "labelCoords": [
+          35.82,
+          31.34
+        ],
+        "notes": "Plateau kingdom east of the Dead Sea documented in the Mesha Stele.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
                 35.52,
-                31.82
+                31.8
               ],
               [
-                35.85,
-                31.76
+                36.06,
+                31.65
+              ],
+              [
+                36.22,
+                31.26
               ],
               [
                 36.08,
-                31.61
+                30.96
               ],
               [
-                36.21,
-                31.27
+                35.68,
+                30.88
               ],
               [
-                36.11,
-                30.99
-              ],
-              [
-                35.78,
-                30.86
-              ],
-              [
-                35.49,
-                31.01
-              ],
-              [
-                35.49,
-                31.3
-              ],
-              [
-                35.54,
-                31.6
+                35.48,
+                31.12
               ],
               [
                 35.52,
-                31.82
+                31.5
+              ],
+              [
+                35.52,
+                31.8
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Edom",
         "color": "#c06a5b",
-        "religionDominant": "Edomite cults",
+        "status": "empire",
+        "religionDominant": "Edomite cults (Qos)",
+        "labelCoords": [
+          35.58,
+          30.35
+        ],
+        "notes": "Southern Transjordanian kingdom along the copper-rich Arabah and spice corridors.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.49,
-                31.01
+                35.35,
+                30.98
               ],
               [
-                35.78,
-                30.86
+                35.68,
+                30.88
               ],
               [
-                36.11,
-                30.99
+                36.08,
+                30.96
               ],
               [
                 35.94,
-                30.51
+                30.4
               ],
               [
-                35.79,
-                30.11
-              ],
-              [
-                35.56,
-                29.78
+                35.72,
+                29.92
               ],
               [
                 35.14,
-                29.56
+                29.58
               ],
               [
-                35.2,
-                30.09
+                35.22,
+                30.22
               ],
               [
-                35.31,
-                30.59
-              ],
-              [
-                35.49,
-                31.01
+                35.35,
+                30.98
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Philistia",
         "color": "#d5867e",
+        "status": "empire",
         "religionDominant": "Philistine cults",
+        "labelCoords": [
+          34.56,
+          31.56
+        ],
+        "labelAngle": -42,
+        "notes": "Coastal city-states retaining autonomy along the southern maritime highway.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.18,
-                31.31
+                34.22,
+                31.32
               ],
               [
                 34.45,
-                31.55
+                31.56
               ],
               [
-                34.62,
-                31.82
+                34.63,
+                31.81
               ],
               [
-                34.74,
-                32.02
+                34.77,
+                32.06
               ],
               [
-                34.83,
+                34.86,
                 31.83
               ],
               [
-                34.83,
-                31.69
+                34.82,
+                31.58
               ],
               [
-                34.78,
-                31.52
+                34.68,
+                31.32
               ],
               [
-                34.65,
-                31.29
+                34.44,
+                31.22
               ],
               [
-                34.45,
-                31.23
-              ],
-              [
-                34.18,
-                31.31
+                34.22,
+                31.32
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       }
     ]
   },
@@ -612,142 +568,125 @@
       {
         "name": "Judah",
         "color": "#efb956",
-        "religionDominant": "Israelite traditions",
+        "status": "sovereign",
+        "religionDominant": "Israelite worship centered at the Jerusalem Temple",
+        "labelCoords": [
+          35.12,
+          31.48
+        ],
+        "notes": "Southern Davidic kingdom anchored by Jerusalem and the Judean hill country.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.83,
+                34.86,
                 31.83
               ],
               [
-                35.01,
-                31.85
+                35.06,
+                31.88
               ],
               [
-                35.15,
+                35.25,
                 31.94
-              ],
-              [
-                35.37,
-                31.91
               ],
               [
                 35.52,
                 31.82
               ],
               [
-                35.42,
-                31.55
+                35.44,
+                31.48
               ],
               [
-                35.37,
-                31.25
+                35.35,
+                31.14
               ],
               [
-                35.24,
-                31.02
-              ],
-              [
-                34.94,
+                35.04,
                 30.92
               ],
               [
-                34.7,
-                31.02
+                34.72,
+                31.04
               ],
               [
-                34.65,
-                31.29
+                34.68,
+                31.32
               ],
               [
-                34.78,
-                31.52
+                34.82,
+                31.58
               ],
               [
-                34.83,
-                31.69
-              ],
-              [
-                34.83,
+                34.86,
                 31.83
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Israel",
         "color": "#9db979",
-        "religionDominant": "Israelite traditions",
+        "status": "sovereign",
+        "religionDominant": "Northern Israelite sanctuaries (Bethel, Dan) & Yahwism",
+        "labelCoords": [
+          35.3,
+          32.56
+        ],
+        "notes": "Northern kingdom centered in Shechem and Samaria, spanning the Jezreel Valley and Galilee.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.83,
+                34.86,
                 31.83
               ],
               [
-                34.76,
+                34.77,
                 32.06
               ],
               [
-                34.86,
-                32.29
+                34.85,
+                32.33
               ],
               [
-                34.9,
-                32.47
+                34.94,
+                32.62
               ],
               [
-                35.04,
-                32.66
-              ],
-              [
-                35.22,
-                32.76
+                35.06,
+                32.85
               ],
               [
                 35.25,
-                32.94
+                33.04
               ],
               [
-                35.4,
-                33.05
+                35.56,
+                33.28
               ],
               [
-                35.53,
-                33.27
+                35.72,
+                33.24
               ],
               [
-                35.68,
-                33.27
-              ],
-              [
-                35.77,
-                33.03
+                35.86,
+                32.95
               ],
               [
                 35.98,
-                32.84
+                32.64
               ],
               [
-                36.05,
-                32.6
+                35.78,
+                32.32
               ],
               [
-                35.91,
-                32.41
-              ],
-              [
-                35.76,
-                32.28
-              ],
-              [
-                35.64,
+                35.62,
                 32.02
               ],
               [
@@ -755,383 +694,330 @@
                 31.82
               ],
               [
-                35.37,
-                31.91
-              ],
-              [
-                35.15,
+                35.25,
                 31.94
               ],
               [
-                35.01,
-                31.85
+                35.06,
+                31.88
               ],
               [
-                34.83,
+                34.86,
                 31.83
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Phoenicia",
         "color": "#a286ce",
+        "status": "empire",
         "religionDominant": "Phoenician cults",
+        "labelCoords": [
+          35.34,
+          33.48
+        ],
+        "labelAngle": -55,
+        "notes": "Coastal merchant cities of Tyre and Sidon.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.95,
-                32.75
-              ],
-              [
-                35.09,
+                34.96,
                 32.83
               ],
               [
-                35.1,
-                33.07
+                35.19,
+                33.27
               ],
               [
-                35.21,
-                33.26
-              ],
-              [
-                35.38,
-                33.58
-              ],
-              [
-                35.46,
+                35.48,
                 33.9
               ],
               [
-                35.65,
-                34.06
-              ],
-              [
-                35.8,
+                35.82,
                 34.45
               ],
               [
+                36.08,
+                34.42
+              ],
+              [
                 35.95,
-                34.64
+                33.86
               ],
               [
-                36.12,
-                34.23
+                35.72,
+                33.24
               ],
               [
-                35.93,
-                33.85
-              ],
-              [
-                35.68,
-                33.27
-              ],
-              [
-                35.53,
-                33.27
-              ],
-              [
-                35.4,
-                33.05
+                35.56,
+                33.28
               ],
               [
                 35.25,
-                32.94
+                33.04
               ],
               [
-                35.22,
-                32.76
-              ],
-              [
-                35.04,
-                32.66
-              ],
-              [
-                34.95,
-                32.75
+                34.96,
+                32.83
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Aram",
         "color": "#5fb2ac",
-        "religionDominant": "West Semitic traditions",
+        "status": "empire",
+        "religionDominant": "Aramean traditions",
+        "labelCoords": [
+          36.68,
+          33.65
+        ],
+        "notes": "Aram-Damascus rivaling northern Israel over Gilead and Galilee.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.68,
-                33.27
+                35.72,
+                33.24
               ],
               [
-                35.93,
-                33.85
+                35.95,
+                33.86
               ],
               [
-                36.12,
-                34.23
+                36.08,
+                34.42
               ],
               [
-                36.64,
+                36.75,
                 34.55
               ],
               [
-                37.16,
-                34.49
+                37.45,
+                34.35
               ],
               [
-                37.6,
-                34.08
+                37.55,
+                33.6
               ],
               [
-                37.4,
-                33.41
-              ],
-              [
-                36.96,
+                37.05,
                 33.05
               ],
               [
-                36.6,
-                32.91
+                36.45,
+                32.82
               ],
               [
-                35.98,
-                32.84
+                35.86,
+                32.95
               ],
               [
-                35.77,
-                33.03
-              ],
-              [
-                35.68,
-                33.27
+                35.72,
+                33.24
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Ammon",
         "color": "#78a5ca",
+        "status": "empire",
         "religionDominant": "Ammonite cults",
+        "labelCoords": [
+          36.05,
+          32.06
+        ],
+        "notes": "Eastern neighbor across the Jordan River.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.52,
+                35.56,
                 31.82
               ],
               [
-                35.64,
-                32.02
+                35.78,
+                32.32
               ],
               [
-                35.76,
-                32.28
+                36.42,
+                32.48
               ],
               [
-                35.91,
-                32.41
+                36.56,
+                32.14
               ],
               [
-                36.37,
-                32.51
+                36.38,
+                31.82
               ],
               [
-                36.58,
-                32.2
+                36.06,
+                31.65
               ],
               [
-                36.4,
-                31.89
-              ],
-              [
-                36.08,
-                31.61
-              ],
-              [
-                35.85,
-                31.76
-              ],
-              [
-                35.52,
+                35.56,
                 31.82
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Moab",
         "color": "#cd856a",
+        "status": "empire",
         "religionDominant": "Moabite cults",
+        "labelCoords": [
+          35.82,
+          31.34
+        ],
+        "notes": "Highland state east of the Dead Sea.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
                 35.52,
-                31.82
+                31.8
               ],
               [
-                35.85,
-                31.76
+                36.06,
+                31.65
+              ],
+              [
+                36.22,
+                31.26
               ],
               [
                 36.08,
-                31.61
+                30.96
               ],
               [
-                36.21,
-                31.27
+                35.68,
+                30.88
               ],
               [
-                36.11,
-                30.99
-              ],
-              [
-                35.78,
-                30.86
-              ],
-              [
-                35.49,
-                31.01
-              ],
-              [
-                35.49,
-                31.3
-              ],
-              [
-                35.54,
-                31.6
+                35.48,
+                31.12
               ],
               [
                 35.52,
-                31.82
+                31.8
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Edom",
         "color": "#c06a5b",
+        "status": "empire",
         "religionDominant": "Edomite cults",
+        "labelCoords": [
+          35.58,
+          30.35
+        ],
+        "notes": "Southern Transjordanian kingdom.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.49,
-                31.01
+                35.35,
+                30.98
               ],
               [
-                35.78,
-                30.86
+                35.68,
+                30.88
               ],
               [
-                36.11,
-                30.99
+                36.08,
+                30.96
               ],
               [
-                35.94,
-                30.51
-              ],
-              [
-                35.79,
-                30.11
-              ],
-              [
-                35.56,
-                29.78
+                35.72,
+                29.92
               ],
               [
                 35.14,
-                29.56
+                29.58
               ],
               [
-                35.2,
-                30.09
+                35.22,
+                30.22
               ],
               [
-                35.31,
-                30.59
-              ],
-              [
-                35.49,
-                31.01
+                35.35,
+                30.98
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Philistia",
         "color": "#d5867e",
+        "status": "empire",
         "religionDominant": "Philistine cults",
+        "labelCoords": [
+          34.56,
+          31.56
+        ],
+        "labelAngle": -42,
+        "notes": "Coastal city-states.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.18,
-                31.31
+                34.22,
+                31.32
               ],
               [
                 34.45,
-                31.55
+                31.56
               ],
               [
-                34.62,
-                31.82
+                34.63,
+                31.81
               ],
               [
-                34.74,
-                32.02
+                34.77,
+                32.06
               ],
               [
-                34.83,
+                34.86,
                 31.83
               ],
               [
-                34.83,
-                31.69
+                34.82,
+                31.58
               ],
               [
-                34.78,
-                31.52
+                34.68,
+                31.32
               ],
               [
-                34.65,
-                31.29
+                34.44,
+                31.22
               ],
               [
-                34.45,
-                31.23
-              ],
-              [
-                34.18,
-                31.31
+                34.22,
+                31.32
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       }
     ]
   },
@@ -1141,26 +1027,24 @@
       {
         "name": "Judah",
         "color": "#efb956",
+        "status": "sovereign",
         "religionDominant": "Israelite traditions",
+        "labelCoords": [
+          35.1,
+          31.5
+        ],
+        "notes": "Surviving southern Kingdom of Judah, paying Assyrian tribute while retaining Jerusalem and internal rule.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.83,
+                34.86,
                 31.83
               ],
               [
-                35.01,
-                31.85
-              ],
-              [
-                35.15,
-                31.94
-              ],
-              [
-                35.37,
-                31.91
+                35.25,
+                31.92
               ],
               [
                 35.52,
@@ -1168,125 +1052,121 @@
               ],
               [
                 35.42,
-                31.55
+                31.42
               ],
               [
-                35.37,
-                31.25
+                35.32,
+                31.1
               ],
               [
-                35.24,
-                31.02
-              ],
-              [
-                34.94,
+                35.02,
                 30.92
               ],
               [
-                34.7,
-                31.02
+                34.72,
+                31.06
               ],
               [
-                34.65,
-                31.29
-              ],
-              [
-                34.78,
+                34.76,
                 31.52
               ],
               [
-                34.83,
-                31.69
-              ],
-              [
-                34.83,
+                34.86,
                 31.83
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
-        "name": "Assyria",
-        "color": "#919bcf",
-        "religionDominant": "Mesopotamian traditions",
+        "name": "Neo-Assyrian Empire",
+        "color": "#8e99d1",
+        "status": "empire",
+        "religionDominant": "Assyrian imperial pantheon",
+        "labelCoords": [
+          36.55,
+          33.45
+        ],
+        "notes": "After conquering Samaria (722 BCE) and Syria, Assyria annexed northern Israel as provinces (Samerina, Megiddo, Gilead) and dominated the coast.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.83,
-                31.83
+                34.22,
+                31.32
               ],
               [
-                34.76,
+                34.45,
+                31.56
+              ],
+              [
+                34.63,
+                31.81
+              ],
+              [
+                34.77,
                 32.06
               ],
               [
-                34.86,
-                32.29
+                34.96,
+                32.83
               ],
               [
-                34.9,
-                32.47
+                35.19,
+                33.27
               ],
               [
-                35.09,
-                32.8
-              ],
-              [
-                35.5,
+                35.48,
                 33.9
               ],
               [
-                36.0,
-                35.0
+                35.88,
+                34.89
               ],
               [
-                36.5,
-                37.0
+                36.17,
+                36.59
               ],
               [
-                43.0,
-                37.0
+                44,
+                36.8
               ],
               [
-                46.0,
-                33.0
+                44,
+                32
               ],
               [
-                44.0,
-                31.0
-              ],
-              [
-                37.0,
-                32.0
+                37.2,
+                31.6
               ],
               [
                 35.52,
                 31.82
               ],
               [
-                35.37,
-                31.91
+                35.25,
+                31.92
               ],
               [
-                35.15,
-                31.94
-              ],
-              [
-                35.01,
-                31.85
-              ],
-              [
-                34.83,
+                34.86,
                 31.83
+              ],
+              [
+                34.76,
+                31.52
+              ],
+              [
+                34.72,
+                31.06
+              ],
+              [
+                34.22,
+                31.32
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       }
     ]
   },
@@ -1294,101 +1174,78 @@
     "year": -586,
     "polities": [
       {
-        "name": "Babylonia",
+        "name": "Neo-Babylonian Empire",
         "color": "#b581ae",
-        "religionDominant": "Mesopotamian traditions",
+        "status": "empire",
+        "religionDominant": "Babylonian imperial traditions",
+        "labelCoords": [
+          36.5,
+          32.85
+        ],
+        "notes": "Following the 586 BCE destruction of Jerusalem and the First Temple, Babylon replaced Judah’s monarchy with a devastated province governed from Mizpah.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
                 34.22,
-                31.33
+                31.32
               ],
               [
-                34.46,
-                31.55
+                34.45,
+                31.56
               ],
               [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
+                34.75,
                 32.06
               ],
               [
-                34.86,
-                32.34
-              ],
-              [
                 34.96,
-                32.8
-              ],
-              [
-                35.09,
                 32.83
               ],
               [
-                35.1,
-                33.07
+                35.19,
+                33.27
               ],
               [
-                35.2,
-                33.26
-              ],
-              [
-                35.47,
+                35.48,
                 33.9
               ],
               [
-                35.65,
-                34.06
+                35.88,
+                34.89
               ],
               [
-                35.8,
-                34.45
+                36.17,
+                36.59
               ],
               [
-                35.95,
-                35.5
+                45,
+                36.5
               ],
               [
-                36.2,
-                36.3
+                45.5,
+                31.5
               ],
               [
-                38.2,
-                37.1
+                38.5,
+                29.8
               ],
               [
-                41.0,
-                36.9
+                35.15,
+                29.6
               ],
               [
-                42.0,
-                34.0
-              ],
-              [
-                39.0,
-                32.0
-              ],
-              [
-                36.0,
-                29.5
-              ],
-              [
-                35.0,
-                29.55
+                34.45,
+                30.85
               ],
               [
                 34.22,
-                31.33
+                31.32
               ]
             ]
           ]
-        },
-        "notes": "Levantine portion only. Color indicates political influence, not uniform rule or population."
+        }
       }
     ]
   },
@@ -1396,101 +1253,120 @@
     "year": -539,
     "polities": [
       {
-        "name": "Persian Empire",
-        "color": "#6fa79d",
-        "religionDominant": "Iranian and local traditions",
+        "name": "Yehud Medinata",
+        "color": "#efb956",
+        "status": "sovereign",
+        "religionDominant": "Restored Second Temple Judaism",
+        "labelCoords": [
+          35.16,
+          31.68
+        ],
+        "notes": "Autonomous Persian-era province of Judea around Jerusalem, where returnees under Cyrus’s decree rebuilt the Second Temple (515 BCE).",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.22,
-                31.33
+                34.94,
+                31.92
               ],
               [
-                34.46,
+                35.34,
+                31.92
+              ],
+              [
+                35.46,
+                31.76
+              ],
+              [
+                35.39,
+                31.42
+              ],
+              [
+                35.12,
+                31.36
+              ],
+              [
+                34.92,
                 31.55
               ],
               [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
-                32.06
-              ],
-              [
-                34.86,
-                32.34
-              ],
-              [
-                34.96,
-                32.8
-              ],
-              [
-                35.09,
-                32.83
-              ],
-              [
-                35.1,
-                33.07
-              ],
-              [
-                35.2,
-                33.26
-              ],
-              [
-                35.47,
-                33.9
-              ],
-              [
-                35.65,
-                34.06
-              ],
-              [
-                35.8,
-                34.45
-              ],
-              [
-                35.95,
-                35.5
-              ],
-              [
-                36.2,
-                36.3
-              ],
-              [
-                38.2,
-                37.1
-              ],
-              [
-                41.0,
-                36.9
-              ],
-              [
-                42.0,
-                34.0
-              ],
-              [
-                39.0,
-                32.0
-              ],
-              [
-                36.0,
-                29.5
-              ],
-              [
-                35.0,
-                29.55
-              ],
-              [
-                34.22,
-                31.33
+                34.94,
+                31.92
               ]
             ]
           ]
-        },
-        "notes": "Levantine portion only. Color indicates political influence, not uniform rule or population."
+        }
+      },
+      {
+        "name": "Persian Empire",
+        "color": "#6fa79d",
+        "status": "empire",
+        "religionDominant": "Pluralistic Achaemenid provincial policy",
+        "labelCoords": [
+          36.55,
+          33.3
+        ],
+        "notes": "Achaemenid satrapy of Eber-Nari ('Beyond the River'), spanning the Levant and linked to Egypt after 525 BCE.",
+        "geoJsonPolygon": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                32.31,
+                31.26
+              ],
+              [
+                33.8,
+                31.14
+              ],
+              [
+                34.22,
+                31.32
+              ],
+              [
+                34.75,
+                32.06
+              ],
+              [
+                35.19,
+                33.27
+              ],
+              [
+                35.88,
+                34.89
+              ],
+              [
+                36.17,
+                36.59
+              ],
+              [
+                46,
+                37
+              ],
+              [
+                46,
+                29
+              ],
+              [
+                36,
+                28.5
+              ],
+              [
+                34.25,
+                27.73
+              ],
+              [
+                32.56,
+                29.96
+              ],
+              [
+                32.31,
+                31.26
+              ]
+            ]
+          ]
+        }
       }
     ]
   },
@@ -1500,99 +1376,68 @@
       {
         "name": "Hellenistic realms",
         "color": "#8d94c4",
-        "religionDominant": "Greek and local cults",
+        "status": "empire",
+        "religionDominant": "Hellenistic dynastic cults & Judaism in Judea",
+        "labelCoords": [
+          36.25,
+          32.9
+        ],
+        "notes": "Following Alexander’s 332 BCE conquest, Ptolemaic Egypt (301–198 BCE) and then Seleucid Syria contested the Levant.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
+                32.31,
+                31.26
+              ],
+              [
                 34.22,
-                31.33
+                31.32
               ],
               [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
+                34.75,
                 32.06
               ],
               [
-                34.86,
-                32.34
+                35.19,
+                33.27
               ],
               [
-                34.96,
-                32.8
+                35.88,
+                34.89
               ],
               [
-                35.09,
-                32.83
+                36.17,
+                36.59
               ],
               [
-                35.1,
-                33.07
+                42,
+                36.5
               ],
               [
-                35.2,
-                33.26
-              ],
-              [
-                35.47,
-                33.9
-              ],
-              [
-                35.65,
-                34.06
-              ],
-              [
-                35.8,
-                34.45
-              ],
-              [
-                35.95,
-                35.5
-              ],
-              [
-                36.2,
-                36.3
-              ],
-              [
-                38.2,
-                37.1
-              ],
-              [
-                41.0,
-                36.9
-              ],
-              [
-                42.0,
-                34.0
-              ],
-              [
-                39.0,
-                32.0
-              ],
-              [
-                36.0,
+                41.5,
                 29.5
               ],
               [
-                35.0,
-                29.55
+                35.1,
+                29.4
               ],
               [
-                34.22,
-                31.33
+                34.25,
+                27.73
+              ],
+              [
+                32.56,
+                29.96
+              ],
+              [
+                32.31,
+                31.26
               ]
             ]
           ]
-        },
-        "notes": "Levantine portion only. Color indicates political influence, not uniform rule or population."
+        }
       }
     ]
   },
@@ -1602,75 +1447,68 @@
       {
         "name": "Hasmonean realm",
         "color": "#efb956",
-        "religionDominant": "Judaism",
+        "status": "sovereign",
+        "religionDominant": "Judaism (Temple & high priesthood)",
+        "labelCoords": [
+          35.22,
+          32.15
+        ],
+        "notes": "Independent Jewish kingdom established under Simon Maccabeus and expanded under John Hyrcanus and Alexander Jannaeus across Judea, Galilee, Idumea, and Transjordan.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.22,
-                31.33
+                34.28,
+                31.35
               ],
               [
-                34.46,
-                31.55
+                34.48,
+                31.6
               ],
               [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
+                34.75,
                 32.06
               ],
               [
-                34.86,
-                32.34
-              ],
-              [
                 34.96,
-                32.8
-              ],
-              [
-                35.09,
                 32.83
               ],
               [
-                35.1,
-                33.07
+                35.15,
+                33.14
               ],
               [
-                35.5,
-                33.1
+                35.64,
+                33.28
               ],
               [
-                35.7,
-                32.6
+                35.85,
+                32.88
               ],
               [
-                35.56,
-                32.3
+                35.88,
+                32.2
               ],
               [
                 35.72,
-                31.9
+                31.42
               ],
               [
-                35.41,
-                31.3
+                35.42,
+                31.02
               ],
               [
-                34.83,
-                31.08
+                34.85,
+                30.98
               ],
               [
-                34.22,
-                31.33
+                34.28,
+                31.35
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       }
     ]
   },
@@ -1680,99 +1518,123 @@
       {
         "name": "Roman sphere",
         "color": "#b07a70",
-        "religionDominant": "Roman and local cults",
+        "status": "empire",
+        "religionDominant": "Roman imperial rule & Jewish client territories",
+        "labelCoords": [
+          36.15,
+          33.1
+        ],
+        "notes": "Pompey brought Judea under Roman hegemony in 63 BCE, ruling alongside Roman Syria and Herodian client monarchs.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
                 34.22,
-                31.33
+                31.32
               ],
               [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
+                34.75,
                 32.06
               ],
               [
-                34.86,
-                32.34
+                35.19,
+                33.27
               ],
               [
-                34.96,
-                32.8
+                35.88,
+                34.89
               ],
               [
-                35.09,
-                32.83
+                36.17,
+                36.59
               ],
               [
-                35.1,
-                33.07
+                40.5,
+                36.4
               ],
               [
-                35.2,
-                33.26
+                39,
+                30.5
               ],
               [
-                35.47,
-                33.9
+                35.4,
+                29.6
               ],
               [
-                35.65,
-                34.06
-              ],
-              [
-                35.8,
-                34.45
-              ],
-              [
-                35.95,
-                35.5
-              ],
-              [
-                36.2,
-                36.3
-              ],
-              [
-                38.2,
-                37.1
-              ],
-              [
-                41.0,
-                36.9
-              ],
-              [
-                42.0,
-                34.0
-              ],
-              [
-                39.0,
-                32.0
-              ],
-              [
-                36.0,
-                29.5
-              ],
-              [
-                35.0,
-                29.55
+                34.45,
+                30.65
               ],
               [
                 34.22,
-                31.33
+                31.32
               ]
             ]
           ]
-        },
-        "notes": "Levantine portion only. Color indicates political influence, not uniform rule or population."
+        }
+      }
+    ]
+  },
+  {
+    "year": 70,
+    "polities": [
+      {
+        "name": "Roman Province of Judaea",
+        "color": "#b87467",
+        "status": "empire",
+        "religionDominant": "Roman imperial authority · Jewish academies in Yavneh & Galilee",
+        "labelCoords": [
+          35.16,
+          31.95
+        ],
+        "notes": "After destroying the Second Temple in 70 CE, Rome tightened direct legionary rule; renamed Syria Palaestina after 135 CE.",
+        "geoJsonPolygon": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                34.22,
+                31.32
+              ],
+              [
+                34.75,
+                32.06
+              ],
+              [
+                34.96,
+                32.83
+              ],
+              [
+                35.15,
+                33.12
+              ],
+              [
+                35.64,
+                33.26
+              ],
+              [
+                35.72,
+                32.55
+              ],
+              [
+                35.58,
+                31.82
+              ],
+              [
+                35.42,
+                31.12
+              ],
+              [
+                34.75,
+                30.9
+              ],
+              [
+                34.22,
+                31.32
+              ]
+            ]
+          ]
+        }
       }
     ]
   },
@@ -1782,99 +1644,68 @@
       {
         "name": "Byzantine Empire",
         "color": "#ae8bca",
-        "religionDominant": "Christianity",
+        "status": "empire",
+        "religionDominant": "Imperial Christianity & Galilean Jewish communities",
+        "labelCoords": [
+          36.25,
+          32.95
+        ],
+        "notes": "Christian Roman Empire organizing the land into Palaestina Prima, Secunda, and Tertia, while Jewish communities built mosaic synagogues across Galilee.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
+                32.31,
+                31.26
+              ],
+              [
                 34.22,
-                31.33
+                31.32
               ],
               [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
+                34.75,
                 32.06
               ],
               [
-                34.86,
-                32.34
+                35.19,
+                33.27
               ],
               [
-                34.96,
-                32.8
+                35.88,
+                34.89
               ],
               [
-                35.09,
-                32.83
+                36.17,
+                36.59
               ],
               [
-                35.1,
-                33.07
+                40.8,
+                36.4
               ],
               [
-                35.2,
-                33.26
+                38.5,
+                30
               ],
               [
-                35.47,
-                33.9
+                35.05,
+                29.4
               ],
               [
-                35.65,
-                34.06
+                34.25,
+                27.73
               ],
               [
-                35.8,
-                34.45
+                32.56,
+                29.96
               ],
               [
-                35.95,
-                35.5
-              ],
-              [
-                36.2,
-                36.3
-              ],
-              [
-                38.2,
-                37.1
-              ],
-              [
-                41.0,
-                36.9
-              ],
-              [
-                42.0,
-                34.0
-              ],
-              [
-                39.0,
-                32.0
-              ],
-              [
-                36.0,
-                29.5
-              ],
-              [
-                35.0,
-                29.55
-              ],
-              [
-                34.22,
-                31.33
+                32.31,
+                31.26
               ]
             ]
           ]
-        },
-        "notes": "Levantine portion only. Color indicates political influence, not uniform rule or population."
+        }
       }
     ]
   },
@@ -1884,99 +1715,68 @@
       {
         "name": "Caliphates",
         "color": "#65ae99",
-        "religionDominant": "Islamic rule, diverse subjects",
+        "status": "empire",
+        "religionDominant": "Early Islamic Caliphate (Jund Filastin & Jund al-Urdunn)",
+        "labelCoords": [
+          36.35,
+          32.85
+        ],
+        "notes": "Successive Rashidun, Umayyad, Abbasid, and Fatimid caliphates governing the Levant under dhimmi protections and taxes.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
+                32.31,
+                31.26
+              ],
+              [
                 34.22,
-                31.33
+                31.32
               ],
               [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
+                34.75,
                 32.06
               ],
               [
-                34.86,
-                32.34
+                35.19,
+                33.27
               ],
               [
-                34.96,
-                32.8
+                35.88,
+                34.89
               ],
               [
-                35.09,
-                32.83
+                36.17,
+                36.59
               ],
               [
-                35.1,
-                33.07
+                44.5,
+                36.6
               ],
               [
-                35.2,
-                33.26
+                44.5,
+                29
               ],
               [
-                35.47,
-                33.9
+                35.6,
+                28.5
               ],
               [
-                35.65,
-                34.06
+                34.25,
+                27.73
               ],
               [
-                35.8,
-                34.45
+                32.56,
+                29.96
               ],
               [
-                35.95,
-                35.5
-              ],
-              [
-                36.2,
-                36.3
-              ],
-              [
-                38.2,
-                37.1
-              ],
-              [
-                41.0,
-                36.9
-              ],
-              [
-                42.0,
-                34.0
-              ],
-              [
-                39.0,
-                32.0
-              ],
-              [
-                36.0,
-                29.5
-              ],
-              [
-                35.0,
-                29.55
-              ],
-              [
-                34.22,
-                31.33
+                32.31,
+                31.26
               ]
             ]
           ]
-        },
-        "notes": "Levantine portion only. Color indicates political influence, not uniform rule or population."
+        }
       }
     ]
   },
@@ -1986,140 +1786,110 @@
       {
         "name": "Kingdom of Jerusalem",
         "color": "#9c8ac1",
-        "religionDominant": "Latin Christian rule",
+        "status": "empire",
+        "religionDominant": "Latin Crusader rule",
+        "labelCoords": [
+          35.08,
+          32.15
+        ],
+        "notes": "Crusader realm stretching from Beirut to the Red Sea after 1099, drastically reducing urban Jewish populations until 1187.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.22,
-                31.33
+                34.28,
+                31.35
               ],
               [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
+                34.75,
                 32.06
               ],
               [
-                34.86,
-                32.34
-              ],
-              [
-                34.96,
-                32.8
-              ],
-              [
-                35.09,
-                32.83
-              ],
-              [
-                35.1,
-                33.07
+                35.19,
+                33.27
               ],
               [
                 35.48,
-                33.17
+                33.9
               ],
               [
-                35.77,
-                32.93
+                35.75,
+                33.62
               ],
               [
-                35.52,
-                32.22
+                35.85,
+                32.62
               ],
               [
-                35.57,
-                31.74
+                35.72,
+                31.48
               ],
               [
-                35.83,
-                31.6
+                35.58,
+                30.25
               ],
               [
-                35.67,
-                30.44
-              ],
-              [
-                35.03,
+                35,
                 29.55
               ],
               [
-                34.22,
-                31.33
+                34.62,
+                30.65
+              ],
+              [
+                34.28,
+                31.35
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       },
       {
         "name": "Damascus",
         "color": "#649f94",
-        "religionDominant": "Islam",
+        "status": "empire",
+        "religionDominant": "Sunni Muslim emirate",
+        "labelCoords": [
+          36.65,
+          33.65
+        ],
+        "notes": "Muslim principality east of the Anti-Lebanon and Jordan rivers.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.68,
-                33.27
+                35.75,
+                33.62
               ],
               [
-                35.93,
-                33.85
+                36.05,
+                34.45
               ],
               [
-                36.12,
-                34.23
+                37.45,
+                34.4
               ],
               [
-                36.64,
-                34.55
+                37.65,
+                33.2
               ],
               [
-                37.16,
-                34.49
+                36.85,
+                32.45
               ],
               [
-                37.6,
-                34.08
+                35.85,
+                32.62
               ],
               [
-                37.4,
-                33.41
-              ],
-              [
-                36.96,
-                33.05
-              ],
-              [
-                36.6,
-                32.91
-              ],
-              [
-                35.98,
-                32.84
-              ],
-              [
-                35.77,
-                33.03
-              ],
-              [
-                35.68,
-                33.27
+                35.75,
+                33.62
               ]
             ]
           ]
-        },
-        "notes": "Schematic regional extent. Frontiers fluctuated and local communities varied."
+        }
       }
     ]
   },
@@ -2129,99 +1899,72 @@
       {
         "name": "Ayyubids",
         "color": "#6bb395",
-        "religionDominant": "Islam",
+        "status": "empire",
+        "religionDominant": "Ayyubid Sunni rule · Jewish resettlement permitted",
+        "labelCoords": [
+          36.15,
+          32.95
+        ],
+        "notes": "Saladin’s Ayyubid dynasty uniting Egypt and Syria after Hattin (1187), reopening Jerusalem to Jewish pilgrims and scholars.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
+                32.31,
+                31.26
+              ],
+              [
                 34.22,
-                31.33
+                31.32
               ],
               [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
+                34.75,
                 32.06
               ],
               [
-                34.86,
-                32.34
-              ],
-              [
-                34.96,
-                32.8
-              ],
-              [
-                35.09,
-                32.83
-              ],
-              [
                 35.1,
-                33.07
+                32.98
               ],
               [
-                35.2,
-                33.26
+                35.6,
+                33.25
               ],
               [
-                35.47,
+                35.75,
                 33.9
               ],
               [
-                35.65,
-                34.06
+                36.17,
+                36.59
               ],
               [
-                35.8,
-                34.45
+                42.5,
+                36.5
               ],
               [
-                35.95,
-                35.5
-              ],
-              [
-                36.2,
-                36.3
-              ],
-              [
-                38.2,
-                37.1
-              ],
-              [
-                41.0,
-                36.9
-              ],
-              [
-                42.0,
-                34.0
-              ],
-              [
-                39.0,
-                32.0
-              ],
-              [
-                36.0,
+                41,
                 29.5
               ],
               [
-                35.0,
-                29.55
+                35.05,
+                29.4
               ],
               [
-                34.22,
-                31.33
+                34.25,
+                27.73
+              ],
+              [
+                32.56,
+                29.96
+              ],
+              [
+                32.31,
+                31.26
               ]
             ]
           ]
-        },
-        "notes": "Levantine portion only. Color indicates political influence, not uniform rule or population."
+        }
       }
     ]
   },
@@ -2231,99 +1974,68 @@
       {
         "name": "Mamluk Sultanate",
         "color": "#6c9db9",
-        "religionDominant": "Islam",
+        "status": "empire",
+        "religionDominant": "Mamluk Cairo-Damascus Sultanate",
+        "labelCoords": [
+          36.25,
+          32.95
+        ],
+        "notes": "After halting the Mongols at Ain Jalut (1260) and taking Acre (1291), Mamluk sultans ruled the entire Levant from Cairo.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
+                32.31,
+                31.26
+              ],
+              [
                 34.22,
-                31.33
+                31.32
               ],
               [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
+                34.75,
                 32.06
               ],
               [
-                34.86,
-                32.34
+                35.19,
+                33.27
               ],
               [
-                34.96,
-                32.8
+                35.88,
+                34.89
               ],
               [
-                35.09,
-                32.83
+                36.17,
+                36.59
               ],
               [
-                35.1,
-                33.07
+                41.5,
+                36.8
               ],
               [
-                35.2,
-                33.26
-              ],
-              [
-                35.47,
-                33.9
-              ],
-              [
-                35.65,
-                34.06
-              ],
-              [
-                35.8,
-                34.45
-              ],
-              [
-                35.95,
-                35.5
-              ],
-              [
-                36.2,
-                36.3
-              ],
-              [
-                38.2,
-                37.1
-              ],
-              [
-                41.0,
-                36.9
-              ],
-              [
-                42.0,
-                34.0
-              ],
-              [
-                39.0,
-                32.0
-              ],
-              [
-                36.0,
+                40,
                 29.5
               ],
               [
-                35.0,
-                29.55
+                35.05,
+                29.4
               ],
               [
-                34.22,
-                31.33
+                34.25,
+                27.73
+              ],
+              [
+                32.56,
+                29.96
+              ],
+              [
+                32.31,
+                31.26
               ]
             ]
           ]
-        },
-        "notes": "Levantine portion only. Color indicates political influence, not uniform rule or population."
+        }
       }
     ]
   },
@@ -2333,99 +2045,68 @@
       {
         "name": "Ottoman Empire",
         "color": "#be8668",
-        "religionDominant": "Islam",
+        "status": "empire",
+        "religionDominant": "Ottoman millet framework (Safed & Jerusalem centers)",
+        "labelCoords": [
+          36.55,
+          32.8
+        ],
+        "notes": "Four centuries of Ottoman rule (1516–1917), integrating Safed, Jerusalem, Istanbul, and Salonika within one imperial legal sphere.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
+                32.31,
+                31.26
+              ],
+              [
                 34.22,
-                31.33
+                31.32
               ],
               [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
+                34.75,
                 32.06
               ],
               [
-                34.86,
-                32.34
+                35.19,
+                33.27
               ],
               [
-                34.96,
-                32.8
+                35.88,
+                34.89
               ],
               [
-                35.09,
-                32.83
+                36.17,
+                36.59
               ],
               [
-                35.1,
-                33.07
+                43.5,
+                36.8
               ],
               [
-                35.2,
-                33.26
+                43,
+                29
               ],
               [
-                35.47,
-                33.9
+                35.5,
+                28.5
               ],
               [
-                35.65,
-                34.06
+                34.25,
+                27.73
               ],
               [
-                35.8,
-                34.45
+                32.56,
+                29.96
               ],
               [
-                35.95,
-                35.5
-              ],
-              [
-                36.2,
-                36.3
-              ],
-              [
-                38.2,
-                37.1
-              ],
-              [
-                41.0,
-                36.9
-              ],
-              [
-                42.0,
-                34.0
-              ],
-              [
-                39.0,
-                32.0
-              ],
-              [
-                36.0,
-                29.5
-              ],
-              [
-                35.0,
-                29.55
-              ],
-              [
-                34.22,
-                31.33
+                32.31,
+                31.26
               ]
             ]
           ]
-        },
-        "notes": "Levantine portion only. Color indicates political influence, not uniform rule or population."
+        }
       }
     ]
   },
@@ -2433,109 +2114,377 @@
     "year": 1917,
     "polities": [
       {
-        "name": "British administration",
+        "name": "British Mandate",
         "color": "#889fca",
-        "religionDominant": "Muslim, Jewish and Christian",
+        "status": "empire",
+        "religionDominant": "British Mandate (Jewish national home & civil safeguards)",
+        "labelCoords": [
+          35.02,
+          31.85
+        ],
+        "notes": "British military administration (1917–20) followed by the League of Nations Mandate west of the Jordan River; Transjordan was administered separately east of the river.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.22,
-                31.33
-              ],
-              [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
-                32.06
-              ],
-              [
-                34.86,
-                32.34
-              ],
-              [
-                34.96,
-                32.8
-              ],
-              [
-                35.09,
-                32.83
-              ],
-              [
                 35.1,
-                33.07
-              ],
-              [
-                35.33,
                 33.09
               ],
               [
-                35.55,
-                33.29
-              ],
-              [
-                35.62,
-                33.23
-              ],
-              [
-                35.62,
-                32.72
+                35.33,
+                33.08
               ],
               [
                 35.56,
-                32.47
+                33.28
               ],
               [
-                35.55,
-                32.14
+                35.67,
+                33.25
               ],
               [
-                35.55,
-                31.81
+                35.64,
+                32.73
               ],
               [
-                35.48,
-                31.52
+                35.56,
+                32.45
               ],
               [
-                35.4,
-                31.23
+                35.56,
+                32.15
               ],
               [
-                35.17,
-                30.8
+                35.52,
+                31.8
               ],
               [
-                35.14,
-                30.37
+                35.46,
+                31.42
               ],
               [
-                35.0,
+                35.39,
+                31.02
+              ],
+              [
+                35.22,
+                30.4
+              ],
+              [
+                34.95,
                 29.55
               ],
               [
                 34.89,
-                29.54
+                29.5
               ],
               [
-                34.52,
-                30.39
+                34.62,
+                30.35
               ],
               [
                 34.22,
-                31.33
+                31.32
+              ],
+              [
+                34.45,
+                31.56
+              ],
+              [
+                34.63,
+                31.81
+              ],
+              [
+                34.75,
+                32.06
+              ],
+              [
+                34.85,
+                32.35
+              ],
+              [
+                34.96,
+                32.83
+              ],
+              [
+                35.07,
+                32.92
+              ],
+              [
+                35.1,
+                33.09
               ]
             ]
           ]
-        },
-        "notes": "Later Mandate outline west of the Jordan. Military administration preceded formal boundaries."
+        }
+      },
+      {
+        "name": "Transjordan",
+        "color": "#6d88a8",
+        "status": "empire",
+        "religionDominant": "Hashemite Emirate under British Mandate",
+        "labelCoords": [
+          36.35,
+          31.4
+        ],
+        "notes": "Administered separately east of the Jordan River from 1921–22 and excluded from Jewish national-home provisions.",
+        "geoJsonPolygon": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                35.67,
+                32.7
+              ],
+              [
+                36.9,
+                32.45
+              ],
+              [
+                38.2,
+                32.3
+              ],
+              [
+                37.5,
+                30.2
+              ],
+              [
+                36.05,
+                29.4
+              ],
+              [
+                34.95,
+                29.55
+              ],
+              [
+                35.22,
+                30.4
+              ],
+              [
+                35.39,
+                31.02
+              ],
+              [
+                35.46,
+                31.42
+              ],
+              [
+                35.52,
+                31.8
+              ],
+              [
+                35.56,
+                32.15
+              ],
+              [
+                35.56,
+                32.45
+              ],
+              [
+                35.67,
+                32.7
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "year": 1947,
+    "polities": [
+      {
+        "name": "UN 181 Jewish State (proposed)",
+        "color": "#efb956",
+        "status": "proposed",
+        "religionDominant": "UN Resolution 181 proposed allocation (never implemented)",
+        "labelCoords": [
+          34.82,
+          30.8
+        ],
+        "notes": "November 1947 UN General Assembly recommendation: eastern Galilee, coastal plain from Haifa to Rehovot, and the Negev; accepted by the Jewish Agency, rejected by Arab states.",
+        "geoJsonPolygon": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                34.84,
+                32.28
+              ],
+              [
+                34.96,
+                32.83
+              ],
+              [
+                35.07,
+                32.92
+              ],
+              [
+                35.35,
+                33.05
+              ],
+              [
+                35.56,
+                33.28
+              ],
+              [
+                35.64,
+                32.73
+              ],
+              [
+                35.54,
+                32.45
+              ],
+              [
+                35.25,
+                32.58
+              ],
+              [
+                34.98,
+                32.44
+              ],
+              [
+                34.88,
+                32.02
+              ],
+              [
+                34.72,
+                31.92
+              ],
+              [
+                34.82,
+                31.62
+              ],
+              [
+                35.22,
+                31.32
+              ],
+              [
+                35.38,
+                31.05
+              ],
+              [
+                35.15,
+                30.15
+              ],
+              [
+                34.95,
+                29.55
+              ],
+              [
+                34.62,
+                30.35
+              ],
+              [
+                34.34,
+                31.18
+              ],
+              [
+                34.6,
+                31.42
+              ],
+              [
+                34.64,
+                31.83
+              ],
+              [
+                34.77,
+                32.02
+              ],
+              [
+                34.84,
+                32.28
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "name": "UN 181 Arab State (proposed)",
+        "color": "#78ae9e",
+        "status": "proposed",
+        "religionDominant": "UN Resolution 181 proposed allocation (never implemented)",
+        "labelCoords": [
+          35.22,
+          32.14
+        ],
+        "notes": "Proposed Arab state comprising western Galilee, the central highlands of Samaria and Judea, and the southern coastal strip.",
+        "geoJsonPolygon": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                35.08,
+                32.95
+              ],
+              [
+                35.1,
+                33.09
+              ],
+              [
+                35.35,
+                33.05
+              ],
+              [
+                35.25,
+                32.58
+              ],
+              [
+                35.54,
+                32.45
+              ],
+              [
+                35.52,
+                31.8
+              ],
+              [
+                35.42,
+                31.4
+              ],
+              [
+                35.15,
+                31.36
+              ],
+              [
+                34.82,
+                31.62
+              ],
+              [
+                34.6,
+                31.42
+              ],
+              [
+                34.34,
+                31.18
+              ],
+              [
+                34.22,
+                31.32
+              ],
+              [
+                34.48,
+                31.59
+              ],
+              [
+                34.64,
+                31.83
+              ],
+              [
+                34.88,
+                32.02
+              ],
+              [
+                34.98,
+                32.44
+              ],
+              [
+                35.08,
+                32.95
+              ]
+            ]
+          ]
+        }
       }
     ]
   },
@@ -2545,205 +2494,320 @@
       {
         "name": "Israel",
         "color": "#efb956",
-        "religionDominant": "Judaism",
+        "status": "sovereign",
+        "religionDominant": "Jewish state with Muslim, Christian & Druze minorities",
+        "labelCoords": [
+          34.86,
+          30.88
+        ],
+        "notes": "Territory within the 1949 Rhodes Armistice lines ('Green Line'), including West Jerusalem.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.22,
-                31.33
-              ],
-              [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
-                32.06
-              ],
-              [
-                34.86,
-                32.34
-              ],
-              [
-                34.96,
-                32.8
-              ],
-              [
-                35.09,
-                32.83
-              ],
-              [
                 35.1,
-                33.07
-              ],
-              [
-                35.33,
                 33.09
               ],
               [
-                35.55,
-                33.29
-              ],
-              [
-                35.62,
-                33.23
-              ],
-              [
-                35.62,
-                32.72
+                35.33,
+                33.08
               ],
               [
                 35.56,
-                32.47
+                33.28
               ],
               [
-                35.55,
-                32.14
+                35.66,
+                33.24
               ],
               [
-                35.55,
-                31.81
+                35.64,
+                32.89
               ],
               [
-                35.48,
-                31.52
+                35.63,
+                32.73
               ],
               [
-                35.4,
-                31.23
+                35.56,
+                32.64
               ],
               [
-                35.17,
-                30.8
+                35.54,
+                32.42
+              ],
+              [
+                35.47,
+                32.45
+              ],
+              [
+                35.29,
+                32.54
+              ],
+              [
+                35.19,
+                32.5
+              ],
+              [
+                35.04,
+                32.35
+              ],
+              [
+                35.02,
+                32.16
+              ],
+              [
+                35.06,
+                31.88
+              ],
+              [
+                35.23,
+                31.82
+              ],
+              [
+                35.23,
+                31.77
+              ],
+              [
+                35.15,
+                31.78
+              ],
+              [
+                34.98,
+                31.83
+              ],
+              [
+                34.98,
+                31.66
+              ],
+              [
+                34.9,
+                31.39
               ],
               [
                 35.14,
-                30.37
+                31.34
               ],
               [
-                35.0,
+                35.38,
+                31.37
+              ],
+              [
+                35.39,
+                31.02
+              ],
+              [
+                35.26,
+                30.52
+              ],
+              [
+                35.12,
+                29.96
+              ],
+              [
+                34.95,
                 29.55
               ],
               [
                 34.89,
-                29.54
+                29.5
               ],
               [
-                34.52,
-                30.39
+                34.62,
+                30.35
               ],
               [
-                34.22,
-                31.33
+                34.33,
+                31.22
+              ],
+              [
+                34.43,
+                31.38
+              ],
+              [
+                34.56,
+                31.54
+              ],
+              [
+                34.48,
+                31.59
+              ],
+              [
+                34.57,
+                31.69
+              ],
+              [
+                34.64,
+                31.83
+              ],
+              [
+                34.75,
+                32.06
+              ],
+              [
+                34.84,
+                32.33
+              ],
+              [
+                34.9,
+                32.54
+              ],
+              [
+                34.96,
+                32.83
+              ],
+              [
+                35.07,
+                32.92
+              ],
+              [
+                35.1,
+                33.09
               ]
             ]
           ]
-        },
-        "notes": "Generalized outline with separate territories overlaid. No determination of sovereignty or final borders."
+        }
       },
       {
         "name": "West Bank",
         "color": "#78ae9e",
-        "religionDominant": "Islam",
+        "status": "administered",
+        "religionDominant": "Jordanian control (1948–1967)",
+        "labelCoords": [
+          35.26,
+          32.16
+        ],
+        "notes": "Held by Jordan following the 1948 war and annexed by Jordan in 1950 (unrecognized by most states), including East Jerusalem.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.53,
-                32.4
-              ],
-              [
-                35.3,
+                35.29,
                 32.54
               ],
               [
-                35.09,
+                35.47,
                 32.45
               ],
               [
-                34.97,
-                32.23
+                35.56,
+                32.22
               ],
               [
-                35.02,
-                31.92
+                35.54,
+                31.95
               ],
               [
-                35.19,
-                31.78
-              ],
-              [
-                34.94,
-                31.61
-              ],
-              [
-                34.88,
-                31.4
-              ],
-              [
-                35.2,
-                31.35
+                35.52,
+                31.8
               ],
               [
                 35.48,
-                31.49
+                31.56
               ],
               [
-                35.55,
-                31.81
+                35.38,
+                31.37
               ],
               [
-                35.53,
-                32.4
+                35.14,
+                31.34
+              ],
+              [
+                34.9,
+                31.39
+              ],
+              [
+                34.98,
+                31.66
+              ],
+              [
+                34.98,
+                31.83
+              ],
+              [
+                35.15,
+                31.78
+              ],
+              [
+                35.23,
+                31.77
+              ],
+              [
+                35.23,
+                31.82
+              ],
+              [
+                35.06,
+                31.88
+              ],
+              [
+                35.02,
+                32.16
+              ],
+              [
+                35.04,
+                32.35
+              ],
+              [
+                35.19,
+                32.5
+              ],
+              [
+                35.29,
+                32.54
               ]
             ]
           ]
-        },
-        "notes": "Jordanian control after the war. Lines approximate the 1949 armistice."
+        }
       },
       {
         "name": "Gaza Strip",
         "color": "#78ae9e",
-        "religionDominant": "Islam",
+        "status": "administered",
+        "religionDominant": "Egyptian military administration (1948–1967)",
+        "labelCoords": [
+          34.39,
+          31.41
+        ],
+        "notes": "Administered by Egypt under military governance from 1949 to June 1967.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
                 34.22,
-                31.33
+                31.32
               ],
               [
-                34.49,
-                31.6
+                34.36,
+                31.46
               ],
               [
-                34.57,
-                31.53
+                34.48,
+                31.59
               ],
               [
-                34.37,
-                31.31
+                34.56,
+                31.54
               ],
               [
-                34.26,
+                34.43,
+                31.38
+              ],
+              [
+                34.33,
                 31.22
               ],
               [
                 34.22,
-                31.33
+                31.32
               ]
             ]
           ]
-        },
-        "notes": "Egyptian administration after the war."
+        }
       }
     ]
   },
@@ -2753,283 +2817,468 @@
       {
         "name": "Israel",
         "color": "#efb956",
-        "religionDominant": "Judaism",
+        "status": "sovereign",
+        "religionDominant": "Jewish state with Muslim, Christian & Druze minorities",
+        "labelCoords": [
+          34.86,
+          30.88
+        ],
+        "notes": "Pre-June 1967 Armistice lines ('Green Line'); following June 1967, Israel extended Israeli law and administration to East Jerusalem.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.22,
-                31.33
-              ],
-              [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
-                32.06
-              ],
-              [
-                34.86,
-                32.34
-              ],
-              [
-                34.96,
-                32.8
-              ],
-              [
-                35.09,
-                32.83
-              ],
-              [
                 35.1,
-                33.07
-              ],
-              [
-                35.33,
                 33.09
               ],
               [
-                35.55,
-                33.29
-              ],
-              [
-                35.62,
-                33.23
-              ],
-              [
-                35.62,
-                32.72
+                35.33,
+                33.08
               ],
               [
                 35.56,
-                32.47
+                33.28
               ],
               [
-                35.55,
-                32.14
+                35.66,
+                33.24
               ],
               [
-                35.55,
-                31.81
+                35.64,
+                32.89
               ],
               [
-                35.48,
-                31.52
+                35.63,
+                32.73
               ],
               [
-                35.4,
-                31.23
+                35.56,
+                32.64
               ],
               [
-                35.17,
-                30.8
+                35.54,
+                32.42
+              ],
+              [
+                35.47,
+                32.45
+              ],
+              [
+                35.29,
+                32.54
+              ],
+              [
+                35.19,
+                32.5
+              ],
+              [
+                35.04,
+                32.35
+              ],
+              [
+                35.02,
+                32.16
+              ],
+              [
+                35.06,
+                31.88
+              ],
+              [
+                35.23,
+                31.82
+              ],
+              [
+                35.23,
+                31.77
+              ],
+              [
+                35.15,
+                31.78
+              ],
+              [
+                34.98,
+                31.83
+              ],
+              [
+                34.98,
+                31.66
+              ],
+              [
+                34.9,
+                31.39
               ],
               [
                 35.14,
-                30.37
+                31.34
               ],
               [
-                35.0,
+                35.38,
+                31.37
+              ],
+              [
+                35.39,
+                31.02
+              ],
+              [
+                35.26,
+                30.52
+              ],
+              [
+                35.12,
+                29.96
+              ],
+              [
+                34.95,
                 29.55
               ],
               [
                 34.89,
-                29.54
+                29.5
               ],
               [
-                34.52,
-                30.39
+                34.62,
+                30.35
               ],
               [
-                34.22,
-                31.33
+                34.33,
+                31.22
+              ],
+              [
+                34.43,
+                31.38
+              ],
+              [
+                34.56,
+                31.54
+              ],
+              [
+                34.48,
+                31.59
+              ],
+              [
+                34.57,
+                31.69
+              ],
+              [
+                34.64,
+                31.83
+              ],
+              [
+                34.75,
+                32.06
+              ],
+              [
+                34.84,
+                32.33
+              ],
+              [
+                34.9,
+                32.54
+              ],
+              [
+                34.96,
+                32.83
+              ],
+              [
+                35.07,
+                32.92
+              ],
+              [
+                35.1,
+                33.09
               ]
             ]
           ]
-        },
-        "notes": "Generalized outline with separate territories overlaid. No determination of sovereignty or final borders."
+        }
       },
       {
         "name": "West Bank",
         "color": "#78ae9e",
-        "religionDominant": "Islam",
+        "status": "administered",
+        "religionDominant": "Israeli military administration (captured June 1967)",
+        "labelCoords": [
+          35.26,
+          32.16
+        ],
+        "notes": "Captured from Jordan in June 1967; placed under Israeli military administration, later divided into Areas A, B, and C under the 1993–95 Oslo Accords.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.53,
-                32.4
-              ],
-              [
-                35.3,
+                35.29,
                 32.54
               ],
               [
-                35.09,
+                35.47,
                 32.45
               ],
               [
-                34.97,
-                32.23
+                35.56,
+                32.22
               ],
               [
-                35.02,
-                31.92
+                35.54,
+                31.95
               ],
               [
-                35.19,
-                31.78
-              ],
-              [
-                34.94,
-                31.61
-              ],
-              [
-                34.88,
-                31.4
-              ],
-              [
-                35.2,
-                31.35
+                35.52,
+                31.8
               ],
               [
                 35.48,
-                31.49
+                31.56
               ],
               [
-                35.55,
-                31.81
+                35.38,
+                31.37
               ],
               [
-                35.53,
-                32.4
+                35.14,
+                31.34
+              ],
+              [
+                34.9,
+                31.39
+              ],
+              [
+                34.98,
+                31.66
+              ],
+              [
+                34.98,
+                31.83
+              ],
+              [
+                35.15,
+                31.78
+              ],
+              [
+                35.23,
+                31.77
+              ],
+              [
+                35.23,
+                31.82
+              ],
+              [
+                35.06,
+                31.88
+              ],
+              [
+                35.02,
+                32.16
+              ],
+              [
+                35.04,
+                32.35
+              ],
+              [
+                35.19,
+                32.5
+              ],
+              [
+                35.29,
+                32.54
               ]
             ]
           ]
-        },
-        "notes": "Under Israeli occupation since 1967, with areas of Palestinian self-government since Oslo. Jerusalem omitted as a separate boundary at this scale."
+        }
       },
       {
         "name": "Gaza Strip",
         "color": "#78ae9e",
-        "religionDominant": "Islam",
+        "status": "administered",
+        "religionDominant": "Israeli military administration (captured June 1967)",
+        "labelCoords": [
+          34.39,
+          31.41
+        ],
+        "notes": "Captured from Egypt in June 1967 and placed under Israeli military administration.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
                 34.22,
-                31.33
+                31.32
               ],
               [
-                34.49,
-                31.6
+                34.36,
+                31.46
               ],
               [
-                34.57,
-                31.53
+                34.48,
+                31.59
               ],
               [
-                34.37,
-                31.31
+                34.56,
+                31.54
               ],
               [
-                34.26,
+                34.43,
+                31.38
+              ],
+              [
+                34.33,
                 31.22
               ],
               [
                 34.22,
-                31.33
+                31.32
               ]
             ]
           ]
-        },
-        "notes": "Captured in 1967. Israel withdrew its settlements and permanent forces in 2005. Control has varied during war."
+        }
       },
       {
         "name": "Golan Heights",
         "color": "#b69e73",
-        "religionDominant": "Mixed",
+        "status": "administered",
+        "religionDominant": "Captured from Syria in June 1967",
+        "labelCoords": [
+          35.78,
+          33.04
+        ],
+        "notes": "Captured from Syria in June 1967; Israel applied civilian law in 1981 (disputed internationally; recognized by the US in 2019).",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.62,
-                32.72
+                35.63,
+                32.73
               ],
               [
-                35.62,
-                33.23
+                35.64,
+                32.89
               ],
               [
-                35.87,
+                35.66,
+                33.12
+              ],
+              [
+                35.72,
+                33.27
+              ],
+              [
+                35.82,
                 33.29
               ],
               [
-                35.86,
-                32.98
+                35.9,
+                33.1
               ],
               [
-                35.78,
-                32.74
+                35.85,
+                32.84
               ],
               [
-                35.62,
+                35.75,
                 32.72
+              ],
+              [
+                35.63,
+                32.73
               ]
             ]
           ]
-        },
-        "notes": "Captured from Syria in 1967. Israeli sovereignty is disputed internationally."
+        }
       },
       {
         "name": "Sinai",
         "color": "#b69e73",
-        "religionDominant": "Islam",
+        "status": "administered",
+        "religionDominant": "Israeli military administration (1967–1982)",
+        "labelCoords": [
+          33.65,
+          29.85
+        ],
+        "notes": "Captured from Egypt in June 1967 and returned in full under the 1979 Egypt–Israel Peace Treaty (final withdrawal completed April 1982).",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
+                32.31,
+                31.26
+              ],
+              [
+                32.68,
+                31.12
+              ],
+              [
+                33.15,
+                31.15
+              ],
+              [
+                33.8,
+                31.14
+              ],
+              [
                 34.22,
-                31.33
+                31.32
+              ],
+              [
+                34.33,
+                31.22
+              ],
+              [
+                34.62,
+                30.35
               ],
               [
                 34.89,
-                29.54
+                29.5
               ],
               [
-                34.42,
+                34.68,
+                29.04
+              ],
+              [
+                34.52,
                 28.5
               ],
               [
+                34.37,
+                28.05
+              ],
+              [
                 34.25,
-                27.8
+                27.73
               ],
               [
-                32.55,
-                29.91
+                33.92,
+                28.08
               ],
               [
-                32.3,
-                31.2
+                33.54,
+                28.58
               ],
               [
-                34.22,
-                31.33
+                33.18,
+                29.1
+              ],
+              [
+                32.84,
+                29.54
+              ],
+              [
+                32.56,
+                29.96
+              ],
+              [
+                32.35,
+                30.52
+              ],
+              [
+                32.31,
+                31.26
               ]
             ]
           ]
-        },
-        "notes": "Israeli occupation after June 1967. Staged returns, largely completed in 1982."
+        }
       }
     ]
   },
@@ -3039,242 +3288,751 @@
       {
         "name": "Israel",
         "color": "#efb956",
-        "religionDominant": "Judaism",
+        "status": "sovereign",
+        "religionDominant": "Jewish state with Muslim, Christian & Druze minorities",
+        "labelCoords": [
+          34.86,
+          30.88
+        ],
+        "notes": "Pre-1967 Green Line; East Jerusalem placed under Israeli law in 1980 (status disputed internationally). Sinai fully returned to Egypt in April 1982.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                34.22,
-                31.33
-              ],
-              [
-                34.46,
-                31.55
-              ],
-              [
-                34.63,
-                31.83
-              ],
-              [
-                34.76,
-                32.06
-              ],
-              [
-                34.86,
-                32.34
-              ],
-              [
-                34.96,
-                32.8
-              ],
-              [
-                35.09,
-                32.83
-              ],
-              [
                 35.1,
-                33.07
-              ],
-              [
-                35.33,
                 33.09
               ],
               [
-                35.55,
-                33.29
-              ],
-              [
-                35.62,
-                33.23
-              ],
-              [
-                35.62,
-                32.72
+                35.33,
+                33.08
               ],
               [
                 35.56,
-                32.47
+                33.28
               ],
               [
-                35.55,
-                32.14
+                35.66,
+                33.24
               ],
               [
-                35.55,
-                31.81
+                35.64,
+                32.89
               ],
               [
-                35.48,
-                31.52
+                35.63,
+                32.73
               ],
               [
-                35.4,
-                31.23
+                35.56,
+                32.64
               ],
               [
-                35.17,
-                30.8
+                35.54,
+                32.42
+              ],
+              [
+                35.47,
+                32.45
+              ],
+              [
+                35.29,
+                32.54
+              ],
+              [
+                35.19,
+                32.5
+              ],
+              [
+                35.04,
+                32.35
+              ],
+              [
+                35.02,
+                32.16
+              ],
+              [
+                35.06,
+                31.88
+              ],
+              [
+                35.23,
+                31.82
+              ],
+              [
+                35.23,
+                31.77
+              ],
+              [
+                35.15,
+                31.78
+              ],
+              [
+                34.98,
+                31.83
+              ],
+              [
+                34.98,
+                31.66
+              ],
+              [
+                34.9,
+                31.39
               ],
               [
                 35.14,
-                30.37
+                31.34
               ],
               [
-                35.0,
+                35.38,
+                31.37
+              ],
+              [
+                35.39,
+                31.02
+              ],
+              [
+                35.26,
+                30.52
+              ],
+              [
+                35.12,
+                29.96
+              ],
+              [
+                34.95,
                 29.55
               ],
               [
                 34.89,
-                29.54
+                29.5
               ],
               [
-                34.52,
-                30.39
+                34.62,
+                30.35
               ],
               [
-                34.22,
-                31.33
+                34.33,
+                31.22
+              ],
+              [
+                34.43,
+                31.38
+              ],
+              [
+                34.56,
+                31.54
+              ],
+              [
+                34.48,
+                31.59
+              ],
+              [
+                34.57,
+                31.69
+              ],
+              [
+                34.64,
+                31.83
+              ],
+              [
+                34.75,
+                32.06
+              ],
+              [
+                34.84,
+                32.33
+              ],
+              [
+                34.9,
+                32.54
+              ],
+              [
+                34.96,
+                32.83
+              ],
+              [
+                35.07,
+                32.92
+              ],
+              [
+                35.1,
+                33.09
               ]
             ]
           ]
-        },
-        "notes": "Generalized outline with separate territories overlaid. No determination of sovereignty or final borders."
+        }
       },
       {
         "name": "West Bank",
         "color": "#78ae9e",
-        "religionDominant": "Islam",
+        "status": "administered",
+        "religionDominant": "Israeli administration & PA interim areas (post-1993)",
+        "labelCoords": [
+          35.26,
+          32.16
+        ],
+        "notes": "Administered since 1967; since 1995 Oslo II, Palestinian Authority exercises civil/security governance in Area A cities while Israel retains overall security control in Area C.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.53,
-                32.4
-              ],
-              [
-                35.3,
+                35.29,
                 32.54
               ],
               [
-                35.09,
+                35.47,
                 32.45
               ],
               [
-                34.97,
-                32.23
+                35.56,
+                32.22
               ],
               [
-                35.02,
-                31.92
+                35.54,
+                31.95
               ],
               [
-                35.19,
-                31.78
-              ],
-              [
-                34.94,
-                31.61
-              ],
-              [
-                34.88,
-                31.4
-              ],
-              [
-                35.2,
-                31.35
+                35.52,
+                31.8
               ],
               [
                 35.48,
-                31.49
+                31.56
               ],
               [
-                35.55,
-                31.81
+                35.38,
+                31.37
               ],
               [
-                35.53,
-                32.4
+                35.14,
+                31.34
+              ],
+              [
+                34.9,
+                31.39
+              ],
+              [
+                34.98,
+                31.66
+              ],
+              [
+                34.98,
+                31.83
+              ],
+              [
+                35.15,
+                31.78
+              ],
+              [
+                35.23,
+                31.77
+              ],
+              [
+                35.23,
+                31.82
+              ],
+              [
+                35.06,
+                31.88
+              ],
+              [
+                35.02,
+                32.16
+              ],
+              [
+                35.04,
+                32.35
+              ],
+              [
+                35.19,
+                32.5
+              ],
+              [
+                35.29,
+                32.54
               ]
             ]
           ]
-        },
-        "notes": "Under Israeli occupation since 1967, with areas of Palestinian self-government since Oslo. Jerusalem omitted as a separate boundary at this scale."
+        }
       },
       {
         "name": "Gaza Strip",
         "color": "#78ae9e",
-        "religionDominant": "Islam",
+        "status": "administered",
+        "religionDominant": "Israeli administration & Gaza–Jericho PA autonomy (1994)",
+        "labelCoords": [
+          34.39,
+          31.41
+        ],
+        "notes": "Under Israeli administration from 1967 until Palestinian Authority self-rule in urban centers in 1994 and Israel’s full 2005 disengagement.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
                 34.22,
-                31.33
+                31.32
               ],
               [
-                34.49,
-                31.6
+                34.36,
+                31.46
               ],
               [
-                34.57,
-                31.53
+                34.48,
+                31.59
               ],
               [
-                34.37,
-                31.31
+                34.56,
+                31.54
               ],
               [
-                34.26,
+                34.43,
+                31.38
+              ],
+              [
+                34.33,
                 31.22
               ],
               [
                 34.22,
-                31.33
+                31.32
               ]
             ]
           ]
-        },
-        "notes": "Captured in 1967. Israel withdrew its settlements and permanent forces in 2005. Control has varied during war."
+        }
       },
       {
         "name": "Golan Heights",
         "color": "#b69e73",
-        "religionDominant": "Mixed",
+        "status": "administered",
+        "religionDominant": "Israeli civilian law applied (1981); disputed status",
+        "labelCoords": [
+          35.78,
+          33.04
+        ],
+        "notes": "Israeli civilian law extended in December 1981; status remains disputed internationally.",
         "geoJsonPolygon": {
           "type": "Polygon",
           "coordinates": [
             [
               [
-                35.62,
-                32.72
+                35.63,
+                32.73
               ],
               [
-                35.62,
-                33.23
+                35.64,
+                32.89
               ],
               [
-                35.87,
+                35.66,
+                33.12
+              ],
+              [
+                35.72,
+                33.27
+              ],
+              [
+                35.82,
                 33.29
               ],
               [
-                35.86,
-                32.98
+                35.9,
+                33.1
               ],
               [
-                35.78,
-                32.74
+                35.85,
+                32.84
               ],
               [
-                35.62,
+                35.75,
                 32.72
+              ],
+              [
+                35.63,
+                32.73
               ]
             ]
           ]
-        },
-        "notes": "Captured from Syria in 1967. Israeli sovereignty is disputed internationally."
+        }
+      }
+    ]
+  },
+  {
+    "year": 2005,
+    "polities": [
+      {
+        "name": "Israel",
+        "color": "#efb956",
+        "status": "sovereign",
+        "religionDominant": "Jewish state with Muslim, Christian & Druze minorities",
+        "labelCoords": [
+          34.86,
+          30.88
+        ],
+        "notes": "Sovereign State of Israel within the 1949 Armistice lines (East Jerusalem status disputed internationally).",
+        "geoJsonPolygon": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                35.1,
+                33.09
+              ],
+              [
+                35.33,
+                33.08
+              ],
+              [
+                35.56,
+                33.28
+              ],
+              [
+                35.66,
+                33.24
+              ],
+              [
+                35.64,
+                32.89
+              ],
+              [
+                35.63,
+                32.73
+              ],
+              [
+                35.56,
+                32.64
+              ],
+              [
+                35.54,
+                32.42
+              ],
+              [
+                35.47,
+                32.45
+              ],
+              [
+                35.29,
+                32.54
+              ],
+              [
+                35.19,
+                32.5
+              ],
+              [
+                35.04,
+                32.35
+              ],
+              [
+                35.02,
+                32.16
+              ],
+              [
+                35.06,
+                31.88
+              ],
+              [
+                35.23,
+                31.82
+              ],
+              [
+                35.23,
+                31.77
+              ],
+              [
+                35.15,
+                31.78
+              ],
+              [
+                34.98,
+                31.83
+              ],
+              [
+                34.98,
+                31.66
+              ],
+              [
+                34.9,
+                31.39
+              ],
+              [
+                35.14,
+                31.34
+              ],
+              [
+                35.38,
+                31.37
+              ],
+              [
+                35.39,
+                31.02
+              ],
+              [
+                35.26,
+                30.52
+              ],
+              [
+                35.12,
+                29.96
+              ],
+              [
+                34.95,
+                29.55
+              ],
+              [
+                34.89,
+                29.5
+              ],
+              [
+                34.62,
+                30.35
+              ],
+              [
+                34.33,
+                31.22
+              ],
+              [
+                34.43,
+                31.38
+              ],
+              [
+                34.56,
+                31.54
+              ],
+              [
+                34.48,
+                31.59
+              ],
+              [
+                34.57,
+                31.69
+              ],
+              [
+                34.64,
+                31.83
+              ],
+              [
+                34.75,
+                32.06
+              ],
+              [
+                34.84,
+                32.33
+              ],
+              [
+                34.9,
+                32.54
+              ],
+              [
+                34.96,
+                32.83
+              ],
+              [
+                35.07,
+                32.92
+              ],
+              [
+                35.1,
+                33.09
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "name": "West Bank",
+        "color": "#78ae9e",
+        "status": "administered",
+        "religionDominant": "Israeli military control & Palestinian Authority areas",
+        "labelCoords": [
+          35.26,
+          32.16
+        ],
+        "notes": "Divided into Areas A, B, and C under the Oslo Accords; final status unresolved.",
+        "geoJsonPolygon": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                35.29,
+                32.54
+              ],
+              [
+                35.47,
+                32.45
+              ],
+              [
+                35.56,
+                32.22
+              ],
+              [
+                35.54,
+                31.95
+              ],
+              [
+                35.52,
+                31.8
+              ],
+              [
+                35.48,
+                31.56
+              ],
+              [
+                35.38,
+                31.37
+              ],
+              [
+                35.14,
+                31.34
+              ],
+              [
+                34.9,
+                31.39
+              ],
+              [
+                34.98,
+                31.66
+              ],
+              [
+                34.98,
+                31.83
+              ],
+              [
+                35.15,
+                31.78
+              ],
+              [
+                35.23,
+                31.77
+              ],
+              [
+                35.23,
+                31.82
+              ],
+              [
+                35.06,
+                31.88
+              ],
+              [
+                35.02,
+                32.16
+              ],
+              [
+                35.04,
+                32.35
+              ],
+              [
+                35.19,
+                32.5
+              ],
+              [
+                35.29,
+                32.54
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "name": "Gaza Strip",
+        "color": "#669599",
+        "status": "administered",
+        "religionDominant": "Disengaged by Israel (2005); Hamas governance (2007+)",
+        "labelCoords": [
+          34.39,
+          31.41
+        ],
+        "notes": "Israel evacuated all settlements and troops in August–September 2005; Hamas seized internal control in 2007 while Israel and Egypt maintained perimeter, airspace, and sea restrictions.",
+        "geoJsonPolygon": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                34.22,
+                31.32
+              ],
+              [
+                34.36,
+                31.46
+              ],
+              [
+                34.48,
+                31.59
+              ],
+              [
+                34.56,
+                31.54
+              ],
+              [
+                34.43,
+                31.38
+              ],
+              [
+                34.33,
+                31.22
+              ],
+              [
+                34.22,
+                31.32
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "name": "Golan Heights",
+        "color": "#b69e73",
+        "status": "administered",
+        "religionDominant": "Israeli civilian law (1981); disputed status",
+        "labelCoords": [
+          35.78,
+          33.04
+        ],
+        "notes": "Captured from Syria in 1967; Israeli law applied in 1981; recognized by the US in 2019, disputed by most UN states.",
+        "geoJsonPolygon": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                35.63,
+                32.73
+              ],
+              [
+                35.64,
+                32.89
+              ],
+              [
+                35.66,
+                33.12
+              ],
+              [
+                35.72,
+                33.27
+              ],
+              [
+                35.82,
+                33.29
+              ],
+              [
+                35.9,
+                33.1
+              ],
+              [
+                35.85,
+                32.84
+              ],
+              [
+                35.75,
+                32.72
+              ],
+              [
+                35.63,
+                32.73
+              ]
+            ]
+          ]
+        }
       }
     ]
   }

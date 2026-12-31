@@ -1,95 +1,211 @@
 [
   {
     "title": "From Temple to Exile",
-    "description": "Follow the centers of Jewish life from Jerusalem to the academies of Babylonia.",
+    "description": "Follow the centers of Jewish life from Jerusalem to Yavneh, Galilee, and the academies of Babylonia.",
     "steps": [
       [
         "herod",
-        "A sanctuary transformed"
+        "A sanctuary transformed",
+        "Herod’s monumental Temple platform drew pilgrims from across the Mediterranean and Parthian worlds."
       ],
       [
         "great",
-        "A province in revolt"
+        "A province in revolt",
+        "Taxation, civic strife in Caesarea, and fractured rebel leadership plunged Judea into war with Rome."
       ],
       [
         "titus",
-        "The loss of the Temple"
+        "The loss of the Temple",
+        "In 70 CE, Roman legions breached Jerusalem’s walls and burned the sanctuary—ending sacrificial worship."
+      ],
+      [
+        "yavneh",
+        "Reimagining Judaism at Yavneh",
+        "Rabban Yohanan ben Zakkai relocated the Sanhedrin, anchoring Jewish continuity in study, prayer, and ethics."
       ],
       [
         "kokhba",
-        "Resistance in Judea"
+        "Resistance in Judea",
+        "Sixty years later, Bar Kokhba’s underground revolt proclaimed Jerusalem’s redemption before overwhelming Roman attrition."
       ],
       [
         "mishnah",
-        "A new center in Galilee"
+        "A new center in Galilee",
+        "Around 200 CE in Sepphoris, Judah ha-Nasi codified the Mishnah, preserving debate across six orders of law."
       ],
       [
         "talmud",
-        "A conversation across empires"
+        "A conversation across empires",
+        "Sages in Sasanian Babylonia wove the Mishnah into the Babylonian Talmud, uniting distant communities."
       ]
     ]
   },
   {
-    "title": "The Return, 1881–1948",
-    "description": "Trace the routes, languages and diplomatic decisions that shaped statehood.",
+    "title": "The Return, 1881–1950",
+    "description": "Trace the routes, languages, and diplomatic milestones that rebuilt Jewish sovereignty.",
     "steps": [
       [
         "revival",
-        "A language at home"
+        "A language at home",
+        "Eliezer Ben-Yehuda championed spoken Hebrew in Jerusalem, forging one civic tongue for diverse newcomers."
       ],
       [
         "first",
-        "Across the Black Sea"
+        "Across the Black Sea",
+        "Fleeing 1881–82 pogroms alongside Yemenite families, First Aliyah pioneers founded rural colonies."
       ],
       [
         "balfour",
-        "A promise in wartime"
+        "A promise in wartime",
+        "Britain’s 1917 letter endorsed a Jewish national home in Palestine while safeguarding non-Jewish civil rights."
       ],
       [
         "thirdwave",
-        "Building the Yishuv"
+        "Building the Yishuv",
+        "Postwar pioneers arriving via Haifa built roads, labor unions, and democratic civic institutions."
       ],
       [
         "paper",
-        "A narrowing refuge"
+        "A narrowing refuge",
+        "On the eve of the Shoah, Britain’s 1939 White Paper sharply restricted Jewish entry to Palestine."
       ],
       [
         "partition",
-        "A proposed division"
+        "A proposed division",
+        "In November 1947, UN Resolution 181 recommended partitioning Palestine into Jewish and Arab states."
       ],
       [
         "independence",
-        "A declaration in Tel Aviv"
+        "A declaration in Tel Aviv",
+        "On May 14, 1948, David Ben-Gurion proclaimed the State of Israel as British rule ended."
+      ],
+      [
+        "lawreturn",
+        "Open doors by law",
+        "In 1950, the Knesset enshrined every Jew’s right to citizenship, welcoming survivors and Mizrahi refugees."
       ]
     ]
   },
   {
     "title": "How Antisemitic Tropes Mutate",
-    "description": "Compare legal exclusion, fabricated evidence and state propaganda.",
+    "description": "Compare medieval religious exclusions, fabricated conspiracies, racial laws, and modern propaganda.",
     "steps": [
       [
         "lateran",
-        "Visible distinctions"
+        "Visible distinctions",
+        "Canon 68 of 1215 institutionalized distinctive dress, normalizing legal separation across Latin Christendom."
       ],
       [
         "alhambra",
-        "Suspicion and expulsion"
+        "Suspicion and expulsion",
+        "In 1492, Catholic Spain expelled unbaptized Jews amid suspicions toward coerced conversos."
+      ],
+      [
+        "dreyfus",
+        "Emancipation tested",
+        "France’s 1894 Dreyfus Affair showed racial antisemitism could erupt inside a modern constitutional republic."
       ],
       [
         "forgery",
-        "The fabricated plot"
+        "The fabricated plot",
+        "Tsarist propagandists plagiarized satire into the 1903 Protocols, inventing a global Jewish conspiracy."
       ],
       [
         "nuremberg",
-        "Ancestry becomes law"
+        "Ancestry becomes law",
+        "In 1935, Nazi Germany converted pseudoscientific ancestry tests into stripping citizenship."
       ],
       [
         "farhud",
-        "Propaganda reaches Baghdad"
+        "Propaganda reaches Baghdad",
+        "Nazi Arabic radio broadcasts converged with a 1941 Baghdad coup to spark the deadly Farhud."
       ],
       [
         "vote75",
-        "The politics of definition"
+        "The politics of definition",
+        "Cold War coalitions in 1975 equated Zionism with racism—a determination repealed in 1991."
+      ]
+    ]
+  },
+  {
+    "title": "Continuity Across Three Millennia",
+    "description": "Discover how an unbroken thread of towns, texts, and scholars linked the Land of Israel across empires.",
+    "steps": [
+      [
+        "villages",
+        "Highland roots",
+        "Early Iron Age terraced villages dotted the central hills of Canaan around 1200 BCE."
+      ],
+      [
+        "danstone",
+        "Stone witness in Galilee",
+        "The 9th-century BCE Tel Dan stele records the House of David in northern Israel."
+      ],
+      [
+        "secondtemple",
+        "Return from Babylon",
+        "Under Persian rule, returnees rebuilt the Jerusalem Temple as a hub for worldwide diaspora pilgrims."
+      ],
+      [
+        "yavneh",
+        "Portable Torah after 70 CE",
+        "Yavneh’s sages ensured Jewish law and calendar endured even without sovereignty or Temple."
+      ],
+      [
+        "spain",
+        "Mediterranean dialogue",
+        "Iberian Hebrew poets like Judah Halevi turned longing for Zion into timeless verse."
+      ],
+      [
+        "safed",
+        "A Galilean renaissance",
+        "In 16th-century Safed, Joseph Karo composed the Shulchan Arukh, carried worldwide by print."
+      ]
+    ]
+  },
+  {
+    "title": "War, Diplomacy & Peace, 1947–Present",
+    "description": "Explore how existential wars, armistice lines, and peace treaties reshaped Israel’s borders and alliances.",
+    "steps": [
+      [
+        "partition",
+        "The UN proposal",
+        "Resolution 181 proposed two states and an internationalized Jerusalem in November 1947."
+      ],
+      [
+        "armistice",
+        "The 1949 Green Line",
+        "UN-mediated Rhodes agreements halted the 1948 war along temporary military armistice lines."
+      ],
+      [
+        "six",
+        "Six days in June 1967",
+        "Israel defeated Egypt, Jordan, and Syria, capturing Sinai, Gaza, the West Bank, and the Golan Heights."
+      ],
+      [
+        "sadat",
+        "A flight to Jerusalem",
+        "President Anwar Sadat addressed Israel’s Knesset in 1977, breaking a thirty-year taboo."
+      ],
+      [
+        "egypt",
+        "Peace across Sinai",
+        "The 1979 treaty returned the entire Sinai Peninsula for full diplomatic peace with Egypt."
+      ],
+      [
+        "jordan",
+        "Peace in the Arava",
+        "Israel and Jordan formalized full peace, boundaries, and water cooperation in 1994."
+      ],
+      [
+        "abraham",
+        "New Gulf partnerships",
+        "The 2020 Abraham Accords opened direct flights, trade, and ties with the UAE, Bahrain, and Morocco."
+      ],
+      [
+        "archives",
+        "Safeguarding living memory",
+        "Following October 7, 2023, national archives preserve primary testimony against distortion."
       ]
     ]
   }

@@ -312,7 +312,7 @@
     "title": "The Oslo Accords and Arab-Israeli peace",
     "publisher": "US Office of the Historian",
     "sourceTier": 2,
-    "url": "https://history.state.gov//milestones/1993-2000/oslo",
+    "url": "https://history.state.gov/milestones/1993-2000/oslo",
     "status": "verified"
   },
   {
@@ -337,7 +337,8 @@
     "publisher": "Israel Ministry of Defense",
     "sourceTier": 2,
     "url": "https://archives.mod.gov.il/sites/English/theTimeAxis/Pages/2000-2005.aspx",
-    "status": "verified"
+    "status": "verified",
+    "waybackUrl": "https://web.archive.org/web/20261005004317/https://archives.mod.gov.il/sites/English/theTimeAxis/Pages/2000-2005.aspx"
   },
   {
     "id": "acc",
@@ -801,6 +802,314 @@
     "publisher": "UN Digital Library",
     "sourceTier": 1,
     "url": "https://digitallibrary.un.org/record/282543",
+    "status": "verified"
+  },
+  {
+    "id": "kings2_18",
+    "title": "2 Kings 18 · Sennacherib’s campaign in Judah",
+    "publisher": "Mechon Mamre",
+    "sourceTier": 1,
+    "url": "https://mechon-mamre.org/p/pt/pt09b18.htm",
+    "status": "verified",
+    "excerpt": "2 Kings 18:13–17 · Assyrian campaign against Judah’s fortified cities from Lachish."
+  },
+  {
+    "id": "kings2_23",
+    "title": "2 Kings 23 · Josiah at Megiddo",
+    "publisher": "Mechon Mamre",
+    "sourceTier": 1,
+    "url": "https://mechon-mamre.org/p/pt/pt09b23.htm",
+    "status": "verified",
+    "excerpt": "2 Kings 23:29–30 · Pharaoh Necho’s expedition and Josiah’s death at Megiddo."
+  },
+  {
+    "id": "ezra1",
+    "title": "Ezra 1 · Proclamation of Cyrus",
+    "publisher": "Mechon Mamre",
+    "sourceTier": 1,
+    "url": "https://mechon-mamre.org/p/pt/pt35a01.htm",
+    "status": "verified",
+    "excerpt": "Ezra 1:2–3 · Permission to rebuild the house of the Lord in Jerusalem."
+  },
+  {
+    "id": "cyrus_tr",
+    "title": "Cyrus Cylinder · English translation (BM 90920)",
+    "publisher": "Livius · Jona Lendering",
+    "sourceTier": 2,
+    "url": "https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/",
+    "status": "verified",
+    "excerpt": "I returned the images of the gods to the sanctuaries and gathered all their peoples."
+  },
+  {
+    "id": "je_lachish",
+    "title": "Lachish · historical and archaeological survey",
+    "publisher": "Jewish Encyclopedia",
+    "sourceTier": 2,
+    "url": "https://www.jewishencyclopedia.com/articles/9576-lachish",
+    "status": "verified"
+  },
+  {
+    "id": "je_megiddo",
+    "title": "Megiddo · pass and ancient battleground",
+    "publisher": "Jewish Encyclopedia",
+    "sourceTier": 2,
+    "url": "https://www.jewishencyclopedia.com/articles/10550-megiddo",
+    "status": "verified"
+  },
+  {
+    "id": "gittin56",
+    "title": "Babylonian Talmud, Gittin 56b · Yavneh petition",
+    "publisher": "Sefaria",
+    "sourceTier": 1,
+    "url": "https://www.sefaria.org/Gittin.56b",
+    "status": "verified",
+    "excerpt": "Give me Yavneh and its sages, and the dynasty of Rabban Gamliel."
+  },
+  {
+    "id": "je_jabneh",
+    "title": "Jabneh (Yavneh) · seat of the Sanhedrin",
+    "publisher": "Jewish Encyclopedia",
+    "sourceTier": 2,
+    "url": "https://www.jewishencyclopedia.com/articles/8375-jabneh",
+    "status": "verified"
+  },
+  {
+    "id": "bavli_shab",
+    "title": "Babylonian Talmud, Shabbat 31a",
+    "publisher": "Sefaria",
+    "sourceTier": 1,
+    "url": "https://www.sefaria.org/Shabbat.31a",
+    "status": "verified",
+    "excerpt": "What is hateful to you, do not do to your fellow: that is the entire Torah."
+  },
+  {
+    "id": "je_talmud",
+    "title": "Talmud · Babylonian and Jerusalem academies",
+    "publisher": "Jewish Encyclopedia",
+    "sourceTier": 2,
+    "url": "https://www.jewishencyclopedia.com/articles/14213-talmud",
+    "status": "verified"
+  },
+  {
+    "id": "kuzari",
+    "title": "Sefer ha-Kuzari · Judah Halevi",
+    "publisher": "Sefaria",
+    "sourceTier": 1,
+    "url": "https://www.sefaria.org/Sefer_Kuzari",
+    "status": "verified",
+    "excerpt": "My heart is in the East, and I am at the uttermost ends of the West."
+  },
+  {
+    "id": "je_spain",
+    "title": "Spain · Jewish communities in Iberia",
+    "publisher": "Jewish Encyclopedia",
+    "sourceTier": 2,
+    "url": "https://www.jewishencyclopedia.com/articles/13940-spain",
+    "status": "verified"
+  },
+  {
+    "id": "je_granada",
+    "title": "Granada · 1066 upheaval and medieval community",
+    "publisher": "Jewish Encyclopedia",
+    "sourceTier": 2,
+    "url": "https://www.jewishencyclopedia.com/articles/6855-granada",
+    "status": "verified"
+  },
+  {
+    "id": "je_fez",
+    "title": "Fez · medieval Maghrebi community",
+    "publisher": "Jewish Encyclopedia",
+    "sourceTier": 2,
+    "url": "https://www.jewishencyclopedia.com/articles/6105-fez",
+    "status": "verified"
+  },
+  {
+    "id": "je_venice",
+    "title": "Venice · creation of the 1516 Ghetto",
+    "publisher": "Jewish Encyclopedia",
+    "sourceTier": 2,
+    "url": "https://www.jewishencyclopedia.com/articles/14667-venice",
+    "status": "verified"
+  },
+  {
+    "id": "ghettos_ushmm",
+    "title": "Ghettos · early modern Venice to modern usage",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://encyclopedia.ushmm.org/content/en/article/ghettos",
+    "status": "verified"
+  },
+  {
+    "id": "shulchan",
+    "title": "Shulchan Arukh, Orach Chayim 1",
+    "publisher": "Sefaria",
+    "sourceTier": 1,
+    "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.1",
+    "status": "verified"
+  },
+  {
+    "id": "je_safed",
+    "title": "Safed · sixteenth-century center of learning",
+    "publisher": "Jewish Encyclopedia",
+    "sourceTier": 2,
+    "url": "https://www.jewishencyclopedia.com/articles/12990-safed",
+    "status": "verified"
+  },
+  {
+    "id": "je_pale",
+    "title": "Pale of Settlement · imperial decrees",
+    "publisher": "Jewish Encyclopedia",
+    "sourceTier": 2,
+    "url": "https://www.jewishencyclopedia.com/articles/11862-pale-of-settlement",
+    "status": "verified"
+  },
+  {
+    "id": "rights_fr",
+    "title": "Declaration of the Rights of Man · 1789",
+    "publisher": "Yale Law School · Avalon Project",
+    "sourceTier": 1,
+    "url": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
+    "status": "verified",
+    "excerpt": "Article 10 · No one shall be disquieted on account of his opinions, including his religious views."
+  },
+  {
+    "id": "ushmm_nat",
+    "title": "Antisemitism in History · Era of Nationalism",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-the-era-of-nationalism-1800-1918",
+    "status": "verified"
+  },
+  {
+    "id": "je_dreyfus",
+    "title": "The Dreyfus Case · contemporary record",
+    "publisher": "Jewish Encyclopedia",
+    "sourceTier": 2,
+    "url": "https://www.jewishencyclopedia.com/articles/5322-dreyfus-case-laffaire-dreyfus",
+    "status": "verified"
+  },
+  {
+    "id": "loc_cent19",
+    "title": "A Century of Immigration, 1820–1924",
+    "publisher": "Library of Congress",
+    "sourceTier": 2,
+    "url": "https://www.loc.gov/exhibits/haventohome/haven-century.html",
+    "status": "verified"
+  },
+  {
+    "id": "arm_eg",
+    "title": "Egyptian–Israeli General Armistice Agreement · 1949",
+    "publisher": "Yale Law School · Avalon Project",
+    "sourceTier": 1,
+    "url": "https://avalon.law.yale.edu/20th_century/arm01.asp",
+    "status": "verified",
+    "excerpt": "Article V · The Armistice Demarcation Line is not to be construed as a political or territorial boundary."
+  },
+  {
+    "id": "arm_jo",
+    "title": "Jordanian–Israeli General Armistice Agreement · 1949",
+    "publisher": "Yale Law School · Avalon Project",
+    "sourceTier": 1,
+    "url": "https://avalon.law.yale.edu/20th_century/arm03.asp",
+    "status": "verified"
+  },
+  {
+    "id": "mfa_arm",
+    "title": "Israel’s Armistice Lines · 1949–1967",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 2,
+    "url": "https://www.gov.il/en/pages/armistice-lines-1949-1967",
+    "status": "verified"
+  },
+  {
+    "id": "law_ret",
+    "title": "The Law of Return · 5710–1950",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 1,
+    "url": "https://www.gov.il/en/pages/the-law-of-return-5710-1950",
+    "status": "verified",
+    "excerpt": "Section 1 · Every Jew has the right to come to this country as an oleh."
+  },
+  {
+    "id": "ushmm_eich",
+    "title": "Eichmann Trial · historical overview",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://encyclopedia.ushmm.org/content/en/article/eichmann-trial",
+    "status": "verified"
+  },
+  {
+    "id": "mfa_eich",
+    "title": "The Eichmann Trial · Jerusalem, 1961",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 1,
+    "url": "https://www.gov.il/en/pages/the-eichmann-trial",
+    "status": "verified"
+  },
+  {
+    "id": "mfa_sadat",
+    "title": "Address by President Anwar Sadat to the Knesset · 1977",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 1,
+    "url": "https://www.gov.il/en/pages/address-by-egyptian-president-anwar-sadat-to-the-knesset-20-november-1977",
+    "status": "verified",
+    "excerpt": "We used to reject you. Today, we agree to live with you in permanent peace and justice."
+  },
+  {
+    "id": "camp_dav",
+    "title": "Camp David Accords · September 17, 1978",
+    "publisher": "Yale Law School · Avalon Project",
+    "sourceTier": 1,
+    "url": "https://avalon.law.yale.edu/20th_century/campdav.asp",
+    "status": "verified"
+  },
+  {
+    "id": "exodus_ship",
+    "title": "Exodus 1947 · DP voyage and interception",
+    "publisher": "US Holocaust Memorial Museum",
+    "sourceTier": 2,
+    "url": "https://encyclopedia.ushmm.org/content/en/article/exodus-1947",
+    "status": "verified"
+  },
+  {
+    "id": "mfa_arab_jews",
+    "title": "Forgotten Exodus of Jews from Arab Lands",
+    "publisher": "Israel Ministry of Foreign Affairs",
+    "sourceTier": 2,
+    "url": "https://www.gov.il/en/pages/forgotten-exodus-of-jews-from-arab-lands",
+    "status": "verified"
+  },
+  {
+    "id": "avalon_sanremo",
+    "title": "Palestine Mandate · Preamble citing San Remo (1920)",
+    "publisher": "Yale Law School · Avalon Project",
+    "sourceTier": 1,
+    "url": "https://avalon.law.yale.edu/20th_century/palmanda.asp",
+    "status": "verified"
+  },
+  {
+    "id": "avalon_242",
+    "title": "UN Security Council Resolution 242 · 22 November 1967",
+    "publisher": "Yale Law School · Avalon Project",
+    "sourceTier": 1,
+    "url": "https://avalon.law.yale.edu/20th_century/un242.asp",
+    "status": "verified",
+    "excerpt": "Withdrawal of Israel armed forces from territories occupied in the recent conflict."
+  },
+  {
+    "id": "avalon_oslo",
+    "title": "Declaration of Principles on Interim Self-Government · 1993",
+    "publisher": "Yale Law School · Avalon Project",
+    "sourceTier": 1,
+    "url": "https://avalon.law.yale.edu/20th_century/isrplo.asp",
+    "status": "verified"
+  },
+  {
+    "id": "avalon_jordan",
+    "title": "The Washington Declaration · Israel–Jordan, July 25, 1994",
+    "publisher": "Yale Law School · Avalon Project",
+    "sourceTier": 1,
+    "url": "https://avalon.law.yale.edu/20th_century/pal06.asp",
     "status": "verified"
   }
 ]

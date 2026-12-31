@@ -77,7 +77,20 @@ try {
       await page.locator(".chart button").first().click();
       assert.ok((await page.locator(".chart button").count()) >= 1);
     }
+    await click("Data table");
+    await page.locator("table.data-table th").first().waitFor();
     await close();
+    // Verify 1967 Six-Day War population benchmark & unique Sinai label
+    await title("Search atlas");
+    await page.locator("dialog input").fill("Six-Day War");
+    await page.locator(".result").first().click();
+    assert.equal(await h.textContent(), "The Six-Day War");
+    if (width >= 760) {
+      const popText = await page.locator(".population").textContent();
+      assert.ok(popText?.includes("1967"), `Expected 1967 in ${popText}`);
+    }
+    const sinaiLabels = await page.locator(".label", { hasText: /^Sinai$/i }).count();
+    assert.ok(sinaiLabels <= 1, `Duplicate Sinai labels: ${sinaiLabels}`);
     await page.locator(".brand").click();
     if (width < 1000) await page.locator(".layer-title").click();
     for (const item of await page.getByRole("switch").all()) await item.click();

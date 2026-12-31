@@ -2,7 +2,13 @@
   {
     "id": "population",
     "title": "Jewish population worldwide",
-    "description": "Millions of people. Diaspora is the difference between world and local totals. Rounded inputs limit precision. The 1939 point refers to Mandatory Palestine. The 1970 values use DellaPergola’s revised series.",
+    "description": "Millions of people (CBS & Sergio DellaPergola core Jewish population series). Diaspora is the world total minus the Land of Israel/State of Israel. Global Jewry has still not regained its 1939 pre-Shoah population of 16.6 million.",
+    "unit": "Millions of people",
+    "highlights": [
+      "1939: 2.7% in the land (449k of 16.6M)",
+      "1948: 5.7% in Israel (650k of 11.5M)",
+      "2025: 45.6% in Israel (7.2M of 15.8M)"
+    ],
     "series": [
       "Land of Israel",
       "Diaspora"
@@ -56,8 +62,14 @@
   },
   {
     "id": "communities",
-    "title": "Jewish communities in North Africa",
-    "description": "Selected communities in the MENA region. MFA estimates for 1948 and 1968, then DellaPergola’s 2024 core estimates. Small populations are rounded and definitions differ.",
+    "title": "Jewish communities in MENA",
+    "description": "Estimated Jewish populations across major Middle East & North Africa communities (MFA 2018 estimates for 1948 & 1968; DellaPergola 2024 core estimates). Small remaining populations under ~50 are rounded to 0 in standard demographic tables.",
+    "unit": "Estimated population",
+    "highlights": [
+      "Morocco: 265,000 (1948) → 2,100 (2024)",
+      "Iraq: 135,000 (1948) → near 0 (2024)",
+      "99%+ decline across seven historic communities"
+    ],
     "series": [
       "1948",
       "1968",
@@ -71,6 +83,12 @@
         2100
       ],
       [
+        "Iraq",
+        135000,
+        2500,
+        0
+      ],
+      [
         "Tunisia",
         105000,
         10000,
@@ -81,6 +99,24 @@
         75000,
         1000,
         100
+      ],
+      [
+        "Yemen",
+        55000,
+        500,
+        0
+      ],
+      [
+        "Libya",
+        38000,
+        100,
+        0
+      ],
+      [
+        "Syria",
+        30000,
+        4000,
+        0
       ]
     ],
     "citations": [
@@ -106,7 +142,13 @@
   {
     "id": "survey",
     "title": "Antisemitic attitudes",
-    "description": "Percent of adults meeting the ADL Global 100 threshold of at least six of eleven stereotypes judged probably true. Survey benchmarks measure responses, not hate crimes.",
+    "description": "Percent of surveyed adults globally meeting the ADL Global 100 threshold (judging at least six of eleven classic antisemitic stereotypes 'probably true'). Survey indices measure stated attitudes rather than reported criminal incidents.",
+    "unit": "Share of surveyed adults (%)",
+    "highlights": [
+      "2014 Global Index: 26% of adults",
+      "2024 Global Index: 46% (+20 pts)",
+      "Nearly doubled over a single decade"
+    ],
     "series": [
       "Index (%)"
     ],
@@ -142,7 +184,13 @@
   {
     "id": "votes",
     "title": "Zionism at the General Assembly",
-    "description": "Roll calls on the 1975 determination and its 1991 repeal. A yes vote has the opposite meaning in the second row. Assessing institutional bias also requires comparison with the treatment of other states.",
+    "description": "UN General Assembly roll calls on Resolution 3379 (1975) and its repeal in Resolution 46/86 (1991). Note that 'Yes' voted to adopt the equation in 1975, and to revoke it in 1991.",
+    "unit": "UN member-state votes",
+    "highlights": [
+      "1975 adoption: 72 Yes · 35 No · 32 Abstain",
+      "1991 repeal: 111 Yes · 25 No · 13 Abstain",
+      "+76 net swing in Assembly majority"
+    ],
     "series": [
       "Yes",
       "No",
@@ -202,7 +250,13 @@
   {
     "id": "scrutiny",
     "title": "Measuring UN scrutiny",
-    "description": "Israel’s Foreign Ministry counts country-specific critical General Assembly resolutions in 2015–25. The grouping reflects its classification. A separate US Senate proposal counted 22 of 69 roll calls as Israel-related in the 57th session, a broader category with a different denominator. Neither measure alone establishes motive.",
+    "description": "Israel’s Foreign Ministry counts country-specific critical UN General Assembly resolutions during 2015–2025 (109 on Israel vs. 83 on all other countries combined). A separate US Senate resolution cited 22 of 69 roll calls in the 57th session. Counts depend on classification criteria and cannot establish intent alone.",
+    "unit": "Critical country resolutions",
+    "highlights": [
+      "2015–25 GA count: 109 targeting Israel",
+      "2015–25 GA count: 83 for rest of world",
+      "56.8% of country-specific resolutions"
+    ],
     "series": [
       "Israel",
       "All other countries"

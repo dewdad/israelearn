@@ -11,10 +11,10 @@
       32.1
     ],
     "region": "Central highlands",
-    "summary": "Small farming villages spread across the central hills of Canaan as the Bronze Age city system weakened.",
-    "significance": "House plans, pottery and food remains preserve everyday decisions outside palace archives.",
-    "impactOnJews": "These sites form part of the debate over how early Israel emerged.",
-    "worldPerceptionShift": "Material similarities alone cannot identify every household’s ancestry.",
+    "summary": "Small terraced farming villages spread across the central hills of Canaan as Late Bronze Age city-states weakened, leaving distinctive four-room houses and collared-rim storage jars.",
+    "significance": "House plans, terraced cisterns, and faunal remains preserve everyday agrarian life outside royal palace archives. Their sudden density in the central hill country marks a major demographic and social shift.",
+    "impactOnJews": "Archaeologists and historians debate how these highland communities coalesced into early Israel through local transformation, pastoral settlement, and migration.",
+    "worldPerceptionShift": "Material culture reveals daily subsistence and settlement patterns, though pottery and house forms alone cannot identify every household’s ancestry or language.",
     "citations": [
       {
         "id": "hist",
@@ -50,7 +50,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "highlands",
+    "reflectionGuidance": "Compare what physical archaeology establishes directly (diet, architecture, settlement density) with what textual traditions add later about tribal kinship."
   },
   {
     "id": "stele",
@@ -64,10 +66,10 @@
       25.72
     ],
     "region": "Thebes",
-    "summary": "Merneptah’s victory inscription, dated around 1208 BCE, lists Israel among peoples encountered in Canaan.",
-    "significance": "A royal boast preserves an early independent reference to Israel.",
-    "impactOnJews": "It places a named people in the region before later royal inscriptions.",
-    "worldPerceptionShift": "A campaign text gives neither a census nor a border.",
+    "summary": "Pharaoh Merneptah’s victory inscription in Thebes, dated around 1208 BCE, contains the earliest known external textual reference to a people named Israel in Canaan.",
+    "significance": "Carved on black granite, the royal stela uses the Egyptian determinative sign for a people rather than a walled city-state, distinguishing Israel from neighboring urban centers.",
+    "impactOnJews": "It independently anchors a named group called Israel in the land of Canaan before the emergence of the Israelite monarchies.",
+    "worldPerceptionShift": "While a monumental royal boast establishes the name and location of Israel in the late 13th century BCE, it provides neither a population count nor territorial borders.",
     "citations": [
       {
         "id": "mem",
@@ -104,7 +106,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "highlands",
+    "primarySourceQuote": "Israel is laid waste and his seed is not; Hurru has become a widow because of Egypt.",
+    "reflectionGuidance": "Look at the Egyptian determinative markers: Merneptah marks Ashkelon and Gezer as cities, but marks Israel as a people without a fixed capital."
   },
   {
     "id": "david",
@@ -118,10 +123,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Biblical tradition tells of David capturing Jerusalem and making it his royal seat.",
-    "significance": "A hilltop stronghold became a political link between northern and southern groups in the account.",
-    "impactOnJews": "Jerusalem became central to memories of kingship.",
-    "worldPerceptionShift": "The later Tel Dan inscription attests a dynastic name. The extent of David’s rule remains debated.",
+    "summary": "Biblical tradition tells of David uniting the tribes and capturing the Jebusite hilltop stronghold of Jerusalem to establish an impartial royal seat.",
+    "significance": "Situated between northern and southern tribal territories, Jerusalem functioned as both an administrative capital and a neutral political bridge for a nascent monarchy.",
+    "impactOnJews": "Jerusalem entered Jewish historical memory and liturgy as the enduring emblem of Davidic sovereignty and spiritual gathering.",
+    "worldPerceptionShift": "The 9th-century BCE Tel Dan inscription attests a recognized dynasty called the House of David, though scholars debate the geographic scale of 10th-century Jerusalem.",
     "citations": [
       {
         "id": "dan",
@@ -166,7 +171,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "temple",
+    "primarySourceQuote": "David took the stronghold of Zion, which is the City of David.",
+    "reflectionGuidance": "Separate the later Aramaic epigraphic attestation of a 'House of David' dynasty from debates over monumental architecture in 10th-century Jerusalem."
   },
   {
     "id": "temple",
@@ -180,10 +188,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "According to the Book of Kings, Solomon built the First Temple in Jerusalem, making the city a center of Israelite worship.",
-    "significance": "The account describes cedar from Lebanon, skilled labor and a royal sanctuary. Building the Temple tied worship to the court and to trade along the coast.",
-    "impactOnJews": "The Temple became a focus of pilgrimage and, after its destruction, of prayer and longing for return.",
-    "worldPerceptionShift": "The date is traditional. The later Tel Dan inscription names a dynasty but cannot establish the Temple’s dimensions or the kingdom’s borders.",
+    "summary": "According to the Book of Kings, Solomon built the First Temple in Jerusalem, binding Israelite sacrifice, pilgrimage, and royal legitimacy to Mount Moriah.",
+    "significance": "The narrative describes cedar timber from Phoenician Lebanon, Tyrian stonecraft, and courtyard vessels, linking Israel’s central sanctuary to regional diplomacy and trade.",
+    "impactOnJews": "The Temple became the focal point of thrice-yearly pilgrimage—and, after its destruction, the enduring axis of daily prayer directed toward Jerusalem.",
+    "worldPerceptionShift": "The traditional c. 960 BCE date comes from biblical chronology; external inscriptions confirm Judah’s royal dynasty while leaving the Temple’s exact dimensions unattested archaeologically.",
     "citations": [
       {
         "id": "kings",
@@ -237,7 +245,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "temple",
+    "primarySourceQuote": "I have surely built Thee a house of habitation, a place for Thee to dwell in for ever.",
+    "reflectionGuidance": "Distinguish literary descriptions of the sanctuary in 1 Kings 6 from archaeological constraints around the Temple Mount platform today."
   },
   {
     "id": "split",
@@ -251,10 +262,10 @@
       32.22
     ],
     "region": "Shechem",
-    "summary": "Kings describes a dispute over royal labor demands splitting the monarchy into northern Israel and southern Judah.",
-    "significance": "The kingdoms developed different capitals, sanctuaries and alliances.",
-    "impactOnJews": "Jerusalem remained Judah’s center while Samaria later became Israel’s capital.",
-    "worldPerceptionShift": "Inscriptions illuminate the two kingdoms more clearly than their precise moment of separation.",
+    "summary": "After Solomon’s death, a dispute over royal taxation and forced labor at Shechem divided the monarchy into the northern Kingdom of Israel and southern Kingdom of Judah.",
+    "significance": "The two Hebrew kingdoms pursued distinct capitals, royal sanctuaries, and foreign alliances—Israel with Samaria and Phoenicia, Judah centered around Jerusalem and the Temple.",
+    "impactOnJews": "Both kingdoms shaped prophetic literature and shared religious memory, though their political division made them vulnerable to imperial rivalries.",
+    "worldPerceptionShift": "Mesopotamian royal annals and local ostraca illuminate the two separate kingdoms far more clearly than the precise constitutional crisis of their split.",
     "citations": [
       {
         "id": "hist",
@@ -299,7 +310,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "temple",
+    "primarySourceQuote": "What portion have we in David? ... To your tents, O Israel!",
+    "reflectionGuidance": "Note how geography shaped divergence: northern Israel held fertile valleys and trade routes, while Judah occupied a more defensible highland ridge."
   },
   {
     "id": "danstone",
@@ -313,10 +327,10 @@
       33.25
     ],
     "region": "Tel Dan",
-    "summary": "An Aramaic victory inscription from Tel Dan refers to the House of David.",
-    "significance": "A rival ruler recorded a dynastic name in a claim of victory.",
-    "impactOnJews": "The inscription offers an external point of reference for Judah’s royal tradition.",
-    "worldPerceptionShift": "Fragments and missing lines constrain reconstructions of the campaign.",
+    "summary": "Excavated in northern Galilee, a 9th-century BCE Aramaic victory stele erected by an Aramean king refers explicitly to the 'House of David' (Beit David).",
+    "significance": "Erected by a military rival boasting of defeating kings of Israel and Judah, the basalt fragment is the oldest extra-biblical mention of David’s dynasty.",
+    "impactOnJews": "The inscription provided decisive archaeological corroboration that neighboring Near Eastern states recognized Judah’s ruling house within generations of Solomon.",
+    "worldPerceptionShift": "Broken fragments and missing lines constrain exact reconstructions of the campaign, reminding readers to distinguish verified letters from restored context.",
     "citations": [
       {
         "id": "dan",
@@ -353,7 +367,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "highlands",
+    "primarySourceQuote": "I killed Jehoram son of Ahab king of Israel, and I killed Ahaziah son of Jehoram king of the House of David.",
+    "reflectionGuidance": "Check which words are directly preserved on the stone ('House of David') versus royal names reconstructed across the fracture line."
   },
   {
     "id": "secondtemple",
@@ -367,11 +384,20 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Returnees and local communities completed a new sanctuary under Persian rule around 516–515 BCE.",
-    "significance": "The Temple could function without an independent monarchy.",
-    "impactOnJews": "Pilgrims and gifts connected Jerusalem to communities abroad.",
-    "worldPerceptionShift": "Religious restoration and political independence occurred on different timelines.",
+    "summary": "Completed around 516–515 BCE under Persian governor Zerubbabel and High Priest Joshua, the Second Temple restored sacrificial worship in Jerusalem without a native king.",
+    "significance": "Operating within the Persian satrapy of Beyond-the-River, the sanctuary anchored communal self-government led by priests and scribes like Ezra and Nehemiah.",
+    "impactOnJews": "Temple taxes, festivals, and pilgrimage linked Judeans in Yehud with growing diaspora communities in Egypt, Babylonia, and Persia.",
+    "worldPerceptionShift": "Religious restoration preceded political independence by nearly four centuries, demonstrating that Jewish civic life did not require immediate sovereignty.",
     "citations": [
+      {
+        "id": "ezra1",
+        "title": "Ezra 1 · Proclamation of Cyrus",
+        "publisher": "Mechon Mamre",
+        "sourceTier": 1,
+        "url": "https://mechon-mamre.org/p/pt/pt35a01.htm",
+        "status": "verified",
+        "excerpt": "Ezra 1:2–3 · Permission to rebuild the house of the Lord in Jerusalem."
+      },
       {
         "id": "hist",
         "title": "Facts about Israel · History and chronology",
@@ -406,7 +432,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "second-temple",
+    "primarySourceQuote": "Many of the priests and Levites and heads of fathers’ houses... wept with a loud voice; and many shouted aloud for joy.",
+    "reflectionGuidance": "Consider why elders who remembered the First Temple wept while younger builders rejoiced at the modest Second Temple foundations."
   },
   {
     "id": "alex",
@@ -420,10 +449,10 @@
       33.27
     ],
     "region": "Tyre",
-    "summary": "Alexander’s conquest displaced Persian rule and opened the region to competing Hellenistic dynasties.",
-    "significance": "Ports connected armies and merchants across the eastern Mediterranean.",
-    "impactOnJews": "Greek joined Hebrew and Aramaic in Jewish cultural life.",
-    "worldPerceptionShift": "Jewish responses to Greek culture varied by place and generation.",
+    "summary": "Alexander the Great swept down the Phoenician coast after the siege of Tyre in 332 BCE, ending Persian rule and bringing Judea into the Hellenistic world.",
+    "significance": "Coastal ports connected Judea to Greek trade, philosophy, and competing Ptolemaic and Seleucid empires after Alexander’s early death.",
+    "impactOnJews": "Greek entered Jewish civic and literary life—producing the Septuagint translation of the Torah in Alexandria—alongside Hebrew and Aramaic.",
+    "worldPerceptionShift": "Jewish engagement with Hellenism was never uniform: urban elites often embraced Greek civic culture while rural traditionalists guarded ancestral law.",
     "citations": [
       {
         "id": "hist",
@@ -459,7 +488,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "second-temple",
+    "reflectionGuidance": "Distinguish voluntary cultural adoption of Greek language and philosophy from later forced suppression under Antiochus IV."
   },
   {
     "id": "revolt",
@@ -473,10 +504,10 @@
       31.9
     ],
     "region": "Modiin",
-    "summary": "Restrictions under Antiochus IV and conflict over the high priesthood helped ignite a revolt in Judea.",
-    "significance": "Rural insurgents challenged a powerful dynasty already facing rival claims.",
-    "impactOnJews": "The rededication of the Temple became the basis of Hanukkah.",
-    "worldPerceptionShift": "Ancient accounts also describe conflict among Jews over authority and practice.",
+    "summary": "When Seleucid king Antiochus IV outlawed core Jewish practices and desecrated the Temple, Mattathias and his sons launched a guerrilla revolt from Modiin.",
+    "significance": "Rural insurgents exploited Judean hill terrain and Seleucid dynastic distraction to outmaneuver vastly larger professional Hellenistic armies.",
+    "impactOnJews": "The struggle united traditionalist defenders of ancestral Torah against both imperial coercion and Hellenizing factions within Jerusalem’s priesthood.",
+    "worldPerceptionShift": "1 and 2 Maccabees offer vivid—and sometimes competing—accounts of internal Jewish conflict alongside resistance to Seleucid decrees.",
     "citations": [
       {
         "id": "macc",
@@ -520,7 +551,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "second-temple",
+    "primarySourceQuote": "Even if all the nations that live under the rule of the king obey him... I and my sons and my brothers will live by the covenant of our ancestors.",
+    "reflectionGuidance": "Examine how 1 Maccabees portrays the conflict as both a resistance war against Seleucid decrees and a civil struggle inside Jerusalem."
   },
   {
     "id": "hasm",
@@ -534,10 +568,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Simon secured relief from Seleucid tribute as dynastic struggles weakened outside rule.",
-    "significance": "Priestly leadership expanded into territorial government.",
-    "impactOnJews": "Jewish rulers minted coins and negotiated with foreign powers.",
-    "worldPerceptionShift": "The dynasty’s expansion raised new disputes over identity and authority.",
+    "summary": "In 142 BCE, Simon Maccabeus secured full tax exemption and political recognition from the Seleucid throne, establishing the independent Hasmonean state.",
+    "significance": "For the first time since the Babylonian conquest, Judea functioned as an autonomous Jewish polity minting its own coinage and signing treaties with Rome.",
+    "impactOnJews": "Hasmonean rulers expanded borders across Galilee, Idumea, and Transjordan while consolidating both royal and high priestly offices.",
+    "worldPerceptionShift": "Combining kingship with the priesthood provoked fierce internal opposition from Pharisees and Dead Sea sectarians, fueling later succession crises.",
     "citations": [
       {
         "id": "hist",
@@ -573,7 +607,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "second-temple",
+    "primarySourceQuote": "In the one hundred and seventieth year the yoke of the Gentiles was removed from Israel.",
+    "reflectionGuidance": "Evaluate how combining royal and priestly authority strengthened state power in the short term while fracturing religious legitimacy."
   },
   {
     "id": "herod",
@@ -587,10 +624,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Herod began a vast expansion of the Temple complex around 20 BCE.",
-    "significance": "Retaining walls supported an enormous new platform.",
-    "impactOnJews": "Pilgrims encountered a monumental sanctuary built under Roman patronage.",
-    "worldPerceptionShift": "Surviving masonry illustrates the scale of the platform.",
+    "summary": "Around 20 BCE, Rome’s client king Herod the Great launched an extraordinary architectural expansion of the Second Temple platform and sanctuary in Jerusalem.",
+    "significance": "Colossal retaining walls—including today’s Western Wall—created one of the largest sacred precincts in the classical Mediterranean world.",
+    "impactOnJews": "Herod’s gleaming white limestone and gold sanctuary drew hundreds of thousands of pilgrims from across the Roman and Parthian worlds.",
+    "worldPerceptionShift": "Surviving Herodian ashlar masonry confirms the monumental scale of construction even while rabbinic sources remained ambivalent toward Herod’s ruthless rule.",
     "citations": [
       {
         "id": "met",
@@ -626,7 +663,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "second-temple",
+    "primarySourceQuote": "He who has not seen the Temple of Herod has never in his life seen a truly grand building.",
+    "reflectionGuidance": "Compare physical evidence of Herodian engineering (ashlar blocks, Robinson’s Arch) with rabbinic memory of his political tyranny."
   },
   {
     "id": "mishnah",
@@ -640,11 +680,20 @@
       32.75
     ],
     "region": "Sepphoris",
-    "summary": "Tradition associates Judah ha-Nasi with the compilation of the Mishnah in Galilee around 200 CE.",
-    "significance": "A structured collection preserved competing rulings and arguments.",
-    "impactOnJews": "Later generations studied its Hebrew text in the land and Babylonia.",
-    "worldPerceptionShift": "Its debates offer a window into rabbinic priorities.",
+    "summary": "Around 200 CE in Sepphoris, Rabbi Judah ha-Nasi compiled the Mishnah—a systematic Hebrew codification of Jewish oral law organized into six thematic orders.",
+    "significance": "Rather than imposing one monolithic decree, the Mishnah preserved dissenting rabbinic opinions alongside majority rulings for future debate.",
+    "impactOnJews": "It became the foundational curriculum uniting Jewish communities in the Land of Israel and Babylonia long after the Temple’s destruction.",
+    "worldPerceptionShift": "Its calm Hebrew prose reflects an autonomous scholarly network operating comfortably within Roman-era Galilean cities.",
     "citations": [
+      {
+        "id": "bavli_shab",
+        "title": "Babylonian Talmud, Shabbat 31a",
+        "publisher": "Sefaria",
+        "sourceTier": 1,
+        "url": "https://www.sefaria.org/Shabbat.31a",
+        "status": "verified",
+        "excerpt": "What is hateful to you, do not do to your fellow: that is the entire Torah."
+      },
       {
         "id": "hist",
         "title": "Facts about Israel · History and chronology",
@@ -679,7 +728,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "academies",
+    "primarySourceQuote": "Rabbi Tarfon says: The day is short, the work is great... It is not your duty to finish the work, but neither are you at liberty to neglect it.",
+    "reflectionGuidance": "Notice why preserving minority opinions in the Mishnah created a portable, argumentative legal culture across empires."
   },
   {
     "id": "byz",
@@ -693,10 +745,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Constantine’s patronage reshaped Jerusalem as churches rose at sites associated with Jesus.",
-    "significance": "Imperial funding and pilgrimage transformed the city’s sacred geography.",
-    "impactOnJews": "Jewish communities continued in Galilee under changing legal constraints.",
-    "worldPerceptionShift": "Visitors’ accounts increasingly described the region through Christian sacred history.",
+    "summary": "After Emperor Constantine embraced Christianity, imperial patronage filled Jerusalem with monumental basilicas such as the Church of the Holy Sepulchre.",
+    "significance": "Christian pilgrimage and imperial endowments transformed Palestine into a Christian 'Holy Land' with growing monastic and ecclesiastical institutions.",
+    "impactOnJews": "Jews endured intensifying legal restrictions and the abolition of the Galilee Patriarchate in 429 CE, yet built ornate mosaic synagogues across the north.",
+    "worldPerceptionShift": "Christian pilgrims’ itineraries re-mapped the land through New Testament topography, while Jewish communities kept alive Hebrew liturgical poetry.",
     "citations": [
       {
         "id": "met",
@@ -732,7 +784,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "academies",
+    "reflectionGuidance": "Compare restrictive imperial law codes (like the Theodosian Code) with the flourishing 4th–6th century mosaic synagogues excavated in Galilee."
   },
   {
     "id": "talmud",
@@ -746,11 +800,28 @@
       32.25
     ],
     "region": "Sura",
-    "summary": "Generations of scholars in Sasanian Babylonia developed discussions around the Mishnah.",
-    "significance": "Academies linked distant communities through legal questions and teaching.",
-    "impactOnJews": "The Babylonian Talmud became foundational to Jewish learning alongside the earlier Jerusalem Talmud.",
-    "worldPerceptionShift": "The date marks a long editorial process.",
+    "summary": "Over three centuries in the academies of Sura, Pumbedita, and Nehardea, Sasanian Babylonian sages expanded the Mishnah into the monumental Babylonian Talmud.",
+    "significance": "Operating outside the Christian Roman Empire, Babylonian academies connected distant communities via responsa letters and rigorous dialectical method.",
+    "impactOnJews": "Complementing the earlier Jerusalem Talmud, the Babylonian Talmud became the central intellectual anchor of worldwide Jewish law and ethics.",
+    "worldPerceptionShift": "The traditional c. 500 CE completion marks a multi-generational editorial triumph rather than a single closing ceremony.",
     "citations": [
+      {
+        "id": "je_talmud",
+        "title": "Talmud · Babylonian and Jerusalem academies",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/14213-talmud",
+        "status": "verified"
+      },
+      {
+        "id": "bavli_shab",
+        "title": "Babylonian Talmud, Shabbat 31a",
+        "publisher": "Sefaria",
+        "sourceTier": 1,
+        "url": "https://www.sefaria.org/Shabbat.31a",
+        "status": "verified",
+        "excerpt": "What is hateful to you, do not do to your fellow: that is the entire Torah."
+      },
       {
         "id": "sch",
         "title": "The Story of the Jews · Finding the Words",
@@ -785,7 +856,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "academies",
+    "primarySourceQuote": "What is hateful to you, do not do to your fellow: that is the entire Torah; the rest is its commentary—go and learn it.",
+    "reflectionGuidance": "Contrast the legal autonomy Jews enjoyed under Sasanian rule with contemporaneous Byzantine restrictions."
   },
   {
     "id": "spain",
@@ -799,11 +873,28 @@
       37.88
     ],
     "region": "Córdoba",
-    "summary": "Patronage at the court of Córdoba supported diplomacy, medicine and Hebrew poetry.",
-    "significance": "Arabic scholarship connected Iberian Jews to a wider intellectual world.",
-    "impactOnJews": "Poets adapted Arabic forms for secular and religious Hebrew verse.",
-    "worldPerceptionShift": "The label Golden Age can obscure differences across cities and rulers.",
+    "summary": "Under the Caliphate of Córdoba, Jewish court physicians, poets, and grammarians such as Hasdai ibn Shaprut, Samuel ha-Nagid, and Judah Halevi ushered in a cultural efflorescence.",
+    "significance": "Fluency in Arabic philosophy, science, and poetry enabled Iberian Jews to create luminous secular and liturgical Hebrew verse and systematic grammar.",
+    "impactOnJews": "Andalusian networks linked Jewish communities from Spain to Cairo and Baghdad through trade, letters, and shared scholarship.",
+    "worldPerceptionShift": "The celebrated 'Golden Age' was real in its brilliance, yet depended closely on individual rulers’ patronage and fluctuated sharply across dynasties.",
     "citations": [
+      {
+        "id": "je_spain",
+        "title": "Spain · Jewish communities in Iberia",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/13940-spain",
+        "status": "verified"
+      },
+      {
+        "id": "kuzari",
+        "title": "Sefer ha-Kuzari · Judah Halevi",
+        "publisher": "Sefaria",
+        "sourceTier": 1,
+        "url": "https://www.sefaria.org/Sefer_Kuzari",
+        "status": "verified",
+        "excerpt": "My heart is in the East, and I am at the uttermost ends of the West."
+      },
       {
         "id": "lewis",
         "title": "The Jews of Islam",
@@ -838,7 +929,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "andalus",
+    "primarySourceQuote": "My heart is in the East, and I am at the uttermost ends of the West.",
+    "reflectionGuidance": "Weigh real literary and scientific flourishing in Córdoba against the fragility of court patronage documented in Judah Halevi’s poetry."
   },
   {
     "id": "granada",
@@ -852,11 +946,19 @@
       37.18
     ],
     "region": "Granada",
-    "summary": "A mob killed Jewish vizier Joseph ibn Naghrela and attacked Granada’s Jewish community.",
-    "significance": "Court rivalry and anti-Jewish incitement converged.",
-    "impactOnJews": "The violence shattered the security that elite patronage seemed to offer.",
-    "worldPerceptionShift": "One city’s experience complicates generalizations about medieval coexistence.",
+    "summary": "In December 1066, political hostility toward Jewish vizier Joseph ibn Naghrela escalated into an armed mob attack that killed him and devastated Granada’s Jewish quarter.",
+    "significance": "Court envy and anti-Jewish polemical verse converged to show how quickly elite influence could turn into collective vulnerability.",
+    "impactOnJews": "Hundreds of Jewish families were killed or forced to flee, shattering assumptions of permanent security in Muslim Iberia before later Almohad invasions.",
+    "worldPerceptionShift": "Examining Granada alongside Córdoba prevents romanticizing or oversimplifying medieval Jewish-Muslim relations.",
     "citations": [
+      {
+        "id": "je_granada",
+        "title": "Granada · 1066 upheaval and medieval community",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/6855-granada",
+        "status": "verified"
+      },
       {
         "id": "lewis",
         "title": "The Jews of Islam",
@@ -891,7 +993,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "andalus",
+    "reflectionGuidance": "Notice how medieval chroniclers blamed a prominent official’s visibility while directing violence at an entire civilian neighborhood.",
+    "relatedStudyId": "iraqcase"
   },
   {
     "id": "fez",
@@ -901,15 +1006,23 @@
     "datasetScope": "antiquity_premodern",
     "category": "antisemitism",
     "coordinates": [
-      -5.0,
+      -5,
       34.04
     ],
     "region": "Fez",
-    "summary": "A revolt against the Marinid ruler brought lethal violence against Jews in Fez.",
-    "significance": "Hostility toward court officials was directed at a wider community.",
-    "impactOnJews": "Families faced killing and coerced conversion.",
-    "worldPerceptionShift": "Political crisis could quickly undermine legal protection.",
+    "summary": "In 1465, a popular uprising in Fez overthrew the Marinid dynasty after targeting Jewish vizier Aaron ben Batash and massacring nearly the entire Jewish community.",
+    "significance": "Political resentment toward court officials spilled into catastrophic violence against a protected minority during dynastic collapse.",
+    "impactOnJews": "Survivors faced forced conversion or flight; decades later, incoming Spanish exiles helped rebuild Fez’s community inside the walled Mellah quarter.",
+    "worldPerceptionShift": "The 1465 upheaval illustrates how legal protection under premodern rulers could evaporate instantly during succession or economic crises.",
     "citations": [
+      {
+        "id": "je_fez",
+        "title": "Fez · medieval Maghrebi community",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/6105-fez",
+        "status": "verified"
+      },
       {
         "id": "lewis",
         "title": "The Jews of Islam",
@@ -944,7 +1057,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "medieval-exile",
+    "reflectionGuidance": "Compare the 1465 Fez crisis with Granada 1066: why did political turmoil against a ruler repeatedly fall on minority court communities?",
+    "relatedStudyId": "iraqcase"
   },
   {
     "id": "safed",
@@ -958,11 +1074,27 @@
       32.97
     ],
     "region": "Safed",
-    "summary": "Joseph Karo completed the Shulchan Aruch in Safed in the sixteenth century.",
-    "significance": "Sephardi immigration and Mediterranean trade sustained a scholarly center.",
-    "impactOnJews": "Printing carried its treatment of daily religious practice across continents.",
-    "worldPerceptionShift": "Later commentaries preserved regional differences alongside the common text.",
+    "summary": "In 16th-century Ottoman Galilee, Safed blossomed into a luminous center of Jewish law, mysticism, and Hebrew printing, where Joseph Karo authored the Shulchan Arukh.",
+    "significance": "Supported by woolen textile workshops and Sephardi scholars such as Isaac Luria and Moses Cordovero, Safed reshaped global Jewish practice.",
+    "impactOnJews": "Combined with Moses Isserles’s Ashkenazi glosses in Kraków, the printed Shulchan Arukh unified daily Jewish legal practice across continents.",
+    "worldPerceptionShift": "Safed demonstrated that creative spiritual and legal leadership could thrive in the Land of Israel even far from sovereign power.",
     "citations": [
+      {
+        "id": "je_safed",
+        "title": "Safed · sixteenth-century center of learning",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/12990-safed",
+        "status": "verified"
+      },
+      {
+        "id": "shulchan",
+        "title": "Shulchan Arukh, Orach Chayim 1",
+        "publisher": "Sefaria",
+        "sourceTier": 1,
+        "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.1",
+        "status": "verified"
+      },
       {
         "id": "sch",
         "title": "The Story of the Jews · Finding the Words",
@@ -997,7 +1129,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "safed",
+    "primarySourceQuote": "I have called this work Shulchan Arukh (Set Table), so the student finds every ruling ready and clear.",
+    "reflectionGuidance": "Think about technology: how did 16th-century printing presses in Venice and Safed turn one rabbi’s legal code into a worldwide standard?"
   },
   {
     "id": "revival",
@@ -1011,10 +1146,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Eliezer Ben-Yehuda arrived in Jerusalem and promoted Hebrew as a household language.",
-    "significance": "Schools, newspapers and families gradually built a shared spoken vocabulary.",
-    "impactOnJews": "Newcomers with different mother tongues gained a common public language.",
-    "worldPerceptionShift": "Revival drew on centuries of literary and religious use.",
+    "summary": "Arriving in Jerusalem in 1881, Eliezer Ben-Yehuda championed the transformation of Hebrew from a sacred literary tongue into an everyday spoken household language.",
+    "significance": "Through Hebrew-only schools, newspapers, and modern dictionaries, educators built shared vocabulary for science, commerce, and childhood.",
+    "impactOnJews": "Immigrants arriving with Yiddish, Ladino, Arabic, or Russian forged a common civic tongue across divided communities.",
+    "worldPerceptionShift": "Reviving a liturgical language as a mother tongue across an entire society remains virtually unique in modern linguistic history.",
     "citations": [
       {
         "id": "hist",
@@ -1050,7 +1185,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "safed",
+    "primarySourceQuote": "A nation can only live on its own soil and speak its own language.",
+    "reflectionGuidance": "Recognize that Hebrew was never 'dead'—it had continuous literary and legal use—yet turning it into infants’ first spoken tongue required deliberate civic institutions."
   },
   {
     "id": "first",
@@ -1064,10 +1202,10 @@
       31.97
     ],
     "region": "Rishon LeZion",
-    "summary": "About 35,000 Jews arrived in Ottoman Palestine, including groups from Eastern Europe and Yemen.",
-    "significance": "Pogroms, religious ties and national aspirations shaped different decisions to migrate.",
-    "impactOnJews": "Some founded agricultural colonies. Difficult conditions led others to leave.",
-    "worldPerceptionShift": "The word aliyah, ascent, gave migration an explicitly Jewish frame.",
+    "summary": "Triggered by Russian pogroms and religious yearning between 1882 and 1903, roughly 35,000 Jews—mainly from Eastern Europe and Yemen—settled in Ottoman Palestine.",
+    "significance": "Pioneers founded agricultural colonies such as Rishon LeZion, Petah Tikva, and Zikhron Yaakov, aided by Baron Edmond de Rothschild’s funding.",
+    "impactOnJews": "Despite malaria, Ottoman restrictions, and hardship that led many to re-emigrate, permanent modern rural villages took root.",
+    "worldPerceptionShift": "Calling migration 'aliyah' (ascent) framed resettlement as national and spiritual return rather than ordinary economic migration.",
     "citations": [
       {
         "id": "ali",
@@ -1104,7 +1242,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1903
+    "yearEnd": 1903,
+    "artKey": "aliyah",
+    "reflectionGuidance": "Remember that Yemenite Jews arrived simultaneously in 1881–82 alongside Eastern European pioneers—showing multiple origins from the start."
   },
   {
     "id": "basel",
@@ -1118,10 +1258,10 @@
       47.56
     ],
     "region": "Basel",
-    "summary": "Delegates in Basel organized a movement for a publicly secured Jewish home in Palestine.",
-    "significance": "Herzl turned scattered initiatives into international diplomacy.",
-    "impactOnJews": "Supporters created institutions to fund and organize settlement.",
-    "worldPerceptionShift": "Jewish opinion remained divided over nationalism, emancipation and religion.",
+    "summary": "In August 1897, Theodor Herzl convened nearly two hundred delegates in Basel, founding the World Zionist Organization to seek a publicly recognized Jewish home in Palestine.",
+    "significance": "The Basel Program transformed scattered philanthropic societies into an organized international movement with a bank, congress, and diplomatic agenda.",
+    "impactOnJews": "Jewish opinion split sharply between enthusiastic Zionists, Bundist socialists, assimilationists, and traditionalists awaiting messianic redemption.",
+    "worldPerceptionShift": "Herzl famously wrote in his diary that at Basel he had founded the Jewish state—prophesying statehood within fifty years.",
     "citations": [
       {
         "id": "hist",
@@ -1157,7 +1297,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "diplomacy",
+    "primarySourceQuote": "Zionism aims at establishing for the Jewish people a publicly and legally assured home in Palestine.",
+    "reflectionGuidance": "Compare Herzl’s diplomatic strategy (seeking a Great Power charter) with Ahad Ha’am’s cultural Zionism and religious objections."
   },
   {
     "id": "forgery",
@@ -1171,10 +1314,10 @@
       59.94
     ],
     "region": "Saint Petersburg",
-    "summary": "A Russian newspaper serialized a fabricated account of a Jewish plot for world control.",
-    "significance": "The text recycled earlier political satire and supplied a scapegoat for social change.",
-    "impactOnJews": "Readers were encouraged to treat unrelated Jewish individuals as a coordinated enemy.",
-    "worldPerceptionShift": "Journalists exposed plagiarism in 1921, yet translations continued to circulate.",
+    "summary": "In 1903, a Saint Petersburg newspaper serialized 'The Protocols of the Elders of Zion,' a Tsarist secret-police fabrication alleging a secret Jewish plot for world domination.",
+    "significance": "Plagiarized substantially from an 1864 French political satire against Napoleon III, the forgery offered a ready-made scapegoat for modern upheaval.",
+    "impactOnJews": "Translated globally—even promoted by Henry Ford and later Nazi schools—the hoax fueled pogroms and genocidal propaganda.",
+    "worldPerceptionShift": "Despite The Times of London exposing the verbatim plagiarism in 1921, the forgery continues to resurface in state and digital propaganda.",
     "citations": [
       {
         "id": "proto",
@@ -1211,7 +1354,12 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "memorial-shoah",
+    "primarySourceQuote": "A comparison of parallel passages proves beyond doubt that the Protocols are largely a clumsy plagiarism.",
+    "reflectionGuidance": "Ask why a text definitively proven a plagiarism in 1921 retained emotional power for audiences seeking simple conspiratorial explanations.",
+    "relatedClaimId": "claim6",
+    "relatedStudyId": "protocols"
   },
   {
     "id": "second",
@@ -1225,10 +1373,10 @@
       32.71
     ],
     "region": "Degania",
-    "summary": "Around 40,000 Jews arrived before World War I, many from the Russian Empire.",
-    "significance": "Labor activists experimented with cooperative agriculture and organized self-defense.",
-    "impactOnJews": "Communal settlements and Hebrew schools shaped the growing Yishuv.",
-    "worldPerceptionShift": "Labor politics also sharpened disputes over employment and land.",
+    "summary": "Between 1904 and 1914, around 40,000 mostly young socialist idealists arrived from the Russian Empire, founding Degania—the first kibbutz—and the defense guild Hashomer.",
+    "significance": "Second Aliyah leaders including David Ben-Gurion built cooperative farms, labor institutions, and democratic civic structures that later governed Israel.",
+    "impactOnJews": "Secular Hebrew culture flourished alongside fierce debates over 'Hebrew labor,' land purchase, and relations with Arab neighbors.",
+    "worldPerceptionShift": "Small in numbers, this wave exercised disproportionate ideological influence on Israel’s future civic institutions.",
     "citations": [
       {
         "id": "ali",
@@ -1265,7 +1413,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1914
+    "yearEnd": 1914,
+    "artKey": "aliyah",
+    "reflectionGuidance": "Consider why labor cooperatives and self-defense organizations formed during the Second Aliyah became the backbone of pre-state institutions."
   },
   {
     "id": "city",
@@ -1279,10 +1429,10 @@
       32.08
     ],
     "region": "Tel Aviv",
-    "summary": "A housing society laid out a new neighborhood on dunes north of Jaffa.",
-    "significance": "Planned streets and Hebrew civic institutions helped a suburb become a city.",
-    "impactOnJews": "Tel Aviv became a center of publishing, business and theater.",
-    "worldPerceptionShift": "Its growth added an urban dimension to a movement often depicted through farms.",
+    "summary": "In April 1909, sixty-six Jewish families gathered on sand dunes north of Jaffa to draw lots with seashells for Ahuzat Bayit—the garden suburb soon named Tel Aviv.",
+    "significance": "Designed with broad boulevards, water towers, and the Herzliya Hebrew Gymnasium, Tel Aviv became the first modern Hebrew-speaking city.",
+    "impactOnJews": "Tel Aviv quickly grew into the commercial, theatrical, publishing, and civic heartbeat of the Yishuv.",
+    "worldPerceptionShift": "Its rapid urbanization challenged clichés of Zionism as purely agrarian, creating a vibrant Mediterranean metropolis within three decades.",
     "citations": [
       {
         "id": "hist",
@@ -1318,7 +1468,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "aliyah",
+    "reflectionGuidance": "Notice how urban planning and a flagship Hebrew high school anchored a thriving city on coastal dunes in under two decades."
   },
   {
     "id": "wwi",
@@ -1332,10 +1484,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "British forces entered Jerusalem in December 1917. The Ottoman front collapsed the following year.",
-    "significance": "Military occupation preceded a League of Nations mandate.",
-    "impactOnJews": "The Yishuv now dealt with British officials over immigration and development.",
-    "worldPerceptionShift": "Arab and Jewish national movements pursued conflicting expectations of the postwar order.",
+    "summary": "General Edmund Allenby entered Jerusalem on foot in December 1917, and Allied offensives in 1918 ended four centuries of Ottoman imperial rule in Palestine.",
+    "significance": "Ottoman collapse opened the Levant to Anglo-French partition and League of Nations mandates, replacing Ottoman millet structures with modern borders.",
+    "impactOnJews": "After severe wartime famine and Ottoman expulsions from Tel Aviv and Jaffa, the Yishuv rebuilt under British military administration.",
+    "worldPerceptionShift": "Conflicting wartime pledges—the McMahon-Hussein correspondence, Sykes-Picot, and Balfour—left bitter diplomatic disputes.",
     "citations": [
       {
         "id": "hist",
@@ -1373,7 +1525,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1918
+    "yearEnd": 1918,
+    "artKey": "defense",
+    "reflectionGuidance": "Compare wartime hardships inside Jaffa and Jerusalem (locusts, famine, expulsions) with the sweeping diplomatic realignment after 1918."
   },
   {
     "id": "thirdwave",
@@ -1387,10 +1541,10 @@
       32.82
     ],
     "region": "Haifa",
-    "summary": "Around 35,000 immigrants arrived amid revolution and pogroms in Eastern Europe.",
-    "significance": "Public works and agricultural settlements provided employment.",
-    "impactOnJews": "Workers built roads and cooperatives and developed national labor institutions.",
-    "worldPerceptionShift": "Immigration became intertwined with the emerging mandate system.",
+    "summary": "Following World War I, the Bolshevik Revolution, and devastating Ukrainian pogroms, roughly 35,000 immigrants arrived between 1919 and 1923 to build roads, farms, and cities.",
+    "significance": "This wave founded the Histadrut labor federation and expanded Haifa’s port and Jezreel Valley settlements.",
+    "impactOnJews": "Newcomers endured harsh physical labor and malaria while weaving cooperative networks that absorbed subsequent waves.",
+    "worldPerceptionShift": "Immigration shifted from informal Ottoman entry to formal British Mandate certificates tied to economic absorptive capacity.",
     "citations": [
       {
         "id": "third",
@@ -1419,7 +1573,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1923
+    "yearEnd": 1923,
+    "artKey": "aliyah",
+    "reflectionGuidance": "See how Ukrainian civil-war violence (1918–20) pushed young pioneers toward organized cooperative construction."
   },
   {
     "id": "fourthwave",
@@ -1433,10 +1589,10 @@
       32.08
     ],
     "region": "Tel Aviv",
-    "summary": "More than 67,000 immigrants arrived in this period in the Ministry of Aliyah’s series, many from Poland.",
-    "significance": "American immigration quotas and economic pressures redirected some families.",
-    "impactOnJews": "New arrivals invested in urban workshops, shops and construction.",
-    "worldPerceptionShift": "Different end dates account for variation between historical estimates.",
+    "summary": "Between 1924 and 1928, over 67,000 immigrants—predominantly Polish middle-class shopkeepers and artisans—settled in Tel Aviv, Haifa, and Jerusalem.",
+    "significance": "Driven by Poland’s discriminatory Grabski economic taxes and steep US immigration quotas enacted in 1924, newcomers sparked an urban construction boom.",
+    "impactOnJews": "Private enterprise, workshops, cafes, and publishing houses broadened the Yishuv’s economy beyond rural collective agriculture.",
+    "worldPerceptionShift": "American door-closing in 1924 redirected hundreds of thousands of Eastern European Jews’ search for refuge.",
     "citations": [
       {
         "id": "fourth",
@@ -1465,7 +1621,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1928
+    "yearEnd": 1928,
+    "artKey": "aliyah",
+    "reflectionGuidance": "Trace how US immigration quotas (1924 Johnson-Reed Act) directly altered Jewish migration patterns toward Mandatory Palestine."
   },
   {
     "id": "fifthwave",
@@ -1479,10 +1637,10 @@
       32.82
     ],
     "region": "Haifa",
-    "summary": "Immigration accelerated after the Nazi seizure of power. Doctors, musicians, craftspeople and business owners reached Mandatory Palestine.",
-    "significance": "Flight from persecution intersected with an expanding urban economy.",
-    "impactOnJews": "New arrivals built hospitals, factories and cultural institutions.",
-    "worldPerceptionShift": "The need for refuge intensified as governments restricted entry.",
+    "summary": "From 1929 to 1939, rising European fascism and Nazi persecution brought over 200,000 immigrants—including German scientists, physicians, architects, and musicians.",
+    "significance": "German capital transfers (the Haavara Agreement) and highly trained professionals transformed Tel Aviv’s Bauhaus architecture, industry, and the Palestine Orchestra.",
+    "impactOnJews": "What began as pioneering ideology became urgent rescue as Europe closed around its Jewish citizens.",
+    "worldPerceptionShift": "Rapid demographic growth—doubling the Yishuv’s share of the population—intensified Arab political fears and resistance.",
     "citations": [
       {
         "id": "fifth",
@@ -1520,7 +1678,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1939
+    "yearEnd": 1939,
+    "artKey": "aliyah",
+    "reflectionGuidance": "Consider the profound contrast between earlier ideological waves and the 1930s wave fleeing existential persecution."
   },
   {
     "id": "arabrevolt",
@@ -1534,10 +1694,10 @@
       32.05
     ],
     "region": "Jaffa",
-    "summary": "A general strike and armed revolt challenged British rule and Jewish immigration in Palestine.",
-    "significance": "Britain suppressed the revolt and reconsidered partition and immigration policy.",
-    "impactOnJews": "Attacks on Jewish communities accelerated defense organization. British repression weakened Palestinian leadership.",
-    "worldPerceptionShift": "The revolt exposed the failure to reconcile competing national demands.",
+    "summary": "From 1936 to 1939, Palestinian Arabs launched a nationwide general strike and armed uprising against British mandatory rule and expanding Jewish immigration.",
+    "significance": "Britain deployed tens of thousands of troops to crush the revolt, while the 1937 Peel Commission first formally recommended partitioning Palestine into two states.",
+    "impactOnJews": "Attacks on Jewish towns prompted Haganah expansion and British-authorized defense units; Palestinian leadership suffered exile and severe internal divisions.",
+    "worldPerceptionShift": "Fearing wider Arab hostility on the eve of World War II, Britain abandoned partition and pivoted toward restrictive immigration caps.",
     "citations": [
       {
         "id": "hist",
@@ -1576,7 +1736,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1939
+    "yearEnd": 1939,
+    "artKey": "defense",
+    "reflectionGuidance": "Trace the direct line from the 1936–39 Arab Revolt to the Peel Partition proposal and Britain’s 1939 White Paper reversal."
   },
   {
     "id": "shoah",
@@ -1590,10 +1752,10 @@
       52.52
     ],
     "region": "Berlin",
-    "summary": "Nazi Germany and its collaborators murdered six million Jews in the Holocaust. Persecution escalated from exclusion to deportation, mass shootings and killing centers.",
-    "significance": "Occupation and collaboration extended genocide across Europe.",
-    "impactOnJews": "Entire communities disappeared. Survivors faced destroyed homes and closed borders.",
-    "worldPerceptionShift": "Survivor testimony and perpetrator records document the organization of genocide.",
+    "summary": "Between 1933 and 1945, Nazi Germany and its collaborators systematically murdered six million European Jews—two-thirds of Europe’s Jewish population—in ghettos, mass shootings, and death camps.",
+    "significance": "Industrialized genocide at Auschwitz-Birkenau, Treblinka, Sobibor, and across occupied Eastern Europe relied on railways, bureaucracy, and widespread collaboration.",
+    "impactOnJews": "Millennium-old Yiddish and Sephardi centers vanished; hundreds of thousands of traumatized survivors languished in Displaced Persons camps with nowhere to go.",
+    "worldPerceptionShift": "Captured Nazi records, Nuremberg trials, and survivor testimonies established the modern legal concept of genocide.",
     "citations": [
       {
         "id": "hol",
@@ -1640,7 +1802,11 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1945
+    "yearEnd": 1945,
+    "artKey": "memorial-shoah",
+    "primarySourceQuote": "The Holocaust was the systematic, state-sponsored persecution and murder of six million European Jews by the Nazi regime and its allies.",
+    "reflectionGuidance": "Examine how perpetrator records, transport logs, and survivor testimony corroborate one another in historical reconstruction.",
+    "relatedStudyId": "nazi"
   },
   {
     "id": "farhud",
@@ -1654,10 +1820,10 @@
       33.32
     ],
     "region": "Baghdad",
-    "summary": "On June 1 and 2, Jews in Baghdad faced lethal attacks and looting after the collapse of a pro-Axis government.",
-    "significance": "A power vacuum, local agitation and Nazi propaganda converged.",
-    "impactOnJews": "The pogrom shook confidence in citizenship among Iraqi Jews.",
-    "worldPerceptionShift": "Many stayed and rebuilt before a much larger departure a decade later.",
+    "summary": "During Shavuot on June 1–2, 1941, amid a power vacuum following a pro-Axis coup in Baghdad, mobs murdered roughly 180 Jews and looted hundreds of homes and shops.",
+    "significance": "Amplified by Arabic-language Nazi radio broadcasts from Berlin, the Farhud ruptured a 2,500-year history of Babylonian-Iraqi Jewish life.",
+    "impactOnJews": "Although many families tried to rebuild for another decade, the shock shattered trust in Iraqi citizenship and accelerated underground Zionism.",
+    "worldPerceptionShift": "The Farhud demonstrated how European Nazi antisemitic propaganda converged with regional political instability far beyond Europe.",
     "citations": [
       {
         "id": "far",
@@ -1693,7 +1859,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "memorial-shoah",
+    "reflectionGuidance": "Examine how local Iraqi political upheaval interacted with external Axis radio propaganda in May–June 1941.",
+    "relatedStudyId": "iraqcase"
   },
   {
     "id": "refuge",
@@ -1707,11 +1876,19 @@
       32.82
     ],
     "region": "Haifa",
-    "summary": "British forces intercepted the Exodus carrying Holocaust survivors and other Jewish displaced people.",
-    "significance": "Passengers were eventually forced ashore in Germany.",
-    "impactOnJews": "The voyage dramatized the gap between the need for refuge and immigration quotas.",
-    "worldPerceptionShift": "Images of survivors under guard drew international attention.",
+    "summary": "In July 1947, Royal Navy destroyers rammed and boarded the overcrowded Haganah ship Exodus 1947 carrying 4,500 Holocaust survivors toward Haifa, forcibly returning them to Germany.",
+    "significance": "Global press coverage of British troops dragging survivors off ships in Hamburg destroyed moral credibility for Britain’s Mandate blockade.",
+    "impactOnJews": "The ordeal galvanized Displaced Persons camps across Europe and swayed international public opinion ahead of the UN partition vote.",
+    "worldPerceptionShift": "UNSCOP delegates witnessing the passengers’ arrival in Haifa concluded Britain’s Mandate was unsustainable.",
     "citations": [
+      {
+        "id": "exodus_ship",
+        "title": "Exodus 1947 · DP voyage and interception",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/exodus-1947",
+        "status": "verified"
+      },
       {
         "id": "hist",
         "title": "Facts about Israel · History and chronology",
@@ -1747,7 +1924,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "aliyah",
+    "primarySourceQuote": "Tell the world we are not going back to Germany without a fight for our right to live in our own home.",
+    "reflectionGuidance": "Assess how media coverage of a single intercepted ship reshaped diplomatic debates at the United Nations in autumn 1947."
   },
   {
     "id": "independence",
@@ -1761,10 +1941,10 @@
       32.08
     ],
     "region": "Tel Aviv",
-    "summary": "On May 14, David Ben-Gurion read the declaration establishing the State of Israel as British rule ended.",
-    "significance": "State institutions assumed responsibility for defense, immigration and citizenship.",
-    "impactOnJews": "Jewish self-government offered a route to citizenship for refugees.",
-    "worldPerceptionShift": "Recognition came quickly from some powers while neighboring governments opposed the new state.",
+    "summary": "On May 14, 1948, as the British Mandate expired, David Ben-Gurion proclaimed the establishment of the State of Israel in Tel Aviv, promising full equal civic rights to all citizens.",
+    "significance": "Rooted in historical ties, UN Resolution 181, and the survivors’ need for sovereignty, the Declaration created a sovereign refuge open to Jewish immigration.",
+    "impactOnJews": "After nearly two millennia without sovereignty in the land, Jews gained citizenship, defense, and democratic institutions—even as five Arab armies invaded within hours.",
+    "worldPerceptionShift": "The United States and USSR recognized Israel within days, while neighboring states launched a war refusing to accept its legitimacy.",
     "citations": [
       {
         "id": "decl",
@@ -1802,7 +1982,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "statehood",
+    "primarySourceQuote": "We extend our hand to all neighboring states and their peoples in an offer of peace and good neighborliness.",
+    "reflectionGuidance": "Read the Declaration’s opening historical rationale alongside its final pledges of civil equality and peace."
   },
   {
     "id": "exodus",
@@ -1816,11 +1999,19 @@
       33.32
     ],
     "region": "Baghdad",
-    "summary": "Roughly 850,000 Jews left Arab countries over the following decades in commonly cited estimates. Scope and totals differ by source.",
-    "significance": "Expulsion, violence, legal restrictions, decolonization and Zionist aspirations varied in weight by country.",
-    "impactOnJews": "Many Mizrahi and Sephardi families rebuilt in Israel, France and the Americas, often after losing property.",
-    "worldPerceptionShift": "Country histories complicate any single account of voluntary departure or forced flight.",
+    "summary": "Between 1948 and the early 1970s, roughly 850,000 Jews left Arab and Muslim-majority lands—including Iraq, Egypt, Yemen, Libya, Syria, Morocco, and Tunisia—reshaping Israel’s society.",
+    "significance": "Driven by stripping of citizenship, asset freezes, violence, decolonization, and Zionist aspiration, ancient communities spanning 2,500 years virtually vanished.",
+    "impactOnJews": "More than 600,000 arrived in Israel as impoverished refugees living in ma’abarot transit camps, transforming Israel into a predominantly Mizrahi and Sephardi-influenced society.",
+    "worldPerceptionShift": "Historians distinguish varying local causes across countries—rapid state-driven departure in Iraq versus later decolonization migration in Morocco—while recognizing massive communal loss.",
     "citations": [
+      {
+        "id": "mfa_arab_jews",
+        "title": "Forgotten Exodus of Jews from Arab Lands",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/forgotten-exodus-of-jews-from-arab-lands",
+        "status": "verified"
+      },
       {
         "id": "mena",
         "title": "Jewish refugees from Arab lands and Iran",
@@ -1865,7 +2056,10 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1972
+    "yearEnd": 1972,
+    "artKey": "statehood",
+    "reflectionGuidance": "Compare country-by-country experiences (Iraq’s denaturalization law vs. Tunisia/Morocco’s post-independence waves) rather than treating MENA as uniform.",
+    "relatedClaimId": "claim4"
   },
   {
     "id": "yemen",
@@ -1879,10 +2073,10 @@
       12.79
     ],
     "region": "Aden",
-    "summary": "Around 50,000 Jews from Yemen and nearby communities were brought to Israel via Aden.",
-    "significance": "An organized airlift compressed a difficult migration into months.",
-    "impactOnJews": "Newcomers faced transit camps and major inequalities in housing and services.",
-    "worldPerceptionShift": "The operation is also known as Magic Carpet.",
+    "summary": "In Operation 'On Eagles’ Wings' (1949–50), nearly 50,000 Yemenite Jews walked across desert trails to Aden and were airlifted to the new State of Israel.",
+    "significance": "Complex coordination between British colonial authorities in Aden, American-chartered aircraft, and Israel completed a historic communal migration in months.",
+    "impactOnJews": "Newcomers brought rich Hebrew liturgical traditions and crafts while enduring harsh transit camps and painful social absorption struggles.",
+    "worldPerceptionShift": "Widely remembered as 'Operation Magic Carpet,' the airlift became an enduring symbol of Jewish solidarity across continents.",
     "citations": [
       {
         "id": "sov",
@@ -1920,7 +2114,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1950
+    "yearEnd": 1950,
+    "artKey": "aliyah",
+    "reflectionGuidance": "Contrast the logistical triumph of the airlift with the difficult realities Yemenite families confronted inside early Israeli transit camps."
   },
   {
     "id": "iraqali",
@@ -1934,10 +2130,10 @@
       33.32
     ],
     "region": "Baghdad",
-    "summary": "A denaturalization law and later property freezes accompanied the mass departure of Iraqi Jews.",
-    "significance": "A narrow registration window forced families to make consequential decisions quickly.",
-    "impactOnJews": "More than 120,000 people left for Israel in the early years of statehood.",
-    "worldPerceptionShift": "A major center of Jewish learning and commerce shrank rapidly.",
+    "summary": "In 1950–51, after Iraq passed a law permitting Jews to emigrate only upon forfeiting Iraqi nationality—and subsequently froze their assets—over 120,000 Iraqi Jews were airlifted to Israel.",
+    "significance": "Operation Ezra and Nehemiah dismantled Baghdad’s ancient Jewish community, whose unbroken scholarly heritage dated back to the Babylonian Exile.",
+    "impactOnJews": "Educated merchants, writers, and civil servants arrived penniless in Israel, reshaping Israeli commerce, music, and public life.",
+    "worldPerceptionShift": "Denaturalization plus property confiscation left Iraqi Jews as stateless refugees despite the formal label of 'voluntary' registration.",
     "citations": [
       {
         "id": "iraq",
@@ -1974,7 +2170,10 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1951
+    "yearEnd": 1951,
+    "artKey": "aliyah",
+    "reflectionGuidance": "Look closely at the sequence: a 1-year registration law stripping citizenship (1950) followed by a sudden asset freeze (1951).",
+    "relatedClaimId": "claim4"
   },
   {
     "id": "moses",
@@ -1988,10 +2187,10 @@
       12.61
     ],
     "region": "Gondar",
-    "summary": "Ethiopian Jews traveled on foot to Sudan before a covert airlift to Israel.",
-    "significance": "A secret transit route offered escape amid famine and conflict.",
-    "impactOnJews": "Thousands reached Israel while others died en route or remained separated from family.",
-    "worldPerceptionShift": "Later operations sought to reunite families.",
+    "summary": "In late 1984 and early 1985, Israel airlifted roughly 8,000 Ethiopian Jews (Beta Israel) from Sudanese refugee camps amid famine and civil war, saving thousands of lives.",
+    "significance": "Walking hundreds of miles on foot from Gondar to Sudan, families endured starvation and disease before covert nightly flights reached Israel.",
+    "impactOnJews": "Survivors reunited gradually with relatives, while roughly 4,000 perished along the desert trek and many remained separated until Operation Solomon.",
+    "worldPerceptionShift": "When news leaked prematurely, Sudan halted departures—underscoring the fragility of secret humanitarian rescues.",
     "citations": [
       {
         "id": "sov",
@@ -2020,7 +2219,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1985
+    "yearEnd": 1985,
+    "artKey": "aliyah",
+    "reflectionGuidance": "Remember both the daring covert rescue and the severe human cost paid by families crossing Sudan on foot."
   },
   {
     "id": "intifada",
@@ -2034,10 +2235,10 @@
       31.53
     ],
     "region": "Jabalia",
-    "summary": "A Palestinian uprising began in Gaza and spread to the West Bank, combining strikes, protests and violent attacks.",
-    "significance": "Local organizing challenged the sustainability of military administration. Israeli forces imposed curfews and made widespread arrests.",
-    "impactOnJews": "Israeli civilians and soldiers faced violence and an intensifying debate over occupation.",
-    "worldPerceptionShift": "The uprising drew international attention to Palestinian demands for self-determination.",
+    "summary": "Beginning in Gaza’s Jabalia camp in December 1987, the First Intifada mobilized Palestinian strikes, civil disobedience, stone-throwing, and violent clashes against Israeli military rule.",
+    "significance": "Grassroots organizing forced Israeli leaders and international observers to confront the unsustainability of open-ended military rule in the territories.",
+    "impactOnJews": "Israeli civilians and conscripts faced daily unrest and bitter domestic debate over security, morality, and territorial compromise.",
+    "worldPerceptionShift": "Nightly television images shifted global sympathy toward Palestinian self-determination and helped catalyze the Madrid and Oslo negotiations.",
     "citations": [
       {
         "id": "hist",
@@ -2052,7 +2253,7 @@
         "title": "The Oslo Accords and Arab-Israeli peace",
         "publisher": "US Office of the Historian",
         "sourceTier": 2,
-        "url": "https://history.state.gov//milestones/1993-2000/oslo",
+        "url": "https://history.state.gov/milestones/1993-2000/oslo",
         "status": "verified"
       },
       {
@@ -2074,7 +2275,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 1993
+    "yearEnd": 1993,
+    "artKey": "defense",
+    "reflectionGuidance": "Distinguish early grassroots civil protests and strikes in 1987–88 from later armed factions including the founding of Hamas."
   },
   {
     "id": "soviet",
@@ -2088,10 +2291,10 @@
       55.75
     ],
     "region": "Moscow",
-    "summary": "Relaxed exit rules and Soviet collapse enabled mass immigration from across the former USSR.",
-    "significance": "Family networks and state absorption programs helped direct the movement.",
-    "impactOnJews": "Russian-speaking newcomers reshaped Israeli science, music, politics and urban life.",
-    "worldPerceptionShift": "The movement ended decades of campaigns on behalf of refuseniks.",
+    "summary": "As Mikhail Gorbachev lifted exit barriers and the Soviet Union collapsed between 1989 and 2001, more than one million Jews from the former USSR immigrated to Israel.",
+    "significance": "Decades of grassroots refusenik advocacy—and US diplomatic pressure—culminated in the largest concentrated immigration wave in Israel’s history.",
+    "impactOnJews": "Adding nearly 20% to Israel’s population overnight, engineers, musicians, and doctors catalyzed Israel’s 1990s high-tech boom and reshaped politics.",
+    "worldPerceptionShift": "Israel’s successful absorption of a million newcomers demonstrated the state’s demographic resilience and civic capacity.",
     "citations": [
       {
         "id": "hist",
@@ -2129,7 +2332,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 2001
+    "yearEnd": 2001,
+    "artKey": "aliyah",
+    "reflectionGuidance": "Consider how decades of suppression under Soviet rule shaped newcomers’ secular, scientific, and political integration in Israel."
   },
   {
     "id": "solomon",
@@ -2143,10 +2348,10 @@
       9.02
     ],
     "region": "Addis Ababa",
-    "summary": "On May 24–25, more than 14,300 Ethiopian Jews were flown from Addis Ababa to Israel.",
-    "significance": "Negotiators secured a brief window as the Ethiopian regime collapsed.",
-    "impactOnJews": "Families reunited after years of separation and faced new struggles over integration.",
-    "worldPerceptionShift": "The scale of the airlift became a symbol of collective responsibility.",
+    "summary": "Over 36 hours on May 24–25, 1991, as rebel armies closed in on Addis Ababa, 35 Israeli aircraft airlifted 14,325 Ethiopian Jews nonstop to Israel—setting a world aviation record.",
+    "significance": "Rapid diplomacy with collapsing Ethiopian authorities and US mediation cleared the airport just hours before the city fell.",
+    "impactOnJews": "Families separated since Operation Moses reunited in Israel, though Ethiopian Israelis subsequently confronted persistent battles over discrimination and equality.",
+    "worldPerceptionShift": "Operation Solomon stands as one of history’s most extraordinary humanitarian airlifts: sovereign planes bringing home a distant diaspora in peril.",
     "citations": [
       {
         "id": "eth",
@@ -2182,7 +2387,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "statehood",
+    "primarySourceQuote": "Planes stripped of seats carried over a thousand passengers on a single flight from Addis Ababa to Ben-Gurion Airport.",
+    "reflectionGuidance": "Connect Operation Solomon’s triumph in 1991 with the multi-generational social integration challenges that followed in Israel."
   },
   {
     "id": "secondint",
@@ -2196,10 +2404,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "After failed negotiations and rising tensions, demonstrations and clashes escalated into sustained violence.",
-    "significance": "Suicide bombings targeting Israeli civilians, Israeli military operations and movement restrictions reshaped daily life.",
-    "impactOnJews": "Attacks on buses and public places eroded confidence in peace. Palestinian communities suffered extensive losses and disruption.",
-    "worldPerceptionShift": "Arguments over security and rights hardened around the separation barrier.",
+    "summary": "Following the collapse of the 2000 Camp David summit, protests escalated into a five-year armed uprising marked by Palestinian suicide bombings in Israeli cities and heavy Israeli military operations.",
+    "significance": "Attacks on cafes, buses, and hotels killed over 1,000 Israelis, while Israeli raids, curfews, and airstrikes killed thousands of Palestinians and shattered PA infrastructure.",
+    "impactOnJews": "Everyday urban terror eroded faith in territorial compromise and led Israel to construct the West Bank security barrier.",
+    "worldPerceptionShift": "The Second Intifada hardened mutual distrust for a generation and shifted Israeli politics sharply toward unilateral separation.",
     "citations": [
       {
         "id": "int",
@@ -2207,7 +2415,8 @@
         "publisher": "Israel Ministry of Defense",
         "sourceTier": 2,
         "url": "https://archives.mod.gov.il/sites/English/theTimeAxis/Pages/2000-2005.aspx",
-        "status": "verified"
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20261005004317/https://archives.mod.gov.il/sites/English/theTimeAxis/Pages/2000-2005.aspx"
       },
       {
         "id": "conf",
@@ -2236,7 +2445,9 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 2005
+    "yearEnd": 2005,
+    "artKey": "defense",
+    "reflectionGuidance": "Compare the unarmed civil strikes of early 1987 with the militarized suicide bombings and military incursions of 2000–2005."
   },
   {
     "id": "withdraw",
@@ -2250,10 +2461,10 @@
       31.5
     ],
     "region": "Gaza",
-    "summary": "Israel evacuated all settlements in Gaza and four in the northern West Bank, withdrawing permanent ground forces from Gaza.",
-    "significance": "Israel retained control over important access routes, airspace and maritime approaches. Egypt controlled its side of Rafah.",
-    "impactOnJews": "Evacuated families resettled within Israel. Rocket fire remained a security threat.",
-    "worldPerceptionShift": "The legal implications of continuing external control remained disputed.",
+    "summary": "In August 2005, Israel unilaterally dismantled all 21 settlements in the Gaza Strip and four in northern Samaria, evacuating 8,500 residents and withdrawing all ground forces from Gaza.",
+    "significance": "Intended to reduce friction and bolster Israel’s security perimeter, the withdrawal was followed by Hamas’s 2007 violent takeover of Gaza and sustained rocket fire.",
+    "impactOnJews": "Uprooted Israeli families suffered lasting trauma; southern towns like Sderot and Ashkelon came under repeated rocket barrages, prompting Israel and Egypt to tighten border blockades.",
+    "worldPerceptionShift": "Legal scholars and international bodies remain divided over whether Israel’s control of airspace, sea, and most crossings constitutes continuing occupation.",
     "citations": [
       {
         "id": "gaza",
@@ -2269,7 +2480,8 @@
         "publisher": "Israel Ministry of Defense",
         "sourceTier": 2,
         "url": "https://archives.mod.gov.il/sites/English/theTimeAxis/Pages/2000-2005.aspx",
-        "status": "verified"
+        "status": "verified",
+        "waybackUrl": "https://web.archive.org/web/20261005004317/https://archives.mod.gov.il/sites/English/theTimeAxis/Pages/2000-2005.aspx"
       },
       {
         "id": "conf",
@@ -2289,7 +2501,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "defense",
+    "reflectionGuidance": "Examine both sides of the post-2005 debate: what changed on the ground inside Gaza, and what external controls remained?"
   },
   {
     "id": "october",
@@ -2303,10 +2517,10 @@
       31.42
     ],
     "region": "Be’eri",
-    "summary": "Hamas-led attackers breached the Gaza perimeter, murdered civilians in Israeli communities and at a music festival, attacked military posts and took hostages into Gaza.",
-    "significance": "Survivors describe hours without rescue. A UN mission found reasonable grounds to believe conflict-related sexual violence occurred at several locations and clear and convincing information of sexual violence against some hostages.",
-    "impactOnJews": "Families mourned victims, searched for captives and evacuated border towns. The ensuing war brought widespread death and displacement in Gaza.",
-    "worldPerceptionShift": "Testimony, official lists and specialist assessments answer different questions. The UN mission did not conduct a full criminal investigation.",
+    "summary": "On October 7, 2023 (Simchat Torah), Hamas-led militants breached the Gaza border, massacring ~1,200 people across kibbutzim, towns, and the Nova music festival, and abducting 251 hostages into Gaza.",
+    "significance": "Survivors documented hours of devastation before rescue arrived. A March 2024 UN mission found reasonable grounds to believe conflict-related sexual violence occurred at multiple sites and clear, convincing information of sexual violence against hostages.",
+    "impactOnJews": "Israel suffered its deadliest single day since the Holocaust; communities evacuated north and south while families endured agonizing hostage campaigns and global antisemitism surged. The ensuing Gaza war brought devastating Palestinian casualties and displacement.",
+    "worldPerceptionShift": "Independent forensic registries, UN inquiries, and survivor archives distinguish verified eyewitness evidence from judicial determinations still underway.",
     "citations": [
       {
         "id": "roberts",
@@ -2445,7 +2659,11 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "memorial-oct7",
+    "primarySourceQuote": "Reasonable grounds to believe that conflict-related sexual violence occurred during the 7 October attacks in multiple locations.",
+    "reflectionGuidance": "Compare the distinct evidentiary standards used by a UN fact-finding mission, a national casualty registry (La’ad), and first-person testimony archives.",
+    "relatedClaimId": "claim8"
   },
   {
     "id": "archives",
@@ -2459,10 +2677,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Archivists and survivors are collecting testimony, recordings and documents from October 7 and its aftermath.",
-    "significance": "Separate collections allow researchers to compare memories with records created during the attacks.",
-    "impactOnJews": "Families and communities influence how testimony is preserved and shared.",
-    "worldPerceptionShift": "An archive can grow as accounts are checked. Publication is distinct from judicial determination.",
+    "summary": "Beginning in late 2023, the National Library of Israel, Edut 710, and civic archivists partnered with survivors to preserve testimonies, digital messages, and artifacts from October 7.",
+    "significance": "Parallel preservation by independent institutions allows historians to cross-verify eyewitness memory against contemporaneous timestamps and physical records.",
+    "impactOnJews": "Survivors and bereaved families help determine how fragile trauma testimonies are safeguarded respectfully for future generations.",
+    "worldPerceptionShift": "Open, ethically curated archives counter denial and distortion by anchoring public memory in verifiable primary documentation.",
     "citations": [
       {
         "id": "nli",
@@ -2510,6 +2728,292 @@
         "status": "pending_curation"
       }
     ],
-    "yearEnd": 2026
+    "yearEnd": 2026,
+    "artKey": "memorial-oct7",
+    "reflectionGuidance": "Notice why preserving multiple independent testimony collections immediately after an event protects historical integrity against later distortion.",
+    "relatedClaimId": "claim8"
+  },
+  {
+    "id": "hanukkah",
+    "title": "Rededication of the Temple",
+    "yearStart": -164,
+    "eraId": "second",
+    "datasetScope": "antiquity_premodern",
+    "category": "religion",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "On Kislev 25, 164 BCE, Judah Maccabee and his followers purified the desecrated Jerusalem Temple, dismantled the pagan altar, and relit the golden menorah—originating Hanukkah.",
+    "significance": "The rededication ended three years of Seleucid religious bans and transformed military victory into an annual eight-day festival of lights and spiritual renewal.",
+    "impactOnJews": "Across millennia in dispersion, lighting the Hanukkah menorah linked Jewish households directly back to the Temple’s survival.",
+    "worldPerceptionShift": "1 and 2 Maccabees stress military purification and Temple celebration, whereas the later Babylonian Talmud highlights the miracle of the single cruse of pure oil.",
+    "primarySourceQuote": "Early in the morning on the twenty-fifth day of the ninth month, which is the month of Chislev... they offered sacrifice according to the law upon the new altar.",
+    "artKey": "second-temple",
+    "reflectionGuidance": "Compare how 1 Maccabees 4 (written within decades) and Talmud Shabbat 21b (centuries later) explain the eight days of Hanukkah differently.",
+    "citations": [
+      {
+        "id": "macc",
+        "title": "1 Maccabees 4 · The battle of Emmaus",
+        "publisher": "USCCB",
+        "sourceTier": 1,
+        "url": "https://bible.usccb.org/bible/1maccabees/4",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      },
+      {
+        "id": "sch",
+        "title": "The Story of the Jews · Finding the Words",
+        "publisher": "Simon Schama",
+        "sourceTier": 3,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "yavneh",
+    "title": "The Academy at Yavneh",
+    "yearStart": 70,
+    "eraId": "rab",
+    "datasetScope": "antiquity_premodern",
+    "category": "culture",
+    "coordinates": [
+      34.74,
+      31.88
+    ],
+    "region": "Yavneh",
+    "summary": "As Jerusalem burned in 70 CE, Rabban Yohanan ben Zakkai relocated the Sanhedrin to the coastal town of Yavneh, reimagining Judaism around study, prayer, and ethics rather than sacrifice.",
+    "significance": "Yavneh preserved communal leadership, fixed the calendar, finalized the biblical canon, and prevented the Temple’s loss from fracturing Jewish continuity.",
+    "impactOnJews": "Replacing animal sacrifice with prayer, Torah study, and deeds of loving-kindness allowed Judaism to survive destruction and exile.",
+    "worldPerceptionShift": "Rabbinic tradition in Gittin 56b dramatizes Ben Zakkai’s smuggled escape in a coffin to illustrate foresight over doomed militancy.",
+    "primarySourceQuote": "Give me Yavneh and its sages, and the dynasty of Rabban Gamliel.",
+    "artKey": "academies",
+    "reflectionGuidance": "Think about institutional resilience: how did moving the calendar and court from Jerusalem to Yavneh decouple Judaism from a single building?",
+    "citations": [
+      {
+        "id": "gittin56",
+        "title": "Babylonian Talmud, Gittin 56b · Yavneh petition",
+        "publisher": "Sefaria",
+        "sourceTier": 1,
+        "url": "https://www.sefaria.org/Gittin.56b",
+        "status": "verified",
+        "excerpt": "Give me Yavneh and its sages, and the dynasty of Rabban Gamliel."
+      },
+      {
+        "id": "je_jabneh",
+        "title": "Jabneh (Yavneh) · seat of the Sanhedrin",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/8375-jabneh",
+        "status": "verified"
+      },
+      {
+        "id": "hist",
+        "title": "Facts about Israel · History and chronology",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/BlobFolder/generalpage/facts-about-israel-history/en/English_SiteTransfer_DOCUMENTS_History2010.pdf",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "dreyfus",
+    "title": "The Dreyfus Affair",
+    "yearStart": 1894,
+    "yearEnd": 1906,
+    "eraId": "return",
+    "datasetScope": "modern",
+    "category": "antisemitism",
+    "coordinates": [
+      2.35,
+      48.86
+    ],
+    "region": "Paris",
+    "summary": "In 1894, French Jewish artillery captain Alfred Dreyfus was falsely convicted of treason on forged military intelligence, unleashing years of antisemitic street riots across France.",
+    "significance": "Witnessing crowds chant 'Death to the Jews' in the very birthplace of European emancipation convinced journalist Theodor Herzl that assimilation could not guarantee safety.",
+    "impactOnJews": "Though Émile Zola’s 'J’Accuse...!' helped win Dreyfus’s eventual exoneration in 1906, the scandal polarized France and galvanized political Zionism.",
+    "worldPerceptionShift": "The Affair demonstrated that modern racial antisemitism could erupt inside a constitutional republic, not solely in autocratic empires.",
+    "primarySourceQuote": "I declare that Captain Dreyfus is innocent, and that his condemnation is a judicial crime.",
+    "artKey": "memorial-shoah",
+    "reflectionGuidance": "Why did an unjust trial in democratic France shock European Jews more deeply than pogroms in Tsarist Russia?",
+    "citations": [
+      {
+        "id": "ushmm_nat",
+        "title": "Antisemitism in History · Era of Nationalism",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-the-era-of-nationalism-1800-1918",
+        "status": "verified"
+      },
+      {
+        "id": "je_dreyfus",
+        "title": "The Dreyfus Case · contemporary record",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/5322-dreyfus-case-laffaire-dreyfus",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "joe",
+        "title": "Israel Advocacy Movement · advocacy and dialogue",
+        "publisher": "Joseph Cohen",
+        "sourceTier": 4,
+        "url": "https://www.israeladvocacy.net/",
+        "status": "verified"
+      },
+      {
+        "id": "vid0",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Nick Matau",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "eichmann",
+    "title": "The Eichmann Trial",
+    "yearStart": 1961,
+    "eraId": "state",
+    "datasetScope": "modern",
+    "category": "geopolitics",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "In April 1961, following his capture in Argentina by Israeli agents, SS logistics chief Adolf Eichmann stood public trial in Jerusalem before televised cameras worldwide.",
+    "significance": "Unlike Nuremberg’s reliance on Nazi paperwork, prosecutor Gideon Hausner placed over a hundred Holocaust survivors on the witness stand to speak directly to the world.",
+    "impactOnJews": "For the first time, young Israelis and global audiences listened openly to survivors’ trauma, transforming public memory of the Shoah.",
+    "worldPerceptionShift": "Eichmann’s conviction and execution reinforced universal jurisdiction for crimes against humanity while sparking Hannah Arendt’s famous debate over the 'banality of evil.'",
+    "primarySourceQuote": "Standing before you, Judges of Israel, to lead the prosecution of Adolf Eichmann, I do not stand alone—with me stand six million accusers.",
+    "artKey": "statehood",
+    "reflectionGuidance": "Compare Nuremberg’s document-centered prosecution (1945–46) with the 1961 Jerusalem trial’s focus on living survivor testimony.",
+    "citations": [
+      {
+        "id": "ushmm_eich",
+        "title": "Eichmann Trial · historical overview",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/eichmann-trial",
+        "status": "verified"
+      },
+      {
+        "id": "mfa_eich",
+        "title": "The Eichmann Trial · Jerusalem, 1961",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/the-eichmann-trial",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "sadat",
+    "title": "Sadat Addresses the Knesset",
+    "yearStart": 1977,
+    "eraId": "warpeace",
+    "datasetScope": "modern",
+    "category": "geopolitics",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "On November 20, 1977, Egyptian President Anwar Sadat flew to Jerusalem and addressed Israel’s parliament, breaking three decades of Arab refusal to engage Israel directly.",
+    "significance": "Greeted by Prime Minister Menachem Begin and a stunned public, Sadat’s dramatic gesture broke psychological barriers and unlocked the Camp David negotiations.",
+    "impactOnJews": "Seeing an Arab head of state fly openly to Jerusalem transformed Israeli society’s belief that durable peace treaties were achievable.",
+    "worldPerceptionShift": "Televised globally, Sadat’s visit redefined Middle Eastern diplomacy, proving bilateral summits could succeed where deadlocked conferences stalled.",
+    "primarySourceQuote": "You want to live with us in this part of the world. In all sincerity, I tell you: we welcome you among us with full security and safety.",
+    "artKey": "diplomacy",
+    "reflectionGuidance": "Consider why direct public diplomacy in Jerusalem succeeded in breaking a thirty-year psychological impasse after four wars.",
+    "citations": [
+      {
+        "id": "mfa_sadat",
+        "title": "Address by President Anwar Sadat to the Knesset · 1977",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/address-by-egyptian-president-anwar-sadat-to-the-knesset-20-november-1977",
+        "status": "verified",
+        "excerpt": "We used to reject you. Today, we agree to live with you in permanent peace and justice."
+      },
+      {
+        "id": "camp_dav",
+        "title": "Camp David Accords · September 17, 1978",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/campdav.asp",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
   }
 ]

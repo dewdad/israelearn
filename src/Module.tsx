@@ -1,22 +1,43 @@
 import { useState } from "react";
-import { BookOpen, ChartColumn, Columns2 } from "lucide-react";
+import {
+  BookOpen,
+  ChartColumn,
+  Columns2,
+  Table as TableIcon,
+} from "lucide-react";
 import { studies, claims, trends } from "./catalog";
 import type { Citation } from "./schema";
 import { References, Reflect } from "./Drawer";
-export default function Module({ initial }: { initial: number }) {
+
+export default function Module({
+  initial,
+  initialIndex = 0,
+}: {
+  initial: number;
+  initialIndex?: number;
+}) {
   const [tab, swap] = useState(initial);
-  const [index, pick] = useState(0);
+  const [index, pick] = useState(initialIndex);
   const [matrix, compare] = useState(false);
-  const c = studies[index],
-    q = claims[index],
-    trend = trends[index];
+
+  const safeIdx =
+    tab === 0
+      ? Math.min(index, studies.length - 1)
+      : tab === 1
+        ? Math.min(index, claims.length - 1)
+        : Math.min(index, trends.length - 1);
+
+  const c = studies[safeIdx],
+    q = claims[safeIdx],
+    trend = trends[safeIdx];
   const names = ["Cultural frameworks", "Claim vs. Primary Record", "Trends"];
   const labels =
     tab === 0
-      ? studies.map((c) => c.cultureOrRegime)
+      ? studies.map((s) => s.cultureOrRegime)
       : tab === 1
-        ? claims.map((q) => q.commonClaim)
+        ? claims.map((cl) => cl.commonClaim)
         : trends.map((t) => t.title);
+
   return (
     <>
       <h2>Antisemitism &amp; indoctrination</h2>
@@ -67,7 +88,7 @@ export default function Module({ initial }: { initial: number }) {
             {labels.map((l, i) => (
               <button
                 key={l}
-                aria-pressed={index === i}
+                aria-pressed={safeIdx === i}
                 onClick={() => pick(i)}
               >
                 {l}
@@ -77,7 +98,7 @@ export default function Module({ initial }: { initial: number }) {
           <select
             className="choose"
             aria-label={names[tab]}
-            value={index}
+            value={safeIdx}
             onChange={(e) => pick(+e.target.value)}
           >
             {labels.map((l, i) => (
@@ -86,7 +107,7 @@ export default function Module({ initial }: { initial: number }) {
               </option>
             ))}
           </select>
-          <article key={index + "-" + tab}>
+          <article key={safeIdx + "-" + tab}>
             {tab === 0 ? (
               <>
                 <div className="eyebrow">
@@ -98,7 +119,7 @@ export default function Module({ initial }: { initial: number }) {
                 <p>{c.documentedEvidence}</p>
                 <h3>Modern echoes</h3>
                 <p>{c.modernEcho}</p>
-                <Reflect>
+                <Reflect guidance={c.reflectionGuidance}>
                   What would show that a later author borrowed this idea, beyond
                   a resemblance in wording?
                 </Reflect>
@@ -115,7 +136,7 @@ export default function Module({ initial }: { initial: number }) {
                       .filter((x) => x.excerpt)
                       .map((s) => (
                         <p key={s.id}>
-                          {s.excerpt}
+                          “{s.excerpt}”
                           <small>{s.publisher}</small>
                         </p>
                       ))}
@@ -128,7 +149,7 @@ export default function Module({ initial }: { initial: number }) {
                     ))}
                   </div>
                 </div>
-                <Reflect>
+                <Reflect guidance={q.reflectionGuidance}>
                   What does the record resolve, and which questions still
                   require another source?
                 </Reflect>
@@ -146,10 +167,20 @@ export default function Module({ initial }: { initial: number }) {
     </>
   );
 }
-function Chart({ data }: { data: (typeof trends)[number] }) {
+
+type TrendData = (typeof trends)[number] & {
+  unit?: string;
+  highlights?: string[];
+};
+
+function Chart({ data }: { data: TrendData }) {
   const [series, show] = useState(-1);
   const [row, hover] = useState(0);
+  const [asTable, setTable] = useState(false);
+
+  const safeRow = Math.min(row, data.rows.length - 1);
   const max = Math.max(
+    1,
     ...data.rows.flatMap((r) =>
       r
         .slice(1)
@@ -157,10 +188,31 @@ function Chart({ data }: { data: (typeof trends)[number] }) {
         .map(Number),
     ),
   );
+
   return (
     <>
-      <h2>{data.title}</h2>
+      <div className="chart-head">
+        <h2>{data.title}</h2>
+        <button
+          className="table-toggle"
+          aria-pressed={asTable}
+          onClick={() => setTable(!asTable)}
+        >
+          <TableIcon size={15} />
+          {asTable ? "Chart view" : "Data table"}
+        </button>
+      </div>
       <p>{data.description}</p>
+      {data.highlights && data.highlights.length > 0 && (
+        <div className="kpi-strip">
+          {data.highlights.map((h) => (
+            <span key={h} className="kpi-chip">
+              {h}
+            </span>
+          ))}
+        </div>
+      )}
+      {data.unit && <div className="chart-unit">{data.unit}</div>}
       <div className="legend">
         {["All", ...data.series].map((s, i) => (
           <button
@@ -173,37 +225,69 @@ function Chart({ data }: { data: (typeof trends)[number] }) {
           </button>
         ))}
       </div>
-      <div className="chart">
-        {data.rows.map(([label, ...values], j) => (
-          <button
-            key={label}
-            className={j === row ? "chosen" : ""}
-            onFocus={() => hover(j)}
-            onPointerEnter={() => hover(j)}
-            onClick={() => hover(j)}
-          >
-            <span>{label}</span>
-            <div>
-              {values.map((v, i) =>
-                series === -1 || series === i ? (
-                  <div key={i}>
-                    <i
-                      className={"bar b" + (i + 1)}
-                      style={{ width: (+v / max) * 100 + "%" }}
-                    />
-                    <b>{v.toLocaleString("en-US")}</b>
-                  </div>
-                ) : null,
-              )}
-            </div>
-          </button>
-        ))}
-      </div>
-      <p aria-live="polite">
-        <strong>{data.rows[row][0]}</strong> ·{" "}
+      {asTable ? (
+        <div className="table-wrap">
+          <table className="data-table">
+            <caption>{data.title}</caption>
+            <thead>
+              <tr>
+                <th scope="col">Benchmark</th>
+                {data.series.map((s) => (
+                  <th scope="col" key={s}>
+                    {s}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {data.rows.map(([label, ...values]) => (
+                <tr key={label}>
+                  <th scope="row">{label}</th>
+                  {values.map((v, i) => (
+                    <td key={i}>{v.toLocaleString("en-US")}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : (
+        <div className="chart">
+          {data.rows.map(([label, ...values], j) => (
+            <button
+              key={label}
+              className={j === safeRow ? "chosen" : ""}
+              onFocus={() => hover(j)}
+              onPointerEnter={() => hover(j)}
+              onClick={() => hover(j)}
+            >
+              <span>{label}</span>
+              <div className="bars-col">
+                {values.map((v, i) =>
+                  series === -1 || series === i ? (
+                    <div key={i} className="bar-row">
+                      <div className="bar-track">
+                        <i
+                          className={"bar b" + (i + 1)}
+                          style={{
+                            width: Math.max(1.5, (+v / max) * 100) + "%",
+                          }}
+                        />
+                      </div>
+                      <b>{v.toLocaleString("en-US")}</b>
+                    </div>
+                  ) : null,
+                )}
+              </div>
+            </button>
+          ))}
+        </div>
+      )}
+      <p className="chart-live" aria-live="polite">
+        <strong>{data.rows[safeRow][0]}</strong> ·{" "}
         {data.series
           .map(
-            (s, i) => s + " " + data.rows[row][i + 1].toLocaleString("en-US"),
+            (s, i) => s + ": " + data.rows[safeRow][i + 1].toLocaleString("en-US"),
           )
           .join(" · ")}
       </p>

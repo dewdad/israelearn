@@ -97,3 +97,19 @@ test("validate URLs, curation state and archive target", () => {
   );
   assert.equal(Citation.safeParse({ ...c, url: one[0].url }).success, false);
 });
+test("every event has verified evidence, rich quotes, and unique snapshot polities", () => {
+  for (const e of events) {
+    const verified = e.citations.filter((c) => c.status === "verified");
+    assert.ok(verified.length >= 1, `No verified citations on ${e.id}`);
+  }
+  const quoted = events.filter((e) => e.primarySourceQuote?.trim()).length;
+  assert.ok(quoted >= 35, `Expected >= 35 primary quotes, got ${quoted}`);
+  for (const snap of territories) {
+    const names = snap.polities.map((p) => p.name);
+    assert.equal(
+      new Set(names).size,
+      names.length,
+      `Duplicate polity in snapshot ${snap.year}`,
+    );
+  }
+});

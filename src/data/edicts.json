@@ -11,11 +11,29 @@
       32.54
     ],
     "region": "Babylon",
-    "summary": "After conquering Babylon, Cyrus permitted displaced peoples to restore sanctuaries. Ezra records permission for a Judean return.",
-    "significance": "Persian rule accommodated local cults as a means of governing diverse provinces.",
-    "impactOnJews": "Families rebuilt in Yehud while a substantial community remained in Babylonia.",
-    "worldPerceptionShift": "The Cyrus Cylinder describes restoration policy without naming Jerusalem or the Jews.",
+    "summary": "After conquering Babylon in 539 BCE, Persian king Cyrus the Great reversed Babylonian deportation policies, authorizing displaced communities to rebuild ancestral sanctuaries.",
+    "significance": "Persian imperial governance cultivated local loyalty by funding regional temples and appointing provincial governors such as Zerubbabel in Yehud.",
+    "impactOnJews": "Waves of Judean exiles returned to Jerusalem to restore worship, while a vibrant, well-integrated Jewish community remained permanently in Babylonia.",
+    "worldPerceptionShift": "The clay Cyrus Cylinder confirms his general policy of repatriating cults and peoples without naming Jerusalem—illustrating how imperial proclamations fit local records.",
     "citations": [
+      {
+        "id": "ezra1",
+        "title": "Ezra 1 · Proclamation of Cyrus",
+        "publisher": "Mechon Mamre",
+        "sourceTier": 1,
+        "url": "https://mechon-mamre.org/p/pt/pt35a01.htm",
+        "status": "verified",
+        "excerpt": "Ezra 1:2–3 · Permission to rebuild the house of the Lord in Jerusalem."
+      },
+      {
+        "id": "cyrus_tr",
+        "title": "Cyrus Cylinder · English translation (BM 90920)",
+        "publisher": "Livius · Jona Lendering",
+        "sourceTier": 2,
+        "url": "https://www.livius.org/sources/content/cyrus-cylinder/cyrus-cylinder-translation/",
+        "status": "verified",
+        "excerpt": "I returned the images of the gods to the sanctuaries and gathered all their peoples."
+      },
       {
         "id": "cyrus",
         "title": "Cyrus Cylinder · BM 90920",
@@ -58,7 +76,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "second-temple",
+    "primarySourceQuote": "Whoever is among you of all His people... let him go up to Jerusalem, which is in Judah, and build the house of the Lord.",
+    "reflectionGuidance": "Place Ezra 1 side by side with the Cyrus Cylinder (BM 90920): what does each document actually name, and where do they align?"
   },
   {
     "id": "hadrian",
@@ -72,10 +93,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Rome refounded Jerusalem as Aelia Capitolina. The provincial name Syria Palaestina appears in the aftermath of the revolt.",
-    "significance": "Imperial reorganization accompanied restrictions on Jewish access to the city.",
-    "impactOnJews": "Jewish learning continued in other towns.",
-    "worldPerceptionShift": "The precise chronology and motivation of the renaming are debated.",
+    "summary": "After crushing the Bar Kokhba revolt, Emperor Hadrian rebuilt Jerusalem as the pagan Roman colony Aelia Capitolina, barred Jews from entering, and renamed Judea Syria Palaestina.",
+    "significance": "Imperial decree sought to erase Jewish political sovereignty and sacred geography from the provincial map of the Roman East.",
+    "impactOnJews": "Though cut off from Jerusalem except on mourning days, Jewish communal courts and academies flourished across Galilee and the Golan.",
+    "worldPerceptionShift": "Scholars still debate whether the foundation of Aelia Capitolina triggered the 132 CE revolt or served as its punitive aftermath.",
     "citations": [
       {
         "id": "met",
@@ -119,7 +140,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "roman-siege",
+    "reflectionGuidance": "Trace how imperial renaming of a province reshaped external geographic terminology without erasing local Jewish continuity in Galilee."
   },
   {
     "id": "umar",
@@ -133,10 +156,10 @@
       31.78
     ],
     "region": "Jerusalem",
-    "summary": "Jerusalem passed to Muslim rule around 637–638. Later traditions associate surrender terms with Caliph Umar.",
-    "significance": "Protected status came to combine communal autonomy with taxation and legal inequality.",
-    "impactOnJews": "Jews could again establish a community in Jerusalem under early Muslim rule.",
-    "worldPerceptionShift": "The later Pact of Umar circulated in different versions. Its clauses cannot all be dated to the surrender.",
+    "summary": "Jerusalem surrendered around 637–638 CE under Caliph Umar; later Islamic legal tradition codified dhimmi terms governing protected non-Muslim communities.",
+    "significance": "Dhimmi status granted Jews and Christians religious autonomy and communal courts alongside the jizya poll tax and legal subordination.",
+    "impactOnJews": "Early Islamic rule lifted the Byzantine ban on Jewish residence in Jerusalem, allowing seventy Jewish families from Tiberias to resettle near the Temple Mount.",
+    "worldPerceptionShift": "Surviving versions of the 'Pact of Umar' took shape centuries later, blending early surrender precedents with mature Abbasid jurisprudence.",
     "citations": [
       {
         "id": "umartext",
@@ -180,7 +203,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "academies",
+    "primarySourceQuote": "We shall not build in our cities or in their vicinity new monasteries, churches, or hermitages...",
+    "reflectionGuidance": "Separate the documented 638 CE restoration of Jewish residence in Jerusalem from the later literary formulation of the Pact of Umar."
   },
   {
     "id": "lateran",
@@ -194,10 +220,10 @@
       41.9
     ],
     "region": "Rome",
-    "summary": "Canon 68 required Jews and Muslims to be distinguishable from Christians by dress.",
-    "significance": "Church legislation made religious boundaries visible.",
-    "impactOnJews": "Local rulers imposed different forms of identification and enforcement.",
-    "worldPerceptionShift": "Legal separation helped normalize social exclusion.",
+    "summary": "Canon 68 of the Fourth Lateran Council in 1215 decreed that Jews and Muslims in Christian lands must wear distinctive dress to prevent unintended social mixing.",
+    "significance": "Papal canon law institutionalized visual boundary-making across Latin Christendom alongside restrictions on public office and usury.",
+    "impactOnJews": "Local monarchs enforced yellow badges, pointed hats, and residential separations with varying severity across Europe.",
+    "worldPerceptionShift": "Visible legal distinction gradually reinforced popular suspicion, paving the way for ghettos and regional expulsions.",
     "citations": [
       {
         "id": "canon",
@@ -242,7 +268,11 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "medieval-exile",
+    "primarySourceQuote": "In some provinces a difference in dress distinguishes the Jews or Saracens from the Christians... we decree that such persons of both sexes in every Christian province shall be distinguished publicly from other peoples by the character of their dress.",
+    "reflectionGuidance": "Read Canon 68’s stated rationale alongside how secular kings used badges for taxation, surveillance, and exclusion.",
+    "relatedStudyId": "christ"
   },
   {
     "id": "alhambra",
@@ -256,10 +286,10 @@
       37.18
     ],
     "region": "Granada",
-    "summary": "Ferdinand and Isabella ordered practicing Jews to leave their kingdoms or convert.",
-    "significance": "The monarchy pursued confessional uniformity after the conquest of Granada.",
-    "impactOnJews": "Exiles carried Sephardi traditions to North Africa, Italy and Ottoman ports.",
-    "worldPerceptionShift": "Ladino communities preserved memories of Iberia for generations.",
+    "summary": "On March 31, 1492, Ferdinand and Isabella issued the Alhambra Decree, ordering all unbaptized Jews to leave Castile and Aragon within four months.",
+    "significance": "Following the conquest of Granada, the Catholic Monarchs sought religious uniformity across Iberia, citing fears that Jews influenced conversos.",
+    "impactOnJews": "Tens of thousands of Sephardi exiles scattered across the Mediterranean—enriching Fez, Salonika, Istanbul, Venice, Amsterdam, and Safed with Ladino culture.",
+    "worldPerceptionShift": "Sephardi communities preserved Iberian ballads, liturgy, and keys to ancestral homes for five centuries while building new global trade networks.",
     "citations": [
       {
         "id": "exp",
@@ -295,7 +325,11 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "medieval-exile",
+    "primarySourceQuote": "We have resolved to order all said Jews and Jewesses out of our kingdoms, and never to allow them to return.",
+    "reflectionGuidance": "Follow the multiple exit corridors after 1492: why did the Ottoman Empire actively welcome skilled Sephardi exiles while Iberia expelled them?",
+    "relatedStudyId": "law"
   },
   {
     "id": "pale",
@@ -309,11 +343,19 @@
       53.68
     ],
     "region": "Grodno",
-    "summary": "After partitioning Poland, imperial Russia restricted where most Jewish subjects could live.",
-    "significance": "Residence rules connected legal status to geography.",
-    "impactOnJews": "Families built dense networks of schools and trades within the western provinces.",
-    "worldPerceptionShift": "Exceptions by profession and class produced uneven mobility.",
+    "summary": "Following the partitions of Poland, Empress Catherine II confined most Russian Jewish subjects to a designated western frontier zone known as the Pale of Settlement.",
+    "significance": "Imperial residence quotas linked legal rights directly to geography, restricting movement into Moscow, St. Petersburg, and the Russian interior.",
+    "impactOnJews": "Overcrowding and poverty coexisted with intense Yiddish literature, Hasidic and yeshiva learning, and modern political movements.",
+    "worldPerceptionShift": "Exemptions for wealthy merchants and university graduates sharpened class divisions while fueling future mass emigration.",
     "citations": [
+      {
+        "id": "je_pale",
+        "title": "Pale of Settlement · imperial decrees",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/11862-pale-of-settlement",
+        "status": "verified"
+      },
       {
         "id": "blaine",
         "title": "Blaine to Smith · FRUS 1891, document 667",
@@ -356,7 +398,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "medieval-exile",
+    "reflectionGuidance": "Observe how geographic confinement within the Pale concentrated both cultural vitality and extreme economic vulnerability."
   },
   {
     "id": "may",
@@ -370,11 +414,19 @@
       59.94
     ],
     "region": "Saint Petersburg",
-    "summary": "After pogroms, new Russian restrictions limited Jewish rural settlement and property transactions.",
-    "significance": "Temporary regulations entrenched restrictions within the Pale.",
-    "impactOnJews": "Economic insecurity added to pressures for emigration, particularly to America.",
-    "worldPerceptionShift": "Legal restrictions gave discrimination administrative force.",
+    "summary": "In May 1882, Tsar Alexander III enacted 'Temporary Regulations' banning Jews from settling in rural villages and restricting property leases across the Pale.",
+    "significance": "Enforced arbitrarily for thirty-five years until 1917, the May Laws compounded deadly pogroms with systematic economic strangulation.",
+    "impactOnJews": "More than two million Eastern European Jews emigrated between 1881 and 1914—most to the United States, and tens of thousands to Ottoman Palestine.",
+    "worldPerceptionShift": "US diplomatic cables such as Secretary Blaine’s 1891 dispatch protested that Russian persecution created a global refugee crisis.",
     "citations": [
+      {
+        "id": "je_pale",
+        "title": "Pale of Settlement · imperial decrees",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/11862-pale-of-settlement",
+        "status": "verified"
+      },
       {
         "id": "blaine",
         "title": "Blaine to Smith · FRUS 1891, document 667",
@@ -417,7 +469,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "medieval-exile",
+    "primarySourceQuote": "The banishment of a large class of subjects... affects the social and economic condition of friendly nations.",
+    "reflectionGuidance": "Read Blaine’s 1891 US State Department dispatch: how did imperial Russian decrees become an international humanitarian issue?"
   },
   {
     "id": "balfour",
@@ -431,10 +486,10 @@
       51.5
     ],
     "region": "London",
-    "summary": "Britain endorsed a national home for the Jewish people in Palestine, with safeguards for existing non-Jewish communities’ civil and religious rights.",
-    "significance": "A wartime letter became a reference point for international administration.",
-    "impactOnJews": "Zionist leaders gained diplomatic recognition while Arab leaders protested the lack of political consultation.",
-    "worldPerceptionShift": "The letter left the final constitutional form open.",
+    "summary": "On November 2, 1917, British Foreign Secretary Arthur Balfour wrote to Lord Rothschild pledging sympathy for a 'national home for the Jewish people' in Palestine.",
+    "significance": "Drafted amid World War I diplomacy, the 67-word letter balanced support for a Jewish national home with safeguarding the civil and religious rights of non-Jewish communities.",
+    "impactOnJews": "Zionist leaders hailed international diplomatic legitimacy, while Arab leaders strongly protested the lack of consultation or recognition of Arab political rights.",
+    "worldPerceptionShift": "Deliberately ambiguous phrasing—'national home' rather than 'state'—left incompatible expectations that defined decades of conflict.",
     "citations": [
       {
         "id": "bal",
@@ -465,7 +520,10 @@
         "status": "pending_curation"
       }
     ],
-    "primarySourceQuote": "the establishment in Palestine of a national home for the Jewish people"
+    "primarySourceQuote": "His Majesty’s Government view with favour the establishment in Palestine of a national home for the Jewish people.",
+    "artKey": "diplomacy",
+    "reflectionGuidance": "Read every clause of the 67-word letter closely: what rights are promised to each population, and what terms are left undefined?",
+    "relatedClaimId": "claim1"
   },
   {
     "id": "sanremo",
@@ -479,11 +537,19 @@
       43.82
     ],
     "region": "San Remo",
-    "summary": "Allied powers assigned Britain responsibility for the Palestine mandate.",
-    "significance": "The postwar settlement incorporated the national-home undertaking.",
-    "impactOnJews": "Jewish organizations pursued formal standing in the administration.",
-    "worldPerceptionShift": "Representatives of local Arab communities contested decisions made by outside powers.",
+    "summary": "At the April 1920 San Remo conference, the Allied Supreme Council assigned Britain the Mandate for Palestine, incorporating the Balfour Declaration into international treaty law.",
+    "significance": "San Remo translated a wartime British policy letter into binding international obligation ahead of League of Nations ratification.",
+    "impactOnJews": "Jewish delegates celebrated international recognition of a historical connection, while Arab congresses rejected Allied partition of Greater Syria.",
+    "worldPerceptionShift": "European powers drew Middle Eastern mandatory frontiers with lasting consequences for both Jewish and Arab self-determination.",
     "citations": [
+      {
+        "id": "avalon_sanremo",
+        "title": "Palestine Mandate · Preamble citing San Remo (1920)",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/palmanda.asp",
+        "status": "verified"
+      },
       {
         "id": "mand",
         "title": "Mandate for Palestine · 24 July 1922",
@@ -519,7 +585,9 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "diplomacy",
+    "reflectionGuidance": "Notice the legal step from a 1917 unilateral British cabinet letter to the 1920 multilateral San Remo resolution."
   },
   {
     "id": "mandated",
@@ -533,10 +601,10 @@
       46.2
     ],
     "region": "Geneva",
-    "summary": "The League approved a text directing Britain to facilitate a Jewish national home and protect the rights of all inhabitants.",
-    "significance": "Article 6 paired immigration with safeguards for other sections of the population.",
-    "impactOnJews": "The Jewish Agency gained a formal advisory role.",
-    "worldPerceptionShift": "Interpretation of Britain’s obligations remained contested throughout the Mandate.",
+    "summary": "In July 1922, the League of Nations formally ratified the Mandate for Palestine, instructing Britain to facilitate a Jewish national home while protecting all inhabitants’ rights.",
+    "significance": "Article 4 recognized the Jewish Agency as a public body, while Britain simultaneously excluded Transjordan east of the Jordan River from national-home provisions.",
+    "impactOnJews": "Under Article 6, Britain enabled Jewish immigration and close settlement on the land, fostering schools, courts, and an elected Jewish Assembly.",
+    "worldPerceptionShift": "Britain’s 'dual obligation'—promoting a Jewish national home while safeguarding non-Jewish rights—proved increasingly impossible to reconcile.",
     "citations": [
       {
         "id": "mand",
@@ -565,7 +633,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "diplomacy",
+    "primarySourceQuote": "Recognition has thereby been given to the historical connection of the Jewish people with Palestine.",
+    "reflectionGuidance": "Compare Article 2 and Article 6 of the Mandate text: how did Britain try to balance national-home duties with civil safeguards?"
   },
   {
     "id": "nuremberg",
@@ -579,10 +650,10 @@
       49.45
     ],
     "region": "Nuremberg",
-    "summary": "Nazi Germany stripped Jews of full citizenship and prohibited certain marriages and relationships.",
-    "significance": "Ancestry rules made racial persecution a bureaucratic process.",
-    "impactOnJews": "Conversion provided no exemption from classification by grandparents.",
-    "worldPerceptionShift": "A regime turned racial fiction into enforceable categories.",
+    "summary": "Enacted at the September 1935 Nazi rally, the Nuremberg Laws stripped German Jews of Reich citizenship and criminalized marriage or sexual relations between Jews and non-Jews.",
+    "significance": "Crucially, the laws defined Jewishness strictly by ancestry—counting grandparents’ synagogue membership regardless of personal faith or Christian conversion.",
+    "impactOnJews": "Legal exclusion turned civil servants, veterans, and neighbors into stateless outcasts overnight, accelerating flight and impoverishment.",
+    "worldPerceptionShift": "Contemporary international newspapers documented how a modern European state weaponized law to institutionalize racial hierarchy.",
     "citations": [
       {
         "id": "race",
@@ -611,7 +682,11 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "memorial-shoah",
+    "primarySourceQuote": "A Reich citizen is only that subject of German or kindred blood who proves by his conduct that he is willing and fit to serve the German people.",
+    "reflectionGuidance": "Notice how defining 'race' by grandparents’ religious records reveals the pseudoscientific contradiction at the heart of Nazi law.",
+    "relatedStudyId": "nazi"
   },
   {
     "id": "paper",
@@ -625,10 +700,10 @@
       51.5
     ],
     "region": "London",
-    "summary": "British policy provided for up to 75,000 Jewish immigrants over five years subject to conditions, then required Arab consent.",
-    "significance": "The government sought to contain conflict as another world war approached.",
-    "impactOnJews": "Refugees faced tightening restrictions just as persecution in Europe intensified.",
-    "worldPerceptionShift": "Zionist leaders denounced a reversal of British commitments.",
+    "summary": "In May 1939, Britain’s MacDonald White Paper capped Jewish immigration at 75,000 over five years, restricted land purchases, and declared further entry contingent on Arab consent.",
+    "significance": "Issued four months before World War II erupted, the policy prioritized strategic calm across Arab nations over Britain’s League of Nations Mandate obligations.",
+    "impactOnJews": "As Nazi occupation trapped millions across Europe, legal escape routes to Palestine slammed shut, fueling clandestine Aliyah Bet voyages.",
+    "worldPerceptionShift": "Winston Churchill condemned the White Paper in Parliament as a 'breach of faith,' while the League’s Mandates Commission rejected its legality.",
     "citations": [
       {
         "id": "white",
@@ -667,7 +742,11 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "diplomacy",
+    "primarySourceQuote": "After the period of five years no further Jewish immigration will be permitted unless the Arabs of Palestine are prepared to acquiesce in it.",
+    "reflectionGuidance": "Measure the timing of May 1939 against the Evian Conference (1938) and the outbreak of World War II four months later.",
+    "relatedClaimId": "claim2"
   },
   {
     "id": "partition",
@@ -681,10 +760,10 @@
       40.75
     ],
     "region": "New York",
-    "summary": "The General Assembly recommended Arab and Jewish states, economic union and an international regime for Jerusalem.",
-    "significance": "The Jewish Agency accepted partition. Arab leaders rejected it, challenging its legitimacy and allocation of land.",
-    "impactOnJews": "Fighting between communities escalated as Britain prepared to leave.",
-    "worldPerceptionShift": "The recommended map differed from the armistice lines that followed.",
+    "summary": "On November 29, 1947, the UN General Assembly adopted Resolution 181 by a 33–13 vote (10 abstentions), recommending independent Jewish and Arab states linked in economic union with an internationalized Jerusalem.",
+    "significance": "Both the United States and the Soviet Union backed partition as Britain announced its unilateral withdrawal by May 1948.",
+    "impactOnJews": "The Jewish Agency accepted the compressed, non-contiguous boundaries; Arab governments and Palestinian leaders rejected partition as an unjust violation of majority rights.",
+    "worldPerceptionShift": "Resolution 181 provided Israel’s diplomatic birth certificate, though immediate civil war prevented the proposed map from ever taking effect.",
     "citations": [
       {
         "id": "un",
@@ -721,7 +800,11 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "diplomacy",
+    "primarySourceQuote": "Independent Arab and Jewish States and the Special International Regime for the City of Jerusalem... shall come into existence.",
+    "reflectionGuidance": "Compare the proposed three-part checkerboard borders of UN Resolution 181 with the 1949 Armistice lines that emerged from war.",
+    "relatedClaimId": "claim3"
   },
   {
     "id": "vote75",
@@ -735,10 +818,10 @@
       40.75
     ],
     "region": "New York",
-    "summary": "The General Assembly equated Zionism with racism in a resolution adopted during the Cold War.",
-    "significance": "Soviet and allied diplomacy helped make the definition an international issue.",
-    "impactOnJews": "Many Jews regarded the equation as a denial of Jewish self-determination.",
-    "worldPerceptionShift": "The Assembly revoked that determination in 1991.",
+    "summary": "On November 10, 1975, at the height of Cold War and oil-embargo alignments, the UN General Assembly passed Resolution 3379 declaring Zionism 'a form of racism and racial discrimination.'",
+    "significance": "Backed by the Soviet bloc and Arab-aligned states, the measure weaponized international human-rights vocabulary to delegitimize Israel’s founding movement.",
+    "impactOnJews": "Communities worldwide viewed the vote as an assault on Jewish peoplehood itself; Israeli ambassador Chaim Herzog tore the text in half at the podium.",
+    "worldPerceptionShift": "The General Assembly overwhelmingly revoked Resolution 3379 in December 1991 (111–25), though its rhetorical formula still echoes in activist discourse.",
     "citations": [
       {
         "id": "zion",
@@ -776,7 +859,12 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "diplomacy",
+    "primarySourceQuote": "For us, the Jewish people, this resolution based on hatred, falsehood and arrogance is devoid of any moral or legal value.",
+    "reflectionGuidance": "Examine the 1975 Cold War voting coalition alongside the 1991 repeal coalition in Resolution 46/86.",
+    "relatedClaimId": "claim7",
+    "relatedStudyId": "sovcase"
   },
   {
     "id": "egypt",
@@ -790,11 +878,19 @@
       38.9
     ],
     "region": "Washington",
-    "summary": "Egypt and Israel signed a treaty after the Camp David negotiations.",
-    "significance": "Israel agreed to withdraw from Sinai in stages and both states established diplomatic relations.",
-    "impactOnJews": "The agreement ended the state of war along Israel’s southwestern frontier.",
-    "worldPerceptionShift": "Egypt became the first Arab country to recognize Israel through a peace treaty.",
+    "summary": "Signed in Washington on March 26, 1979 after the Camp David Accords, the Egypt–Israel Peace Treaty ended thirty years of war and returned the entire Sinai Peninsula to Egypt.",
+    "significance": "Israel dismantled towns and airbases in Sinai in exchange for full diplomatic relations, demilitarized zones, and freedom of passage through Suez and Tiran.",
+    "impactOnJews": "Securing peace with the Arab world’s largest nation transformed Israel’s strategic security along its southern border.",
+    "worldPerceptionShift": "Egypt faced years of Arab League suspension—and President Anwar Sadat paid with his life in 1981—for breaking the taboo against recognizing Israel.",
     "citations": [
+      {
+        "id": "camp_dav",
+        "title": "Camp David Accords · September 17, 1978",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/campdav.asp",
+        "status": "verified"
+      },
       {
         "id": "egy",
         "title": "Egypt–Israel peace treaty · UNTS 17855",
@@ -822,7 +918,11 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "diplomacy",
+    "primarySourceQuote": "The state of war between the Parties will be terminated and peace will be established between them.",
+    "reflectionGuidance": "Trace how Israel traded tangible strategic depth in Sinai for a durable, verifiable peace treaty that has held for nearly five decades.",
+    "relatedClaimId": "claim5"
   },
   {
     "id": "accord",
@@ -836,17 +936,25 @@
       38.9
     ],
     "region": "Washington",
-    "summary": "Mutual recognition between Israel and the PLO accompanied a declaration of principles for interim self-government.",
-    "significance": "The agreement deferred borders, settlements, refugees and Jerusalem to later negotiations.",
-    "impactOnJews": "Hope for an end to conflict competed with fear of attacks and territorial concessions.",
-    "worldPerceptionShift": "Diplomatic recognition preceded agreement on a final settlement.",
+    "summary": "Signed on the White House lawn in September 1993, the Oslo Accords paired mutual Israel–PLO recognition with a five-year framework for Palestinian interim self-government.",
+    "significance": "Establishing the Palestinian Authority across parts of the West Bank and Gaza, Oslo deferred borders, Jerusalem, settlements, and refugees to final-status talks.",
+    "impactOnJews": "Initial euphoria over historic reconciliation fractured amid lethal terror attacks, settlement growth, and the 1995 assassination of Prime Minister Yitzhak Rabin.",
+    "worldPerceptionShift": "Oslo transformed the diplomatic architecture of the conflict even though final-status negotiations ultimately deadlocked.",
     "citations": [
+      {
+        "id": "avalon_oslo",
+        "title": "Declaration of Principles on Interim Self-Government · 1993",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/isrplo.asp",
+        "status": "verified"
+      },
       {
         "id": "oslo",
         "title": "The Oslo Accords and Arab-Israeli peace",
         "publisher": "US Office of the Historian",
         "sourceTier": 2,
-        "url": "https://history.state.gov//milestones/1993-2000/oslo",
+        "url": "https://history.state.gov/milestones/1993-2000/oslo",
         "status": "verified"
       },
       {
@@ -875,7 +983,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "diplomacy",
+    "primarySourceQuote": "The PLO recognizes the right of the State of Israel to exist in peace and security.",
+    "reflectionGuidance": "Ask why deferring the hardest final-status issues (Jerusalem, borders, refugees) allowed an initial signing yet left the process vulnerable to spoilers."
   },
   {
     "id": "jordan",
@@ -889,11 +1000,19 @@
       29.6
     ],
     "region": "Arava",
-    "summary": "Israel and Jordan established formal peace and agreed on boundaries and water arrangements.",
-    "significance": "Cooperation replaced decades of formal belligerency.",
-    "impactOnJews": "Crossings opened new routes for travel and commerce.",
-    "worldPerceptionShift": "Jordan’s special role at Muslim holy shrines in Jerusalem received recognition.",
+    "summary": "On October 26, 1994, Prime Minister Yitzhak Rabin and King Hussein signed the Israel–Jordan Peace Treaty in the Arava desert, establishing full diplomatic relations.",
+    "significance": "Settling border demarcations and shared Jordan/Yarmouk water allocations, the treaty secured Israel’s longest eastern frontier.",
+    "impactOnJews": "Tourism, trade, and security coordination blossomed along the Jordan Valley, fulfilling decades of quiet bilateral contacts.",
+    "worldPerceptionShift": "Following Oslo, Jordan became the second Arab state to formalize full peace with Israel.",
     "citations": [
+      {
+        "id": "avalon_jordan",
+        "title": "The Washington Declaration · Israel–Jordan, July 25, 1994",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/pal06.asp",
+        "status": "verified"
+      },
       {
         "id": "jor",
         "title": "Israel–Jordan treaty of peace",
@@ -920,7 +1039,10 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "artKey": "diplomacy",
+    "primarySourceQuote": "The state of war between Israel and Jordan is hereby terminated and peace is established.",
+    "reflectionGuidance": "Notice how specific technical clauses on water sharing and boundary leases enabled mutual agreement along the Arava."
   },
   {
     "id": "abraham",
@@ -934,10 +1056,10 @@
       38.9
     ],
     "region": "Washington",
-    "summary": "Israel normalized relations with the United Arab Emirates and Bahrain in September 2020.",
-    "significance": "Commercial and regional security interests supported formal cooperation.",
-    "impactOnJews": "Direct flights brought business travelers, tourists and Jewish visitors to Gulf states.",
-    "worldPerceptionShift": "Normalization proceeded without a final Israeli–Palestinian agreement.",
+    "summary": "Brokered in September 2020, the Abraham Accords normalized full diplomatic, commercial, and cultural relations between Israel, the United Arab Emirates, and Bahrain, soon joined by Morocco and Sudan.",
+    "significance": "Bypassing the longstanding prerequisite of resolving the Palestinian conflict first, Arab states and Israel forged direct aviation, tech, and regional security ties.",
+    "impactOnJews": "Synagogues, kosher tourism, and direct flights flourished across the Gulf and Morocco, echoing millennia of Jewish-Arab heritage.",
+    "worldPerceptionShift": "The Accords reshaped Middle Eastern geopolitics around shared economic modernization and mutual concern over Iran.",
     "citations": [
       {
         "id": "acc",
@@ -965,6 +1087,277 @@
         "url": null,
         "status": "pending_curation"
       }
+    ],
+    "artKey": "diplomacy",
+    "primarySourceQuote": "We recognize that the Arab and Jewish peoples are descendants of a common ancestor, Abraham.",
+    "reflectionGuidance": "Compare the 'cold peace' treaties of 1979 and 1994 with the people-to-people commercial and cultural model of the 2020 Accords."
+  },
+  {
+    "id": "venice",
+    "title": "The Venice Ghetto",
+    "yearStart": 1516,
+    "eraId": "ott",
+    "datasetScope": "antiquity_premodern",
+    "category": "edict",
+    "coordinates": [
+      12.33,
+      45.45
+    ],
+    "region": "Venice",
+    "summary": "In March 1516, the Republic of Venice ordered Jews to reside exclusively within the walled 'Ghetto Nuovo' foundry island, locking the gates from dusk until dawn.",
+    "significance": "Coined from the Venetian dialect 'geto' (copper foundry), the enclosure created a legal compromise: formal permission to dwell and trade in exchange for strict nocturnal segregation.",
+    "impactOnJews": "Despite cramped multi-story tenements, Italian, Ashkenazi, and Levantine Jews built synagogues, Hebrew printing presses, and vibrant communal life inside.",
+    "worldPerceptionShift": "Venice’s term 'ghetto' spread across early modern Europe—and was later tragically repurposed by Nazi authorities for sealed transit zones before mass murder.",
+    "artKey": "medieval-exile",
+    "reflectionGuidance": "Contrast the early modern Venetian ghetto (a semi-autonomous commercial quarter) with the lethal Nazi ghettos of World War II.",
+    "citations": [
+      {
+        "id": "je_venice",
+        "title": "Venice · creation of the 1516 Ghetto",
+        "publisher": "Jewish Encyclopedia",
+        "sourceTier": 2,
+        "url": "https://www.jewishencyclopedia.com/articles/14667-venice",
+        "status": "verified"
+      },
+      {
+        "id": "ghettos_ushmm",
+        "title": "Ghettos · early modern Venice to modern usage",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/ghettos",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
     ]
+  },
+  {
+    "id": "emancipation",
+    "title": "Emancipation in France",
+    "yearStart": 1791,
+    "eraId": "ott",
+    "datasetScope": "antiquity_premodern",
+    "category": "edict",
+    "coordinates": [
+      2.35,
+      48.86
+    ],
+    "region": "Paris",
+    "summary": "On September 27, 1791, France’s National Constituent Assembly extended full citizenship to all French Jews, becoming the first modern European state to grant Jewish legal equality.",
+    "significance": "Applying the 1789 Declaration of the Rights of Man, emancipation dismantled medieval corporate restrictions, special taxes, and ghetto walls wherever French armies marched.",
+    "impactOnJews": "Jews entered universities, parliaments, and professions across Western Europe while facing profound new debates over assimilation versus communal identity.",
+    "worldPerceptionShift": "Clermont-Tonnerre’s famous formula—'everything to Jews as individuals, nothing as a nation'—defined the secular bargain of European emancipation.",
+    "primarySourceQuote": "To the Jews as a nation, nothing; to the Jews as individuals, everything.",
+    "artKey": "diplomacy",
+    "reflectionGuidance": "Read Clermont-Tonnerre’s maxim closely: what civic freedoms did emancipation grant, and what communal autonomy did it ask Jews to surrender?",
+    "citations": [
+      {
+        "id": "rights_fr",
+        "title": "Declaration of the Rights of Man · 1789",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
+        "status": "verified",
+        "excerpt": "Article 10 · No one shall be disquieted on account of his opinions, including his religious views."
+      },
+      {
+        "id": "ushmm_nat",
+        "title": "Antisemitism in History · Era of Nationalism",
+        "publisher": "US Holocaust Memorial Museum",
+        "sourceTier": 2,
+        "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-the-era-of-nationalism-1800-1918",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "oren",
+        "title": "Traveling Israel · geography and archaeology",
+        "publisher": "Oren",
+        "sourceTier": 4,
+        "url": "https://www.youtube.com/channel/UCkeTA80xeSa9POCGRpWTIfQ",
+        "status": "verified"
+      },
+      {
+        "id": "vid1",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Sam Aronow",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "armistice",
+    "title": "The 1949 Armistice Agreements",
+    "yearStart": 1949,
+    "eraId": "state",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      28.22,
+      36.44
+    ],
+    "region": "Rhodes",
+    "summary": "Mediated by UN envoy Ralph Bunche on the island of Rhodes between February and July 1949, Israel signed armistice treaties with Egypt, Lebanon, Jordan, and Syria.",
+    "significance": "The agreements halted active combat and drew the 'Green Line' demarcation boundaries, while explicitly stating they were temporary military lines rather than final political borders.",
+    "impactOnJews": "Israel gained recognized UN membership (May 1949) and a fragile frontier, though cross-border raids and the division of Jerusalem persisted until 1967.",
+    "worldPerceptionShift": "Ralph Bunche received the 1950 Nobel Peace Prize for the Rhodes accords, yet Arab governments still withheld formal diplomatic recognition.",
+    "primarySourceQuote": "The Armistice Demarcation Line is not to be construed in any sense as a political or territorial boundary.",
+    "artKey": "diplomacy",
+    "reflectionGuidance": "Notice why Article V of the 1949 Armistice specifically separated temporary ceasefire lines from final political borders.",
+    "citations": [
+      {
+        "id": "arm_eg",
+        "title": "Egyptian–Israeli General Armistice Agreement · 1949",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/arm01.asp",
+        "status": "verified",
+        "excerpt": "Article V · The Armistice Demarcation Line is not to be construed as a political or territorial boundary."
+      },
+      {
+        "id": "arm_jo",
+        "title": "Jordanian–Israeli General Armistice Agreement · 1949",
+        "publisher": "Yale Law School · Avalon Project",
+        "sourceTier": 1,
+        "url": "https://avalon.law.yale.edu/20th_century/arm03.asp",
+        "status": "verified"
+      },
+      {
+        "id": "mfa_arm",
+        "title": "Israel’s Armistice Lines · 1949–1967",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 2,
+        "url": "https://www.gov.il/en/pages/armistice-lines-1949-1967",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "lawreturn",
+    "title": "The Law of Return",
+    "yearStart": 1950,
+    "eraId": "state",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      35.23,
+      31.78
+    ],
+    "region": "Jerusalem",
+    "summary": "Passed unanimously by the Knesset on July 5, 1950, the Law of Return guaranteed every Jew worldwide the right to immigrate to Israel and acquire immediate citizenship.",
+    "significance": "Enacted to ensure no Jewish refugee would ever again face closed doors like those of the 1930s–40s, the law became Israel’s foundational immigration charter.",
+    "impactOnJews": "Over 3.4 million newcomers from more than a hundred nations—Holocaust survivors, Mizrahi, Soviet, and Ethiopian Jews—entered Israel under its guarantee.",
+    "worldPerceptionShift": "Debated alongside European diaspora repatriation laws, the Law of Return reflects Israel’s self-definition as a Jewish nation-state with equal civil rights for non-Jewish citizens.",
+    "primarySourceQuote": "Every Jew has the right to come to this country as an oleh.",
+    "artKey": "statehood",
+    "reflectionGuidance": "Connect the Knesset’s unanimous 1950 Law of Return directly back to the closed doors of the 1938 Evian Conference and 1939 White Paper.",
+    "citations": [
+      {
+        "id": "law_ret",
+        "title": "The Law of Return · 5710–1950",
+        "publisher": "Israel Ministry of Foreign Affairs",
+        "sourceTier": 1,
+        "url": "https://www.gov.il/en/pages/the-law-of-return-5710-1950",
+        "status": "verified",
+        "excerpt": "Section 1 · Every Jew has the right to come to this country as an oleh."
+      },
+      {
+        "id": "sov",
+        "title": "Seven decades of immigration",
+        "publisher": "The Jewish Agency",
+        "sourceTier": 2,
+        "url": "https://www.jewishagency.org/celebrating-70-years-of-israel",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ]
+  },
+  {
+    "id": "repeal91",
+    "title": "Repeal of Resolution 3379",
+    "yearStart": 1991,
+    "eraId": "now",
+    "datasetScope": "modern",
+    "category": "edict",
+    "coordinates": [
+      -73.97,
+      40.75
+    ],
+    "region": "New York",
+    "summary": "On December 16, 1991, as the Cold War ended and the Madrid Peace Conference opened, the UN General Assembly voted 111–25 to revoke Resolution 3379’s equation of Zionism with racism.",
+    "significance": "Resolution 46/86 remains one of the rare occasions in UN history when the General Assembly formally overturned one of its own ideological determinations.",
+    "impactOnJews": "Israel made repeal a precondition for full UN participation in Middle East peace talks, welcoming broad international support across Europe, the Americas, Africa, and former Soviet states.",
+    "worldPerceptionShift": "Comparing the 1975 adoption with the 1991 repeal highlights how shifting geopolitical coalitions directly shaped UN General Assembly voting.",
+    "primarySourceQuote": "The General Assembly decides to revoke the determination contained in its resolution 3379 (XXX) of 10 November 1975.",
+    "artKey": "diplomacy",
+    "reflectionGuidance": "Look at the voting shift between 1975 (72–35–32) and 1991 (111–25–13): which regions shifted after the Cold War ended?",
+    "citations": [
+      {
+        "id": "revoke",
+        "title": "Resolution 46/86",
+        "publisher": "United Nations",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/135193?ln=en",
+        "status": "verified",
+        "excerpt": "A/RES/46/86 · 16 December 1991, revocation of the determination contained in resolution 3379."
+      },
+      {
+        "id": "votes2",
+        "title": "Voting data · A/46/PV.74",
+        "publisher": "UN Digital Library",
+        "sourceTier": 1,
+        "url": "https://digitallibrary.un.org/record/282543",
+        "status": "verified"
+      }
+    ],
+    "explainerMedia": [
+      {
+        "id": "vid3",
+        "title": "Select and review a topic-specific video",
+        "publisher": "Haviv Rettig Gur",
+        "sourceTier": 4,
+        "url": null,
+        "status": "pending_curation"
+      }
+    ],
+    "relatedClaimId": "claim7"
   }
 ]

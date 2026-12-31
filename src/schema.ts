@@ -97,6 +97,10 @@ export const HistoricalEvent = z
     impactOnJews: str,
     worldPerceptionShift: str,
     primarySourceQuote: str.optional(),
+    artKey: str.optional(),
+    reflectionGuidance: str.optional(),
+    relatedClaimId: str.optional(),
+    relatedStudyId: str.optional(),
     ...records,
   })
   .refine(order, "Reversed dates")
@@ -134,6 +138,11 @@ export const TerritorialSnapshot = z.strictObject({
         color: z.string().regex(/^#[a-f\d]{6}$/i),
         religionDominant: str,
         notes: str,
+        status: z
+          .enum(["sovereign", "administered", "proposed", "empire"])
+          .optional(),
+        labelCoords: point.optional(),
+        labelAngle: z.number().min(-90).max(90).optional(),
       }),
     )
     .nonempty(),
@@ -149,6 +158,7 @@ export const MigrationFlow = z
     estimatedPopulation: z.number().int().positive().nullable(),
     cause: z.enum(["expulsion", "aliyah", "flight", "voluntary"]),
     summary: str,
+    reflectionGuidance: str.optional(),
     citations: evidence,
   })
   .refine(order)
@@ -171,6 +181,7 @@ export const IndoctrinationCaseStudy = z
     historicalOrigin: str,
     documentedEvidence: str,
     modernEcho: str,
+    reflectionGuidance: str.optional(),
     ...records,
   })
   .refine((c) => backed(c.citations), "Two Tier 1–2 records required");
@@ -185,6 +196,7 @@ export const ClaimVsRecord = z.strictObject({
     "Missing archival excerpt or second record",
   ),
   keyMetrics: z.array(str).nonempty(),
+  reflectionGuidance: str.optional(),
   explainerMedia: media,
 });
 export type Claim = z.infer<typeof ClaimVsRecord>;
@@ -193,6 +205,8 @@ export const Trend = z
     id: str,
     title: str,
     description: str,
+    unit: str.optional(),
+    highlights: z.array(str).optional(),
     series: z.array(str).nonempty(),
     rows: z.array(z.tuple([str], z.number().nonnegative())).nonempty(),
     citations: evidence.refine(backed),
@@ -201,5 +215,7 @@ export const Trend = z
 export const Journey = z.strictObject({
   title: str,
   description: str,
-  steps: z.array(z.tuple([str, str])).min(2),
+  steps: z
+    .array(z.union([z.tuple([str, str]), z.tuple([str, str, str])]))
+    .min(2),
 });

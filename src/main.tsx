@@ -26,6 +26,7 @@ import {
   PanelLeftOpen,
   PanelLeftClose,
   ChevronsDown,
+  Share2,
 } from "lucide-react";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/source-serif-4";
@@ -38,28 +39,98 @@ import {
   nearest,
   defaults,
   layers,
-  art,
   specific,
   approximate,
   date,
   present,
   migrations,
+  populationAt,
 } from "./catalog";
+import { artInfo } from "./art";
 import type { HistoricalEvent } from "./schema";
 import AtlasMap from "./Map";
 import Timeline from "./Timeline";
 import Drawer, { type View } from "./Drawer";
+
 const layerIcons = [Shield, Church, Swords, ScrollText, Route];
 const layerColors = ["#edc275", "#bc9ee7", "#e18778", "#82b4e4", "#6fcbb0"];
+
+function initialFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+  const jParam = params.get("journey");
+  const jIdx = jParam !== null ? Number(jParam) : NaN;
+  if (!Number.isNaN(jIdx) && journeys[jIdx]) {
+    const sParam = Number(params.get("step") || 0);
+    const stepIdx = Math.max(
+      0,
+      Math.min(journeys[jIdx].steps.length - 1, Number.isNaN(sParam) ? 0 : sParam),
+    );
+    const ev = byId(journeys[jIdx].steps[stepIdx][0]);
+    return {
+      event: ev,
+      year: ev.yearStart,
+      wide:
+        params.get("map") === "diaspora" ||
+        specific(ev).Migrations ||
+        ev.coordinates[0] < 32 ||
+        ev.coordinates[0] > 38,
+      story: jIdx,
+      chapter: stepIdx,
+      filters: specific(ev),
+      view: null as View,
+    };
+  }
+  const evId = params.get("event");
+  const evMatch = evId ? events.find((x) => x.id === evId) : undefined;
+  const yrParam = params.get("year");
+  const yrNum = yrParam !== null ? Number(yrParam) : NaN;
+  const validYr =
+    !Number.isNaN(yrNum) && yrNum !== 0 && yrNum >= -1200 && yrNum <= present
+      ? yrNum
+      : null;
+
+  const ev = evMatch ?? (validYr !== null ? nearest(validYr) : byId("temple"));
+  const yr = validYr ?? ev.yearStart;
+  const [lon, lat] = ev.coordinates;
+  const distant = lon < 32 || lon > 38 || lat < 29 || lat > 35;
+
+  const viewParam = params.get("view");
+  const validViews = [
+    "search",
+    "library",
+    "saved",
+    "journeys",
+    "module",
+    "trends",
+    "about",
+    "routes",
+  ];
+  const initialView: View =
+    viewParam && validViews.includes(viewParam) ? (viewParam as View) : null;
+
+  return {
+    event: ev,
+    year: yr,
+    wide: params.get("map") === "diaspora" || distant,
+    story: null as number | null,
+    chapter: 0,
+    filters: defaults,
+    view: initialView,
+  };
+}
+
 function App() {
-  const [event, select] = useState(() => byId("temple"));
-  const [year, dateTo] = useState(event.yearStart);
-  const [wide, broaden] = useState(false);
-  const preferredWide = useRef(false);
-  const [filters, filter] = useState(defaults);
+  const init = useRef(initialFromUrl()).current;
+  const [event, select] = useState<HistoricalEvent>(init.event);
+  const [year, dateTo] = useState<number>(init.year);
+  const [wide, broaden] = useState<boolean>(init.wide);
+  const preferredWide = useRef(init.wide);
+  const [filters, filter] = useState(init.filters);
   const [reset, recenter] = useState(0);
   const [playing, play] = useState(false);
-  const [view, setView] = useState<View>(null);
+  const [speed, setSpeed] = useState(1);
+  const [view, setView] = useState<View>(init.view);
+  const [toast, setToast] = useState<string | null>(null);
   const [saved, save] = useState<string[]>(() => {
     try {
       const value = JSON.parse(localStorage.getItem("atlas-saved") || "[]");
@@ -71,16 +142,53 @@ function App() {
   const [fold, collapse] = useState(innerWidth < 1000);
   const [hide, minimize] = useState(false);
   const [nav, navOpen] = useState(false);
-  const [story, start] = useState<number | null>(null);
-  const [chapter, setChapter] = useState(0);
+  const [story, start] = useState<number | null>(init.story);
+  const [chapter, setChapter] = useState(init.chapter);
   const scrolling = useRef(0);
   const journey = story === null ? null : journeys[story];
   const marked = saved.includes(event.id);
+
+  function notify(msg: string) {
+    setToast(msg);
+    setTimeout(() => setToast((cur) => (cur === msg ? null : cur)), 2400);
+  }
+
+  function shareEvent(e: HistoricalEvent) {
+    const url = new URL(window.location.href);
+    url.search = `?event=${encodeURIComponent(e.id)}`;
+    navigator.clipboard?.writeText(url.toString()).catch(() => {});
+    notify(`Link copied for ${e.title}`);
+  }
+
+  useEffect(() => {
+    document.title = `${event.title} (${date(event.yearStart)}) — Israel Atlas`;
+  }, [event]);
+
+  useEffect(() => {
+    const url = new URL(window.location.href);
+    const params = new URLSearchParams();
+    if (story !== null) {
+      params.set("journey", String(story));
+      params.set("step", String(chapter));
+    } else if (event.id !== "temple" || year !== -960) {
+      params.set("event", event.id);
+      if (year !== event.yearStart) params.set("year", String(year));
+    }
+    if (wide) params.set("map", "diaspora");
+    if (typeof view === "string") params.set("view", view);
+    const nextSearch = params.toString() ? `?${params.toString()}` : "";
+    if (url.search !== nextSearch) {
+      url.search = nextSearch;
+      window.history.replaceState(null, "", url.toString());
+    }
+  }, [event, year, wide, story, chapter, view]);
+
   function open(v: View) {
     play(false);
     setView(v);
     navOpen(false);
   }
+
   function jump(e: HistoricalEvent, y = e.yearStart, auto = false) {
     if (!auto) {
       play(false);
@@ -96,9 +204,11 @@ function App() {
     broaden(distant || filters.Migrations || preferredWide.current);
     if (e !== event || !auto) recenter((n) => n + 1);
   }
+
   function go(y: number, auto = false) {
     jump(nearest(y), y, auto);
   }
+
   function advance(i: number, n: number) {
     const j = journeys[i];
     if (n >= j.steps.length) {
@@ -116,6 +226,7 @@ function App() {
       specific(e).Migrations || e.coordinates[0] < 32 || e.coordinates[0] > 38,
     );
   }
+
   function step(d: number) {
     if (story !== null) {
       advance(story, chapter + d);
@@ -123,11 +234,13 @@ function App() {
     }
     jump(events[(events.indexOf(event) + d + events.length) % events.length]);
   }
+
   function toggle() {
     if (story !== null) start(null);
     if (year === present) jump(events[0], -1200, true);
     play(!playing);
   }
+
   useEffect(() => {
     if (!playing) return;
     const next = events[events.indexOf(event) + 1];
@@ -135,16 +248,16 @@ function App() {
       play(false);
       return;
     }
-    const id = setTimeout(
-      () => {
-        const t = Math.min(present, year + (year < 1881 ? 5 : 1));
-        if (next && next.yearStart <= t) jump(next, next.yearStart, true);
-        else go(t === 0 ? 1 : t, true);
-      },
-      year === event.yearStart ? 1100 : year < 1881 ? 70 : 240,
-    );
+    const baseDelay =
+      year === event.yearStart ? 1100 : year < 1881 ? 70 : 240;
+    const id = setTimeout(() => {
+      const t = Math.min(present, year + (year < 1881 ? 5 : 1));
+      if (next && next.yearStart <= t) jump(next, next.yearStart, true);
+      else go(t === 0 ? 1 : t, true);
+    }, Math.round(baseDelay / speed));
     return () => clearTimeout(id);
   });
+
   useEffect(() => {
     const listener = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -177,13 +290,27 @@ function App() {
     window.addEventListener("keydown", listener);
     return () => window.removeEventListener("keydown", listener);
   });
+
   const currentFlow = migrations.find(
     (f) => f.yearStart <= year && year <= f.yearEnd,
   );
   const activeNav =
-    journey || view === "journeys" ? 1 : view === "module" ? 2 : 0;
+    journey || view === "journeys"
+      ? 1
+      : view === "module" ||
+          view === "trends" ||
+          (typeof view === "object" && view !== null && "moduleTab" in view)
+        ? 2
+        : 0;
+  const info = artInfo(event);
+  const pop = populationAt(year);
+  const stepItem = journey?.steps[chapter];
+
   return (
     <div className="app">
+      <a href="#atlas-main" className="skip-link visually-hidden">
+        Skip to interactive map
+      </a>
       <header>
         <button
           className="brand"
@@ -198,7 +325,7 @@ function App() {
           <img src={`${import.meta.env.BASE_URL}star.svg`} alt="" />
           Israel Atlas
         </button>
-        <nav className={nav ? "shown" : ""}>
+        <nav aria-label="Primary" className={nav ? "shown" : ""}>
           <button
             className={activeNav === 0 ? "active" : ""}
             onClick={() => {
@@ -251,16 +378,25 @@ function App() {
           <button
             className="mobile-info"
             title="Map notes"
+            aria-label="Map notes"
             onClick={() => open("about")}
           >
             <Info />
           </button>
-          <button className="hamb" title="Menu" onClick={() => navOpen(!nav)}>
+          <button
+            className="hamb"
+            title="Menu"
+            aria-label="Menu"
+            aria-expanded={nav}
+            onClick={() => navOpen(!nav)}
+          >
             {nav ? <X /> : <Menu />}
           </button>
         </div>
       </header>
       <main
+        id="atlas-main"
+        tabIndex={-1}
         onWheel={(e) => {
           if (
             journey &&
@@ -387,21 +523,28 @@ function App() {
             className={"event-card panel " + (journey ? "story" : "")}
             key={event.id}
           >
-            <div
-              className={"art " + art(event)}
-              role="img"
-              aria-label="Illustrative reconstruction of the period"
-            >
+            <div className="art">
+              <img src={info.src} alt={info.alt} />
               <button
                 className="hide-card"
                 title="Collapse event"
+                aria-label="Collapse event"
                 onClick={() => minimize(true)}
               >
                 <PanelLeftClose size={17} />
               </button>
               <button
+                className="share-card"
+                title="Copy link to event"
+                aria-label="Copy link to event"
+                onClick={() => shareEvent(event)}
+              >
+                <Share2 size={16} />
+              </button>
+              <button
                 className={"save " + (marked ? "marked" : "")}
                 title={marked ? "Remove bookmark" : "Bookmark event"}
+                aria-label={marked ? "Remove bookmark" : "Bookmark event"}
                 onClick={() => {
                   const n = marked
                     ? saved.filter((s) => s !== event.id)
@@ -446,6 +589,7 @@ function App() {
             <div className="pager">
               <button
                 title="Previous"
+                aria-label="Previous"
                 disabled={!!journey && chapter === 0}
                 onClick={() => step(-1)}
               >
@@ -461,7 +605,11 @@ function App() {
                   <span>of {events.length}</span>
                 </button>
               )}
-              <button title="Next" onClick={() => step(1)}>
+              <button
+                title="Next"
+                aria-label="Next"
+                onClick={() => step(1)}
+              >
                 <ChevronRight />
               </button>
             </div>
@@ -476,16 +624,37 @@ function App() {
             <span>{event.title}</span>
           </button>
         )}
-        {journey && (
+        {journey && stepItem && (
           <div className="chapter panel">
-            <button title="Exit journey" onClick={() => start(null)}>
-              <X />
-            </button>
-            <b>{journey.steps[chapter][1]}</b>
-            <button onClick={() => step(1)}>
-              <ChevronsDown size={16} />
-              {chapter === journey.steps.length - 1 ? "Finish" : "Next chapter"}
-            </button>
+            <div className="chapter-top">
+              <button
+                title="Exit journey"
+                aria-label="Exit journey"
+                onClick={() => start(null)}
+              >
+                <X size={16} />
+              </button>
+              <div className="chapter-dots" role="group" aria-label="Chapters">
+                {journey.steps.map((s, idx) => (
+                  <button
+                    key={s[0]}
+                    className={idx === chapter ? "active" : ""}
+                    title={`Chapter ${idx + 1}: ${s[1]}`}
+                    aria-label={`Chapter ${idx + 1}: ${s[1]}`}
+                    aria-current={idx === chapter ? "step" : undefined}
+                    onClick={() => advance(story!, idx)}
+                  />
+                ))}
+              </div>
+              <b>{stepItem[1]}</b>
+              <button className="chapter-next" onClick={() => step(1)}>
+                <ChevronsDown size={16} />
+                {chapter === journey.steps.length - 1
+                  ? "Finish"
+                  : "Next chapter"}
+              </button>
+            </div>
+            {stepItem[2] && <p className="chapter-note">{stepItem[2]}</p>}
           </div>
         )}
         <button className="about" onClick={() => open("about")}>
@@ -494,17 +663,13 @@ function App() {
         </button>
         {year >= 1939 && (
           <button className="population panel" onClick={() => open("trends")}>
-            {year >= 2025
-              ? "7.2m · 2025"
-              : year >= 2024
-                ? "7.1m · 2024"
-                : year >= 1970
-                  ? "2.58m · 1970"
-                  : year >= 1948
-                    ? "650k · 1948"
-                    : "449k · 1939"}{" "}
-            Jews in the land
+            {pop.count} ({pop.label}) · Jews in the land
           </button>
+        )}
+        {toast && (
+          <div className="toast panel" role="status" aria-live="polite">
+            {toast}
+          </div>
         )}
       </main>
       <Timeline
@@ -513,10 +678,18 @@ function App() {
         playing={playing}
         step={step}
         toggle={toggle}
+        speed={speed}
+        onSpeed={setSpeed}
       />
       {view && (
         <Drawer
-          key={typeof view === "string" ? view : Object.keys(view)[0]}
+          key={
+            typeof view === "string"
+              ? view
+              : "moduleTab" in view
+                ? `mod-${view.moduleTab}-${view.moduleIndex ?? 0}`
+                : Object.keys(view)[0]
+          }
           view={view}
           open={open}
           saved={saved}
@@ -527,9 +700,11 @@ function App() {
             broaden(true);
           }}
           begin={(i) => advance(i, 0)}
+          onShare={shareEvent}
         />
       )}
     </div>
   );
 }
+
 createRoot(document.getElementById("root")!).render(<App />);

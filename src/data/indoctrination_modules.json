@@ -60,7 +60,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Trace concrete mechanisms of transmission—edicts, curricula, state broadcasts, or copied texts—rather than assuming similarity of wording proves direct borrowing."
   },
   {
     "id": "law",
@@ -123,7 +124,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Trace concrete mechanisms of transmission—edicts, curricula, state broadcasts, or copied texts—rather than assuming similarity of wording proves direct borrowing."
   },
   {
     "id": "iraqcase",
@@ -185,7 +187,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Trace concrete mechanisms of transmission—edicts, curricula, state broadcasts, or copied texts—rather than assuming similarity of wording proves direct borrowing."
   },
   {
     "id": "nazi",
@@ -241,7 +244,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Trace concrete mechanisms of transmission—edicts, curricula, state broadcasts, or copied texts—rather than assuming similarity of wording proves direct borrowing."
   },
   {
     "id": "protocols",
@@ -296,7 +300,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Trace concrete mechanisms of transmission—edicts, curricula, state broadcasts, or copied texts—rather than assuming similarity of wording proves direct borrowing."
   },
   {
     "id": "sovcase",
@@ -352,7 +357,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Trace concrete mechanisms of transmission—edicts, curricula, state broadcasts, or copied texts—rather than assuming similarity of wording proves direct borrowing."
   },
   {
     "id": "school",
@@ -398,7 +404,8 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Trace concrete mechanisms of transmission—edicts, curricula, state broadcasts, or copied texts—rather than assuming similarity of wording proves direct borrowing."
   },
   {
     "id": "digital",
@@ -455,6 +462,7 @@
         "url": null,
         "status": "pending_curation"
       }
-    ]
+    ],
+    "reflectionGuidance": "Trace concrete mechanisms of transmission—edicts, curricula, state broadcasts, or copied texts—rather than assuming similarity of wording proves direct borrowing."
   }
 ]
