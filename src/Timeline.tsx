@@ -8,10 +8,12 @@ import {
   Check,
   CalendarDays,
 } from "lucide-react";
-import { date, eras, present, events, nearest, categoryColors } from "./catalog";
+import { date, eras, present, nearest, categoryColors } from "./catalog";
+import type { HistoricalEvent } from "./schema";
 
 type Props = {
   year: number;
+  events: HistoricalEvent[];
   go: (y: number) => void;
   step: (d: number) => void;
   playing: boolean;
@@ -34,6 +36,7 @@ const eraTints = [
 
 export default function Timeline({
   year,
+  events: visibleEvents,
   go,
   step,
   playing,
@@ -79,10 +82,14 @@ export default function Timeline({
   const jumps = eras.filter((e) => e.yearStart >= 1881 === modern);
   const era = eras.findLast((e) => e.yearStart <= year)!;
   const val = percent(year);
+  const inRange = visibleEvents.filter(
+    (e) => e.yearStart >= min && e.yearStart <= max,
+  );
   const hoveredEra = hoverX
     ? eras.findLast((e) => e.yearStart <= hoverX.year)
     : null;
-  const hoveredEvent = hoverX ? nearest(hoverX.year) : null;
+  const hoveredEvent = hoverX ? nearest(hoverX.year, inRange) : undefined;
+  const hasEvents = visibleEvents.length > 0;
 
   return (
     <footer>
@@ -129,6 +136,7 @@ export default function Timeline({
           <button
             title="Previous event"
             aria-label="Previous event"
+            disabled={!hasEvents}
             onClick={() => step(-1)}
           >
             <SkipBack />
@@ -137,6 +145,7 @@ export default function Timeline({
             className="play"
             title={playing ? "Pause" : "Play timeline"}
             aria-label={playing ? "Pause" : "Play timeline"}
+            disabled={!hasEvents}
             onClick={toggle}
           >
             {playing ? <Pause /> : <Play />}
@@ -144,6 +153,7 @@ export default function Timeline({
           <button
             title="Next event"
             aria-label="Next event"
+            disabled={!hasEvents}
             onClick={() => step(1)}
           >
             <SkipForward />
@@ -191,19 +201,17 @@ export default function Timeline({
           </div>
           <div className="ticks" />
           <div className="progress" style={{ width: val }} />
-          {events
-            .filter((e) => e.yearStart >= min && e.yearStart <= max)
-            .map((e) => (
-              <i
-                key={e.id}
-                style={{
-                  left: percent(e.yearStart),
-                  background: categoryColors[e.category],
-                }}
-              />
-            ))}
+          {inRange.map((e) => (
+            <i
+              key={e.id}
+              style={{
+                left: percent(e.yearStart),
+                background: categoryColors[e.category],
+              }}
+            />
+          ))}
           <div className="thumb" style={{ left: val }} />
-          {hoverX && hoveredEvent && (
+          {hoverX && (
             <div
               className="track-preview panel"
               style={{ left: Math.max(8, Math.min(92, hoverX.pct)) + "%" }}
@@ -212,7 +220,13 @@ export default function Timeline({
               <small>
                 {date(hoverX.year)} · {hoveredEra?.title}
               </small>
-              <strong>{hoveredEvent.title}</strong>
+              <strong>
+                {hoveredEvent
+                  ? hoveredEvent.title
+                  : !hasEvents
+                    ? "No events match active layers"
+                    : `No matching events in ${modern ? "Modern" : "Antiquity"}`}
+              </strong>
             </div>
           )}
           <input

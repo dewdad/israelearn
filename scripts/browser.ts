@@ -92,12 +92,29 @@ try {
     const sinaiLabels = await page.locator(".label", { hasText: /^Sinai$/i }).count();
     assert.ok(sinaiLabels <= 1, `Duplicate Sinai labels: ${sinaiLabels}`);
     await page.locator(".brand").click();
+    assert.equal(await page.locator(".track i").count(), 43);
+    assert.ok((await page.locator(".eventlist").textContent())?.includes("of 90"));
     if (width < 1000) await page.locator(".layer-title").click();
-    for (const item of await page.getByRole("switch").all()) await item.click();
+    await page.getByRole("switch", { name: "Battles" }).click();
+    assert.equal(await page.locator(".track i").count(), 28);
+    assert.ok(
+      (await page.locator(".eventlist").textContent())?.includes("of 72 filtered"),
+    );
+    await page.getByRole("switch", { name: "Religions" }).click();
+    assert.notEqual(await h.textContent(), "The First Temple");
+    for (const name of ["Empires", "Edicts", "Migrations"]) {
+      await page.getByRole("switch", { name }).click();
+    }
+    assert.equal(await page.locator(".track i").count(), 0);
+    assert.equal(
+      await page.locator('.transport button[title="Next event"]').isDisabled(),
+      true,
+    );
     await page.locator(".layer-title").click();
     await title("Zoom in");
     await title("Recenter map");
     await page.locator(".brand").click();
+    assert.equal(await page.locator(".track i").count(), 43);
     const timing = await page.evaluate(async () => {
       const input = document.querySelector("input")!;
       const set = Object.getOwnPropertyDescriptor(

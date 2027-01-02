@@ -34,7 +34,16 @@ export const approximate = (e: HistoricalEvent) =>
   ["mishnah", "talmud", "masada", "spain", "herod"].includes(e.id)
     ? "c. "
     : "";
-export const nearest = (y: number) => events.findLast((e) => e.yearStart <= y)!;
+export const nearest = (
+  y: number,
+  list: HistoricalEvent[] = events,
+): HistoricalEvent | undefined => {
+  if (!list.length) return undefined;
+  const modern = y >= 1881;
+  const scoped = list.filter((e) => (e.yearStart >= 1881) === modern);
+  const pool = scoped.length ? scoped : list;
+  return pool.findLast((e) => e.yearStart <= y) ?? pool[0];
+};
 
 export const layers = [
   "Empires",
@@ -46,16 +55,37 @@ export const layers = [
 export type Layers = Record<(typeof layers)[number], boolean>;
 export const defaults: Layers = {
   Empires: true,
-  Religions: false,
+  Religions: true,
   Battles: true,
-  Edicts: false,
-  Migrations: false,
+  Edicts: true,
+  Migrations: true,
 };
 
+export const categoryLayer: Record<
+  HistoricalEvent["category"],
+  (typeof layers)[number]
+> = {
+  geopolitics: "Empires",
+  religion: "Religions",
+  culture: "Religions",
+  battle: "Battles",
+  edict: "Edicts",
+  antisemitism: "Edicts",
+  aliyah: "Migrations",
+};
+
+export const eventMatchesLayers = (
+  e: HistoricalEvent,
+  activeLayers: Layers,
+) => activeLayers[categoryLayer[e.category]];
+
+export const filterEvents = (activeLayers: Layers) =>
+  events.filter((e) => eventMatchesLayers(e, activeLayers));
+
 export const specific = (e: HistoricalEvent): Layers => ({
-  ...defaults,
+  Empires: true,
   Battles: e.category === "battle",
-  Edicts: e.category === "edict",
+  Edicts: e.category === "edict" || e.category === "antisemitism",
   Religions: e.category === "religion" || e.category === "culture",
   Migrations:
     e.category === "aliyah" || ["fall", "return", "alhambra"].includes(e.id),

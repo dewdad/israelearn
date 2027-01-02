@@ -1,5 +1,5 @@
 import { createRoot } from "react-dom/client";
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useMemo } from "react";
 import {
   ArrowRight,
   Bookmark,
@@ -39,12 +39,16 @@ import {
   nearest,
   defaults,
   layers,
+  categoryLayer,
+  eventMatchesLayers,
+  filterEvents,
   specific,
   approximate,
   date,
   present,
   migrations,
   populationAt,
+  type Layers,
 } from "./catalog";
 import { artInfo } from "./art";
 import type { HistoricalEvent } from "./schema";
@@ -54,6 +58,14 @@ import Drawer, { type View } from "./Drawer";
 
 const layerIcons = [Shield, Church, Swords, ScrollText, Route];
 const layerColors = ["#edc275", "#bc9ee7", "#e18778", "#82b4e4", "#6fcbb0"];
+
+const isMigrationEvent = (e: HistoricalEvent) =>
+  e.category === "aliyah" || ["fall", "return", "alhambra"].includes(e.id);
+
+const isDistant = (e: HistoricalEvent) => {
+  const [lon, lat] = e.coordinates;
+  return lon < 32 || lon > 38 || lat < 29 || lat > 35;
+};
 
 function initialFromUrl() {
   const params = new URLSearchParams(window.location.search);
@@ -89,10 +101,12 @@ function initialFromUrl() {
       ? yrNum
       : null;
 
-  const ev = evMatch ?? (validYr !== null ? nearest(validYr) : byId("temple"));
+  const ev =
+    evMatch ??
+    (validYr !== null ? nearest(validYr) : undefined) ??
+    byId("temple");
   const yr = validYr ?? ev.yearStart;
-  const [lon, lat] = ev.coordinates;
-  const distant = lon < 32 || lon > 38 || lat < 29 || lat > 35;
+  const distant = isDistant(ev);
 
   const viewParam = params.get("view");
   const validViews = [
@@ -126,6 +140,7 @@ function App() {
   const [wide, broaden] = useState<boolean>(init.wide);
   const preferredWide = useRef(init.wide);
   const [filters, filter] = useState(init.filters);
+  const savedFilters = useRef<Layers | null>(null);
   const [reset, recenter] = useState(0);
   const [playing, play] = useState(false);
   const [speed, setSpeed] = useState(1);
@@ -146,6 +161,8 @@ function App() {
   const [chapter, setChapter] = useState(init.chapter);
   const scrolling = useRef(0);
   const journey = story === null ? null : journeys[story];
+  const visibleEvents = useMemo(() => filterEvents(filters), [filters]);
+  const timelineEvents = journey ? events : visibleEvents;
   const marked = saved.includes(event.id);
 
   function notify(msg: string) {
@@ -189,42 +206,135 @@ function App() {
     navOpen(false);
   }
 
-  function jump(e: HistoricalEvent, y = e.yearStart, auto = false) {
+  function exitJourney(nextView: View = null) {
+    start(null);
+    filter(savedFilters.current ?? defaults);
+    savedFilters.current = null;
+    if (nextView !== null) open(nextView);
+  }
+
+  function jump(
+    e: HistoricalEvent,
+    y = e.yearStart,
+    auto = false,
+    activeFilters: Layers = filters,
+  ) {
     if (!auto) {
       play(false);
-      start(null);
+      if (story !== null) {
+        start(null);
+        savedFilters.current = null;
+      }
       minimize(false);
     }
     select(e);
     dateTo(y);
     setView(null);
     navOpen(false);
-    const [lon, lat] = e.coordinates;
-    const distant = lon < 32 || lon > 38 || lat < 29 || lat > 35;
-    broaden(distant || filters.Migrations || preferredWide.current);
+    broaden(
+      isDistant(e) ||
+        (activeFilters.Migrations && isMigrationEvent(e)) ||
+        preferredWide.current,
+    );
     if (e !== event || !auto) recenter((n) => n + 1);
   }
 
+  function pickEvent(e: HistoricalEvent) {
+    const baseFilters =
+      story !== null ? (savedFilters.current ?? defaults) : filters;
+    const requiredLayer = categoryLayer[e.category];
+    const nextFilters = baseFilters[requiredLayer]
+      ? baseFilters
+      : { ...baseFilters, [requiredLayer]: true };
+    if (story !== null) {
+      start(null);
+      savedFilters.current = null;
+    }
+    if (nextFilters !== filters) filter(nextFilters);
+    jump(e, e.yearStart, false, nextFilters);
+  }
+
+  function toggleLayer(l: (typeof layers)[number]) {
+    const nextFilters = { ...filters, [l]: !filters[l] };
+    filter(nextFilters);
+    const nextVisible = filterEvents(nextFilters);
+    let target = event;
+    let targetYear = year;
+    if (story === null) {
+      if (!nextVisible.length) {
+        play(false);
+      } else if (!eventMatchesLayers(event, nextFilters)) {
+        const match = nearest(year, nextVisible);
+        if (match) {
+          target = match;
+          targetYear = match.yearStart;
+          play(false);
+          select(match);
+          dateTo(match.yearStart);
+          recenter((n) => n + 1);
+        }
+      }
+    }
+    if (l === "Migrations") {
+      const hasFlowAtTarget = migrations.some(
+        (f) => f.yearStart <= targetYear && targetYear <= f.yearEnd,
+      );
+      broaden(
+        (nextFilters.Migrations &&
+          (hasFlowAtTarget || isMigrationEvent(target))) ||
+          preferredWide.current ||
+          isDistant(target),
+      );
+    } else if (target !== event) {
+      broaden(
+        isDistant(target) ||
+          (nextFilters.Migrations && isMigrationEvent(target)) ||
+          preferredWide.current,
+      );
+    }
+  }
+
   function go(y: number, auto = false) {
-    jump(nearest(y), y, auto);
+    const list = journey ? events : visibleEvents;
+    const match = nearest(y, list);
+    if (!match) {
+      if (!auto) {
+        play(false);
+        minimize(false);
+      }
+      dateTo(y);
+      setView(null);
+      navOpen(false);
+      return;
+    }
+    jump(match, y, auto);
   }
 
   function advance(i: number, n: number) {
     const j = journeys[i];
     if (n >= j.steps.length) {
-      start(null);
-      open("journeys");
+      exitJourney("journeys");
       return;
     }
     if (n < 0) return;
+    if (story === null && savedFilters.current === null) {
+      savedFilters.current = filters;
+    }
     const e = byId(j.steps[n][0]);
-    jump(e);
-    filter(specific(e));
+    const nextLayers = specific(e);
+    play(false);
+    minimize(false);
+    select(e);
+    dateTo(e.yearStart);
+    setView(null);
+    navOpen(false);
+    filter(nextLayers);
     start(i);
     setChapter(n);
     broaden(
-      specific(e).Migrations || e.coordinates[0] < 32 || e.coordinates[0] > 38,
+      nextLayers.Migrations || e.coordinates[0] < 32 || e.coordinates[0] > 38,
     );
+    recenter((k) => k + 1);
   }
 
   function step(d: number) {
@@ -232,18 +342,39 @@ function App() {
       advance(story, chapter + d);
       return;
     }
-    jump(events[(events.indexOf(event) + d + events.length) % events.length]);
+    if (!visibleEvents.length) return;
+    const idx = visibleEvents.indexOf(event);
+    if (idx === -1) {
+      const match = nearest(year, visibleEvents);
+      if (match) jump(match);
+      return;
+    }
+    jump(visibleEvents[(idx + d + visibleEvents.length) % visibleEvents.length]);
   }
 
   function toggle() {
-    if (story !== null) start(null);
-    if (year === present) jump(events[0], -1200, true);
+    let list = timelineEvents;
+    if (story !== null) {
+      const restored = savedFilters.current ?? defaults;
+      exitJourney();
+      list = filterEvents(restored);
+    }
+    if (!list.length) return;
+    if (year === present) jump(list[0], list[0].yearStart, true);
     play(!playing);
   }
 
   useEffect(() => {
     if (!playing) return;
-    const next = events[events.indexOf(event) + 1];
+    if (!timelineEvents.length) {
+      play(false);
+      return;
+    }
+    const idx = timelineEvents.indexOf(event);
+    const next =
+      idx >= 0
+        ? timelineEvents[idx + 1]
+        : timelineEvents.find((e) => e.yearStart > year);
     if (year === present) {
       play(false);
       return;
@@ -316,9 +447,10 @@ function App() {
           className="brand"
           title="The Journey of the Nation of Israel"
           onClick={() => {
-            jump(byId("temple"));
+            savedFilters.current = null;
             filter(defaults);
             preferredWide.current = false;
+            jump(byId("temple"), -960, false, defaults);
             broaden(false);
           }}
         >
@@ -329,7 +461,7 @@ function App() {
           <button
             className={activeNav === 0 ? "active" : ""}
             onClick={() => {
-              start(null);
+              if (story !== null) exitJourney();
               open(null);
             }}
           >
@@ -417,7 +549,7 @@ function App() {
           reset={reset}
           story={!!journey}
           inspect={(e) => {
-            if (e !== event) jump(e);
+            if (e !== event) pickEvent(e);
             open({ event: e });
           }}
           flow={(f) => open({ flow: f })}
@@ -465,16 +597,7 @@ function App() {
                   key={l}
                   role="switch"
                   aria-checked={filters[l]}
-                  onClick={() => {
-                    filter({ ...filters, [l]: !filters[l] });
-                    if (l === "Migrations")
-                      broaden(
-                        !filters[l] ||
-                          preferredWide.current ||
-                          event.coordinates[0] < 32 ||
-                          event.coordinates[0] > 38,
-                      );
-                  }}
+                  onClick={() => toggleLayer(l)}
                 >
                   {(() => {
                     const Icon = layerIcons[i];
@@ -484,6 +607,12 @@ function App() {
                   <i />
                 </button>
               ))}
+              {!journey && visibleEvents.length < events.length && (
+                <button className="note" onClick={() => filter(defaults)}>
+                  Showing {visibleEvents.length} of {events.length} events ·
+                  Show all
+                </button>
+              )}
               {filters.Migrations && (
                 <button
                   className="note"
@@ -590,24 +719,43 @@ function App() {
               <button
                 title="Previous"
                 aria-label="Previous"
-                disabled={!!journey && chapter === 0}
+                disabled={
+                  story !== null ? chapter === 0 : visibleEvents.length === 0
+                }
                 onClick={() => step(-1)}
               >
                 <ChevronLeft />
               </button>
               {journey ? (
-                <button className="exit" onClick={() => start(null)}>
+                <button className="exit" onClick={() => exitJourney()}>
                   Exit journey <X size={13} />
                 </button>
               ) : (
                 <button className="eventlist" onClick={() => open("search")}>
-                  Event {events.indexOf(event) + 1}{" "}
-                  <span>of {events.length}</span>
+                  {visibleEvents.length === 0 ? (
+                    <>
+                      0 matching <span>of {events.length}</span>
+                    </>
+                  ) : (
+                    <>
+                      Event{" "}
+                      {visibleEvents.indexOf(event) >= 0
+                        ? visibleEvents.indexOf(event) + 1
+                        : "–"}{" "}
+                      <span>
+                        of {visibleEvents.length}
+                        {visibleEvents.length < events.length
+                          ? " filtered"
+                          : ""}
+                      </span>
+                    </>
+                  )}
                 </button>
               )}
               <button
                 title="Next"
                 aria-label="Next"
+                disabled={story === null && visibleEvents.length === 0}
                 onClick={() => step(1)}
               >
                 <ChevronRight />
@@ -630,7 +778,7 @@ function App() {
               <button
                 title="Exit journey"
                 aria-label="Exit journey"
-                onClick={() => start(null)}
+                onClick={() => exitJourney()}
               >
                 <X size={16} />
               </button>
@@ -674,6 +822,7 @@ function App() {
       </main>
       <Timeline
         year={year}
+        events={timelineEvents}
         go={go}
         playing={playing}
         step={step}
@@ -693,10 +842,13 @@ function App() {
           view={view}
           open={open}
           saved={saved}
-          select={(e) => jump(e)}
+          select={(e) => pickEvent(e)}
           route={(f) => {
-            go(f.yearStart);
-            filter({ ...filters, Migrations: true });
+            const nextFilters = { ...filters, Migrations: true };
+            filter(nextFilters);
+            const match = nearest(f.yearStart, filterEvents(nextFilters));
+            if (match) jump(match, f.yearStart, false, nextFilters);
+            else dateTo(f.yearStart);
             broaden(true);
           }}
           begin={(i) => advance(i, 0)}

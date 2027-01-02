@@ -16,6 +16,12 @@ import {
   migrations,
   territories,
   sources,
+  layers,
+  defaults,
+  categoryLayer,
+  eventMatchesLayers,
+  filterEvents,
+  nearest,
 } from "../src/catalog.ts";
 const modern = events.find((e) => e.yearStart === 1967)!;
 const one = [modern.citations[0]];
@@ -112,4 +118,59 @@ test("every event has verified evidence, rich quotes, and unique snapshot politi
       `Duplicate polity in snapshot ${snap.year}`,
     );
   }
+});
+test("layer filters map every category and filter events cleanly", () => {
+  for (const cat of new Set(events.map((e) => e.category))) {
+    assert.ok(layers.includes(categoryLayer[cat]), `Unmapped category ${cat}`);
+  }
+  assert.equal(filterEvents(defaults).length, events.length);
+
+  const withoutBattles = filterEvents({ ...defaults, Battles: false });
+  assert.equal(
+    withoutBattles.length,
+    events.filter((e) => e.category !== "battle").length,
+  );
+  assert.ok(withoutBattles.every((e) => e.category !== "battle"));
+
+  const withoutReligions = filterEvents({ ...defaults, Religions: false });
+  assert.ok(
+    withoutReligions.every(
+      (e) => e.category !== "religion" && e.category !== "culture",
+    ),
+  );
+
+  const withoutEdicts = filterEvents({ ...defaults, Edicts: false });
+  assert.ok(
+    withoutEdicts.every(
+      (e) => e.category !== "edict" && e.category !== "antisemitism",
+    ),
+  );
+
+  const withoutEmpires = filterEvents({ ...defaults, Empires: false });
+  assert.ok(withoutEmpires.every((e) => e.category !== "geopolitics"));
+
+  const withoutMigrations = filterEvents({ ...defaults, Migrations: false });
+  assert.ok(withoutMigrations.every((e) => e.category !== "aliyah"));
+  assert.equal(
+    eventMatchesLayers(
+      events.find((e) => e.category === "battle")!,
+      withoutBattles.length ? { ...defaults, Battles: false } : defaults,
+    ),
+    false,
+  );
+
+  const noneOn = {
+    Empires: false,
+    Religions: false,
+    Battles: false,
+    Edicts: false,
+    Migrations: false,
+  };
+  assert.deepEqual(filterEvents(noneOn), []);
+  assert.equal(nearest(1948, []), undefined);
+
+  const onlyBattles = filterEvents({ ...noneOn, Battles: true });
+  const firstModernBattle = nearest(1881, onlyBattles);
+  assert.equal(firstModernBattle?.yearStart, 1948);
+  assert.equal(firstModernBattle?.category, "battle");
 });
